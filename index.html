@@ -1713,8 +1713,8 @@
       const mapEl = document.getElementById('map-canvas');
       const isMobileView = () => window.innerWidth <= 768;
       const map = L.map('map-canvas', {
-        center: isMobileView() ? [43.6535, -79.3955] : [43.6585, -79.3935],
-        zoom: 12,
+        center: isMobileView() ? [43.6535, -79.4060] : [43.6585, -79.3935],
+        zoom: isMobileView() ? 13 : 12,
         zoomControl: false,
         preferCanvas: false,
       });
