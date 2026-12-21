@@ -1,0 +1,24 @@
+{
+  "name": "Sup Tonight Toronto",
+  "short_name": "Sup Tonight TO",
+  "description": "Live dark grayscale Google Map radar for Toronto nightlife, indie concerts, alt-comedy, 35mm film, galleries, pop-ups & founders events.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090B0E",
+  "theme_color": "#090B0E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

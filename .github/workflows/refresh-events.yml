@@ -1,0 +1,37 @@
+name: Refresh Real Toronto Events
+
+on:
+  schedule:
+    # Run twice daily (7:00 AM ET & 3:00 PM ET) to keep Sup Tonight Toronto perpetually fresh
+    - cron: '0 12,20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Pull live Toronto events from 17 feeds + 12 Substacks
+        run: node scripts/ingest-live-toronto.mjs
+
+      - name: Commit refreshed live-events.json
+        run: |
+          git config user.name "Sup Tonight Toronto Bot"
+          git config user.email "bot@suptonight.to"
+          git add data/live-events.json
+          if git diff --cached --quiet; then
+            echo "No event changes to commit."
+          else
+            git commit -m "chore(events): refresh live Toronto events ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
