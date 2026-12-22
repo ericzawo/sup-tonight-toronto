@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-22T06:07:32.398Z",
+  "updatedAt": "2026-12-22T18:44:11.589Z",
   "weather": {
-    "tempC": 0,
-    "feelsC": -3,
-    "tempF": 32,
-    "feelsF": 26,
-    "feelsLikeF": 26,
-    "windKmh": 7,
-    "windMph": 4,
-    "label": "Overcast",
-    "condition": "Overcast",
-    "icon": "☁️",
-    "isDay": false,
+    "tempC": 6,
+    "feelsC": 0,
+    "tempF": 42,
+    "feelsF": 32,
+    "feelsLikeF": 32,
+    "windKmh": 21,
+    "windMph": 13,
+    "label": "Clear Skies",
+    "condition": "Clear Skies",
+    "icon": "☀️",
+    "isDay": true,
     "city": "Toronto, ON",
-    "updatedAt": "2026-12-22T01:00"
+    "updatedAt": "2026-12-22T13:30"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 32,
@@ -51,7 +51,7 @@
       "focus": "Curated weekly calendar of Toronto indie shows, underground parties, film nights & neighborhood gems.",
       "latestTitle": "Toronto Event Generator: December 21, 2026",
       "latestUrl": "https://torontoeventgenerator.substack.com/p/toronto-event-generator-december-397",
-      "latestDate": "2026-12-21T23:31:28.116Z",
+      "latestDate": "2026-12-21T23:31:28.000Z",
       "latestSnippet": "Only 34 more days till Tu Be’Shvat!!",
       "eventsParsed": 0
     },
@@ -62,7 +62,7 @@
       "focus": "New Toronto restaurant openings, smash burgers, cocktail bars, pop-up dinners & culinary dispatches.",
       "latestTitle": "Burger Crew Smashes onto College, Kōyō Lands on The Queensway and a Mint Pain Suisse Worth the Trip",
       "latestUrl": "https://tastetoronto.substack.com/p/burger-crew-smashes-onto-college",
-      "latestDate": "2026-12-15T17:02:10.073Z",
+      "latestDate": "2026-12-15T17:02:10.000Z",
       "latestSnippet": "Plus: Ariete e Toro closes its Dundas West shop, Bernhardt's trades chicken for prime rib on New Year's Eve, and Cono teams up with Gateau Ghost.",
       "eventsParsed": 0
     },
@@ -84,7 +84,7 @@
       "focus": "Toronto live music history, indie rock criticism, playlists & Canadian music deep-dives.",
       "latestTitle": "2026 playlists",
       "latestUrl": "https://michaelbarclay.substack.com/p/2026-playlists",
-      "latestDate": "2026-12-19T20:59:09.857Z",
+      "latestDate": "2026-12-19T20:59:09.000Z",
       "latestSnippet": "Mixtapes for xmas",
       "eventsParsed": 0
     },
@@ -95,8 +95,8 @@
       "focus": "Opinionated Toronto dining, neighborhood lunch spots, bars & city food culture.",
       "latestTitle": "The Second Annual Michael Awards for Achievement in Lunch & Libations",
       "latestUrl": "https://mikeylikeyllc.substack.com/p/the-second-annual-michael-awards",
-      "latestDate": "2026-12-19T12:07:28.067Z",
-      "latestSnippet": "Who will be certified Mikey Likey? Who will be crowned best new sandwich shop? Who will make it through my arm-chair anthropologizing without their eyes glazing over? Read on to fi",
+      "latestDate": "2026-12-19T12:07:28.000Z",
+      "latestSnippet": "Who will be certified Mikey Likey? Who be crowned best new sandwich shop? Who will make it through my arm-chair anthropologizing without their eyes glazing over? Read on to find ou",
       "eventsParsed": 0
     },
     {
@@ -106,7 +106,7 @@
       "focus": "Weekly roundup of every indie play, comedy showcase & stage production running across Toronto.",
       "latestTitle": "The Toronto Theatre Guide: December 21st to December 27th 2026",
       "latestUrl": "https://thetorontotheatreguide.substack.com/p/the-toronto-theatre-guide-december-c9b",
-      "latestDate": "2026-12-21T17:25:22.113Z",
+      "latestDate": "2026-12-21T17:25:22.000Z",
       "latestSnippet": "A weekly guide to the city’s vibrant offerings of musicals and traditional plays. From Mirvish shows to small indie theatre productions, we track every stage within approximately 5",
       "eventsParsed": 0
     },
@@ -117,7 +117,7 @@
       "focus": "Toronto DIY punk, hardcore, post-punk & underground gig announcements and zine notes.",
       "latestTitle": "#48 A Record Year",
       "latestUrl": "https://ndygigs.substack.com/p/48-a-record-year",
-      "latestDate": "2026-11-13T14:51:09.294Z",
+      "latestDate": "2026-11-13T14:51:09.000Z",
       "latestSnippet": "And it’s not over",
       "eventsParsed": 0
     },
@@ -128,8 +128,8 @@
       "focus": "Toronto & Canadian tech, founders, AI startups, venture capital & founder community rundowns.",
       "latestTitle": "The Rundown 12/21/26: 2027 Predictions Rundown",
       "latestUrl": "https://tanktalks.substack.com/p/the-rundown-122126-2027-predictions",
-      "latestDate": "2026-12-21T15:50:08.839Z",
-      "latestSnippet": "Episode 359 - Matt and John have put their predictions on the record. Now, the countdown begins.",
+      "latestDate": "2026-12-21T15:50:08.000Z",
+      "latestSnippet": "Watch now (40 mins) | Episode 359 - Matt and John have put their predictions on the record. Now, the countdown begins.",
       "eventsParsed": 0
     },
     {
@@ -159,10 +159,10 @@
       "author": "Spacing Magazine",
       "siteUrl": "https://spacing.ca/toronto/",
       "focus": "Toronto public spaces, transit, laneways, architecture & urban design dispatches.",
-      "latestTitle": "Beyond Housing: The untapped potential of Toronto’s laneways",
-      "latestUrl": "https://spacing.ca/toronto/2026/12/18/beyond-housing-the-untapped-potential-of-torontos-laneways/",
-      "latestDate": "2026-12-18T16:00:04.000Z",
-      "latestSnippet": "The Mixed-Use Laneways Study, released in June 2026 and now available at mixeduselaneways.ca, makes the case for opening up some of Toronto’s laneways to small businesses, workshop",
+      "latestTitle": "EXCLUSIVE: Is something going sideways with the bike lane removal contract?",
+      "latestUrl": "https://spacing.ca/toronto/2026/12/22/exclusive-is-something-going-sideways-with-the-bike-lane-removal-contract/",
+      "latestDate": "2026-12-22T11:00:03.000Z",
+      "latestSnippet": "Here’s a question: why is the Ontario government slowing the process for finding contractors who will rip out the city’s main bike lanes? And what are the consequences of the delay",
       "eventsParsed": 0
     },
     {
@@ -170,10 +170,10 @@
       "author": "Streets of Toronto",
       "siteUrl": "https://streetsoftoronto.com/",
       "focus": "Toronto neighborhood news, dining guides, weekend events & local lifestyle picks.",
-      "latestTitle": "This storybook village near Toronto is straight out of a wintry Netflix rom-com",
-      "latestUrl": "https://streetsoftoronto.com/travel/this-storybook-village-near-toronto-is-straight-out-of-a-wintry-netflix-rom-com/",
-      "latestDate": "2026-12-21T20:44:30.000Z",
-      "latestSnippet": "If you’re craving a small-town day trip that feels like it was built for a cute holiday rom-com, Millbrook is the move. This tiny village in Cavan Monaghan is about 15 minutes sout",
+      "latestTitle": "This Ontario mountain village is the perfect last-minute holiday getaway from Toronto",
+      "latestUrl": "https://streetsoftoronto.com/travel/blue-mountain-village-holiday-getaway/",
+      "latestDate": "2026-12-22T17:27:23.000Z",
+      "latestSnippet": "The countdown to the end of the year is on. This past year’s most popular travel destinations included everything from storybook towns and hidden beaches to scenic harbours and fai",
       "eventsParsed": 0
     }
   ],
@@ -183,8 +183,8 @@
       "id": "ra-2577468",
       "slug": "ra-takeover-6ix-presents-boxing-day-special-w-eczodia-4-hr--2577468",
       "title": "TAKEOVER 6IX presents BOXING DAY SPECIAL w/ ECZODIA [ 4 HR SET ]",
-      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 1,484 people tracking this night on RA.",
-      "curatedNote": "1,484+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 1,513 people tracking this night on RA.",
+      "curatedNote": "1,513+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "Liberty Grand",
       "address": "25 British Columbia Rd, Toronto",
@@ -204,14 +204,14 @@
       "flyerUrl": "https://images.ra.co/4a61853a3e621b4e34910060b3554b50b98a0352.png",
       "tags": [
         "RA Live",
-        "1484+ on RA",
+        "1513+ on RA",
         "ECZODIA"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1484,
-        "velocityLabel": "+126/hr",
+        "rsvpCount": 1513,
+        "velocityLabel": "+129/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -274,13 +274,13 @@
       "flyerUrl": "https://images.ra.co/b9838987659835ca7eb8b3604ee451f5a222ffa4.jpg",
       "tags": [
         "RA Live",
-        "679+ on RA",
+        "688+ on RA",
         "Ciel"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 679,
+        "rsvpCount": 688,
         "velocityLabel": "+58/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
@@ -344,14 +344,14 @@
       "flyerUrl": "https://images.ra.co/1026bbf1a8f252fb052e08f3cf68e552d8f35e46.jpg",
       "tags": [
         "RA Live",
-        "436+ on RA",
+        "453+ on RA",
         "Alx Hale"
       ],
       "hype": {
         "score": 97,
         "tier": "critical",
-        "rsvpCount": 436,
-        "velocityLabel": "+37/hr",
+        "rsvpCount": 453,
+        "velocityLabel": "+39/hr",
         "sourceMentions": 4,
         "capacityPct": 91,
         "sparkline": [
@@ -411,14 +411,14 @@
       "flyerUrl": "https://images.ra.co/03045a4cbee622c4c31cba03c65cc3d25059642e.jpg",
       "tags": [
         "RA Live",
-        "582+ on RA",
+        "595+ on RA",
         "D.Dan"
       ],
       "hype": {
         "score": 95,
         "tier": "critical",
-        "rsvpCount": 582,
-        "velocityLabel": "+49/hr",
+        "rsvpCount": 595,
+        "velocityLabel": "+51/hr",
         "sourceMentions": 3,
         "capacityPct": 91,
         "sparkline": [
@@ -455,8 +455,8 @@
       "id": "ra-2586528",
       "slug": "ra-reset-2586528",
       "title": "RESET",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 576 people tracking this night on RA.",
-      "curatedNote": "576+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 590 people tracking this night on RA.",
+      "curatedNote": "590+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - St Lawrence North Market",
       "address": "St. Lawrence, Toronto, ON",
@@ -479,14 +479,14 @@
       "flyerUrl": "https://images.ra.co/4e6abc5979b284b2689c8f9388b419ada386017b.jpg",
       "tags": [
         "RA Live",
-        "576+ on RA",
+        "590+ on RA",
         "KILL 9 1"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 576,
-        "velocityLabel": "+49/hr",
+        "rsvpCount": 590,
+        "velocityLabel": "+50/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
         "sparkline": [
@@ -517,134 +517,6 @@
         "handle": "@resident_advisor",
         "url": "https://www.instagram.com/resident_advisor/",
         "label": "Resident Advisor (IG)"
-      }
-    },
-    {
-      "id": "revue-all-i-want-for-christmas-is-yo-1221",
-      "slug": "revue-all-i-want-for-christmas-is-you-the-",
-      "title": "All I Want For Christmas Is You: THE PREACHER’S WIFE (1996) – Presented on 35mm! — Revue Cinema",
-      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Mon Dec 21, 06:30 PM.",
-      "curatedNote": "Archival 35mm film print · 1 upcoming screening · 400 Roncesvalles Ave.",
-      "category": "film",
-      "venueName": "Revue Cinema",
-      "address": "400 Roncesvalles Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Roncesvalles",
-      "lat": 43.6507,
-      "lng": -79.4508,
-      "startIso": "2026-12-21T18:30:00-05:00",
-      "priceLabel": "$14–$18 CAD",
-      "ageOrFormat": "35mm Print",
-      "lineup": [
-        "Revue Cinema"
-      ],
-      "source": "Revue Cinema",
-      "parentUrl": "https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-preachers-wife-1996-presented-on-35mm/",
-      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2026/10/the-preachers-wife-5f95c778462df-768x1095.jpg",
-      "tags": [
-        "Revue Cinema",
-        "35mm Print",
-        "Roncesvalles"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 265,
-        "velocityLabel": "+23/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Revue Cinema",
-          "url": "https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-preachers-wife-1996-presented-on-35mm/",
-          "kind": "primary"
-        },
-        {
-          "name": "Revue Cinema (IG)",
-          "handle": "@revuecinema",
-          "url": "https://www.instagram.com/revuecinema/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@revuecinema",
-        "url": "https://www.instagram.com/revuecinema/",
-        "label": "Revue Cinema (IG)"
-      }
-    },
-    {
-      "id": "revue-i-play-rocky-presented-on-35mm-1221",
-      "slug": "revue-i-play-rocky-presented-on-35mm",
-      "title": "I PLAY ROCKY – PRESENTED ON 35MM! — Revue Cinema",
-      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Mon Dec 21, 09:30 PM.",
-      "curatedNote": "Archival 35mm film print · 4 upcoming screenings · 400 Roncesvalles Ave.",
-      "category": "film",
-      "venueName": "Revue Cinema",
-      "address": "400 Roncesvalles Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Roncesvalles",
-      "lat": 43.6507,
-      "lng": -79.4508,
-      "startIso": "2026-12-21T21:30:00-05:00",
-      "priceLabel": "$14–$18 CAD",
-      "ageOrFormat": "35mm Print",
-      "lineup": [
-        "Revue Cinema"
-      ],
-      "source": "Revue Cinema",
-      "parentUrl": "https://revuecinema.ca/films/i-play-rocky/",
-      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2026/10/i_play_rocky_tmdb-xe5ty3lppzuyg7wkkthsuyhuahr-768x1152.jpg",
-      "tags": [
-        "Revue Cinema",
-        "35mm Print",
-        "Roncesvalles"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 265,
-        "velocityLabel": "+23/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Revue Cinema",
-          "url": "https://revuecinema.ca/films/i-play-rocky/",
-          "kind": "primary"
-        },
-        {
-          "name": "Revue Cinema (IG)",
-          "handle": "@revuecinema",
-          "url": "https://www.instagram.com/revuecinema/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@revuecinema",
-        "url": "https://www.instagram.com/revuecinema/",
-        "label": "Revue Cinema (IG)"
       }
     },
     {
@@ -1099,6 +971,70 @@
         "handle": "@secondcityto",
         "url": "https://www.instagram.com/secondcityto/",
         "label": "Second City Toronto (IG)"
+      }
+    },
+    {
+      "id": "revue-i-play-rocky-presented-on-35mm-1222",
+      "slug": "revue-i-play-rocky-presented-on-35mm",
+      "title": "I PLAY ROCKY – PRESENTED ON 35MM! — Revue Cinema",
+      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Tue Dec 22, 09:30 PM.",
+      "curatedNote": "Archival 35mm film print · 4 upcoming screenings · 400 Roncesvalles Ave.",
+      "category": "film",
+      "venueName": "Revue Cinema",
+      "address": "400 Roncesvalles Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Roncesvalles",
+      "lat": 43.6507,
+      "lng": -79.4508,
+      "startIso": "2026-12-22T21:30:00-05:00",
+      "priceLabel": "$14–$18 CAD",
+      "ageOrFormat": "35mm Print",
+      "lineup": [
+        "Revue Cinema"
+      ],
+      "source": "Revue Cinema",
+      "parentUrl": "https://revuecinema.ca/films/i-play-rocky/",
+      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2026/10/i_play_rocky_tmdb-xe5ty3lppzuyg7wkkthsuyhuahr-768x1152.jpg",
+      "tags": [
+        "Revue Cinema",
+        "35mm Print",
+        "Roncesvalles"
+      ],
+      "hype": {
+        "score": 89,
+        "tier": "high",
+        "rsvpCount": 265,
+        "velocityLabel": "+23/hr",
+        "sourceMentions": 2,
+        "capacityPct": 85,
+        "sparkline": [
+          45,
+          52,
+          60,
+          67,
+          74,
+          82,
+          89
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Revue Cinema",
+          "url": "https://revuecinema.ca/films/i-play-rocky/",
+          "kind": "primary"
+        },
+        {
+          "name": "Revue Cinema (IG)",
+          "handle": "@revuecinema",
+          "url": "https://www.instagram.com/revuecinema/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@revuecinema",
+        "url": "https://www.instagram.com/revuecinema/",
+        "label": "Revue Cinema (IG)"
       }
     },
     {
@@ -2055,8 +1991,8 @@
       "id": "ra-2603589",
       "slug": "ra-takeover-6ix-presents-nonchalant-nye-2603589",
       "title": "TAKEOVER 6IX presents NONCHALANT NYE",
-      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 343 people tracking this night on RA.",
-      "curatedNote": "343+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 345 people tracking this night on RA.",
+      "curatedNote": "345+ RSVPs & interested on Resident Advisor.",
       "category": "party_social",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -2081,13 +2017,13 @@
       "flyerUrl": "https://images.ra.co/be1af60ad486388fa923976079df08892fb36799.png",
       "tags": [
         "RA Live",
-        "343+ on RA",
+        "345+ on RA",
         "A_C_E."
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 343,
+        "rsvpCount": 345,
         "velocityLabel": "+29/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -2125,8 +2061,8 @@
       "id": "ra-2588773",
       "slug": "ra-format-unannounced-ii-2588773",
       "title": "FORMAT: UNANNOUNCED II",
-      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (370 interested).",
-      "curatedNote": "370+ RSVPs & interested on Resident Advisor.",
+      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (375 interested).",
+      "curatedNote": "375+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Downtown Toronto",
       "address": "Downtown, Toronto, ON",
@@ -2144,13 +2080,13 @@
       "flyerUrl": "https://images.ra.co/9741603174f7e3755f820985dba690926a6c4861.jpg",
       "tags": [
         "RA Live",
-        "370+ on RA"
+        "375+ on RA"
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 370,
-        "velocityLabel": "+31/hr",
+        "rsvpCount": 375,
+        "velocityLabel": "+32/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
         "sparkline": [
@@ -2187,8 +2123,8 @@
       "id": "ra-2589757",
       "slug": "ra-kruelty-2589757",
       "title": "KRUELTY",
-      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 392 people tracking this night on RA.",
-      "curatedNote": "392+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 394 people tracking this night on RA.",
+      "curatedNote": "394+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -2211,13 +2147,13 @@
       "flyerUrl": "https://images.ra.co/e964d4361ec3604cb16ac0b0378e51bdebfa175f.jpg",
       "tags": [
         "RA Live",
-        "392+ on RA",
+        "394+ on RA",
         "KRUELTY"
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 392,
+        "rsvpCount": 394,
         "velocityLabel": "+33/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -2250,6 +2186,56 @@
         "url": "https://www.instagram.com/resident_advisor/",
         "label": "Resident Advisor (IG)"
       }
+    },
+    {
+      "id": "luma-evt-5Q0BJMHqUBpLzFh",
+      "slug": "luma-innovate-toronto",
+      "title": "INNOVATE Toronto",
+      "summary": "Live Luma Toronto gathering at Toronto, ON (Downtown).",
+      "category": "networking",
+      "venueName": "Toronto, ON",
+      "address": "Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.65533,
+      "lng": -79.39119,
+      "startIso": "2026-12-22T23:00:00.000Z",
+      "endIso": "2026-12-23T02:00:00.000Z",
+      "priceLabel": "Ticketed (Luma)",
+      "ageOrFormat": "Ticketed",
+      "lineup": [],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/innovate-eu5g",
+      "flyerUrl": "https://images.lumacdn.com/api-uploads/w0/17bc5e55-1f47-4c6e-82af-e45aac80e04f.jpg",
+      "tags": [
+        "Luma Live",
+        "Downtown"
+      ],
+      "hype": {
+        "score": 86,
+        "tier": "high",
+        "rsvpCount": 254,
+        "velocityLabel": "+22/hr",
+        "sourceMentions": 2,
+        "capacityPct": 83,
+        "sparkline": [
+          42,
+          49,
+          57,
+          64,
+          71,
+          79,
+          86
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/innovate-eu5g",
+          "kind": "primary"
+        }
+      ]
     },
     {
       "id": "hf-a-christmas-carol-1222",
@@ -2412,7 +2398,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 171,
+        "rsvpCount": 173,
         "velocityLabel": "+15/hr",
         "sourceMentions": 4,
         "capacityPct": 81,
@@ -3448,7 +3434,7 @@
       ],
       "source": "MOCA Toronto",
       "parentUrl": "https://moca.ca/events/td-community-sunday/january-10/",
-      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/12/December-TD-Community-Sunday-Dec26_8787-scaled.jpg",
+      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/12/TD-August-9_7680.jpg",
       "tags": [
         "MOCA Toronto",
         "Contemporary Art",
@@ -3948,264 +3934,6 @@
       }
     },
     {
-      "id": "paradise-paper-tiger-1221",
-      "slug": "paradise-paper-tiger",
-      "title": "Paper Tiger — Paradise Theatre",
-      "summary": "All debts are paid in blood.",
-      "curatedNote": "Restored 1937 Art Deco cinema & bar · 1006 Bloor St W, Bloorcourt.",
-      "category": "film",
-      "venueName": "Paradise Theatre",
-      "address": "1006 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6612,
-      "lng": -79.4302,
-      "startIso": "2026-12-21T19:30:00-05:00",
-      "priceLabel": "$16–$22 CAD",
-      "ageOrFormat": "Art Deco Cinema",
-      "lineup": [
-        "Paradise Theatre"
-      ],
-      "source": "Paradise Theatre",
-      "parentUrl": "https://paradiseonbloor.com/movies/paper-tiger/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/12/04185447/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "tags": [
-        "Paradise Theatre",
-        "Cinema",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 215,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Paradise Theatre",
-          "url": "https://paradiseonbloor.com/movies/paper-tiger/",
-          "kind": "primary"
-        },
-        {
-          "name": "Paradise Theatre (IG)",
-          "handle": "@paradiseonbloor",
-          "url": "https://www.instagram.com/paradiseonbloor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@paradiseonbloor",
-        "url": "https://www.instagram.com/paradiseonbloor/",
-        "label": "Paradise Theatre (IG)"
-      }
-    },
-    {
-      "id": "paradise-brazil-1221",
-      "slug": "paradise-brazil",
-      "title": "Brazil — Paradise Theatre",
-      "summary": "It’s only a state of mind.",
-      "curatedNote": "Restored 1937 Art Deco cinema & bar · 1006 Bloor St W, Bloorcourt.",
-      "category": "film",
-      "venueName": "Paradise Theatre",
-      "address": "1006 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6612,
-      "lng": -79.4302,
-      "startIso": "2026-12-21T19:30:00-05:00",
-      "priceLabel": "$16–$22 CAD",
-      "ageOrFormat": "Art Deco Cinema",
-      "lineup": [
-        "Paradise Theatre"
-      ],
-      "source": "Paradise Theatre",
-      "parentUrl": "https://paradiseonbloor.com/movies/brazil/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/12/01145441/9IYyCLf5NNAQFK9pNtqzEU9HWzM-scaled.jpg",
-      "tags": [
-        "Paradise Theatre",
-        "Cinema",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 215,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Paradise Theatre",
-          "url": "https://paradiseonbloor.com/movies/brazil/",
-          "kind": "primary"
-        },
-        {
-          "name": "Paradise Theatre (IG)",
-          "handle": "@paradiseonbloor",
-          "url": "https://www.instagram.com/paradiseonbloor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@paradiseonbloor",
-        "url": "https://www.instagram.com/paradiseonbloor/",
-        "label": "Paradise Theatre (IG)"
-      }
-    },
-    {
-      "id": "cbar1-the-happy-hour-1221",
-      "slug": "cbar-the-happy-hour",
-      "title": "The Happy Hour",
-      "summary": "Drink deals and comedy? Don’t mind if we do! Join us for a good improv show on Industry Night at Com...",
-      "curatedNote": "Comedy Bar Bloor · $15 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Bloor",
-      "address": "945 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6615,
-      "lng": -79.4278,
-      "startIso": "2026-12-21T20:00:00-05:00",
-      "priceLabel": "$15 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "The Happy Hour",
-        "Comedy Bar Bloor"
-      ],
-      "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/the-happy-hour?ev=2026-12-21T20%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/HAPPY%20HOUR%202026%20-%201080x1080%20(1",
-      "tags": [
-        "Comedy Bar Bloor",
-        "Stand-Up & Improv",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/the-happy-hour?ev=2026-12-21T20%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
-      "id": "cbar2-studio-mondays-1221",
-      "slug": "cbar-studio-mondays",
-      "title": "STUDIO MONDAYS",
-      "summary": "HATE Mondays? Not anymore!Studio Mondays is CB PRO's weekly Monday night showcase, featuring THREE s...",
-      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2026-12-21T20:30:00-05:00",
-      "priceLabel": "$13 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "STUDIO MONDAYS",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/studio-mondays?ev=2026-12-21T20%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Studio%20Mondays%202025.png?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/studio-mondays?ev=2026-12-21T20%3A30%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
       "id": "akimbo-roda-medhat-horses",
       "slug": "akimbo-roda-medhat-horses",
       "title": "Roda Medhat: Horses",
@@ -4406,56 +4134,6 @@
         "url": "https://www.instagram.com/stacktmarket/",
         "label": "STACKT Market (IG)"
       }
-    },
-    {
-      "id": "luma-evt-5Q0BJMHqUBpLzFh",
-      "slug": "luma-innovate-toronto",
-      "title": "INNOVATE Toronto",
-      "summary": "Live Luma Toronto gathering at Toronto, ON (Downtown).",
-      "category": "networking",
-      "venueName": "Toronto, ON",
-      "address": "Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.65533,
-      "lng": -79.39119,
-      "startIso": "2026-12-22T23:00:00.000Z",
-      "endIso": "2026-12-23T02:00:00.000Z",
-      "priceLabel": "$20–$40 CAD (10 left)",
-      "ageOrFormat": "Ticketed",
-      "lineup": [],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/innovate-eu5g",
-      "flyerUrl": "https://images.lumacdn.com/api-uploads/w0/17bc5e55-1f47-4c6e-82af-e45aac80e04f.jpg",
-      "tags": [
-        "Luma Live",
-        "Downtown"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 231,
-        "velocityLabel": "+20/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/innovate-eu5g",
-          "kind": "primary"
-        }
-      ]
     },
     {
       "id": "revue-revue-event-nirvanna-the-band--1222",
@@ -4716,71 +4394,6 @@
       }
     },
     {
-      "id": "cbar2-comedy-bar-s-hot-mic-1222",
-      "slug": "cbar-comedy-bar-s-hot-mic",
-      "title": "COMEDY BAR’S HOT MIC",
-      "summary": "Get ready for the hottest night of the week at Comedy Bar’s Hot Mic - where exciting, emerging talen...",
-      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2026-12-22T20:30:00-05:00",
-      "priceLabel": "$13 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "COMEDY BAR’S HOT MIC",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/comedy-bars-hot-mic?ev=2026-12-22T20%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Comedy%20Bar&#39;s%20Hot%20Mic.png?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/comedy-bars-hot-mic?ev=2026-12-22T20%3A30%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
       "id": "drom-big-fam-jam-1222",
       "slug": "drom-big-fam-jam",
       "title": "Big Fam Jam @ Drom Taberna",
@@ -4977,6 +4590,71 @@
         "handle": "@akimboart",
         "url": "https://www.instagram.com/akimboart/",
         "label": "Akimbo Art (IG)"
+      }
+    },
+    {
+      "id": "cbar2-murder-at-a-comedy-show-ch-1223",
+      "slug": "cbar-murder-at-a-comedy-show-christmas-ed",
+      "title": "Murder At A Comedy Show: Christmas Edition",
+      "summary": "A lineup of comedians will take the stage and perform their regular stand-up sets, but hidden throug...",
+      "curatedNote": "Comedy Bar Danforth · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2026-12-23T19:00:00-05:00",
+      "priceLabel": "$20 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Murder At A Comedy Show: Christmas Edition",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/murder-at-a-comedy-show-danforth?ev=2026-12-23T19%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/4081%20(1",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/murder-at-a-comedy-show-danforth?ev=2026-12-23T19%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -5222,71 +4900,6 @@
         {
           "name": "Comedy Bar Bloor",
           "url": "https://comedybar.ca/shows/HYPE?ev=2026-12-23T20%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
-      "id": "cbar2-studio-wednesdays-1223",
-      "slug": "cbar-studio-wednesdays",
-      "title": "STUDIO WEDNESDAYS",
-      "summary": "Newsflash: Your week just peaked! Or at least, it's going to - with Studio Wednesdays! CB PRO's...",
-      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2026-12-23T20:30:00-05:00",
-      "priceLabel": "$13 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "STUDIO WEDNESDAYS",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/studio-wednesdays?ev=2026-12-23T20%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Studio%20Wednesdays%202025.png?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/studio-wednesdays?ev=2026-12-23T20%3A30%3A00",
           "kind": "primary"
         },
         {
@@ -6012,71 +5625,6 @@
       }
     },
     {
-      "id": "cbar2-studio-saturdays-1226",
-      "slug": "cbar-studio-saturdays",
-      "title": "STUDIO SATURDAYS",
-      "summary": "Saturday night's alright - FOR IMPROV!Well, more than alright - it's great! Cuz Studio Saturdays fea...",
-      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2026-12-26T18:00:00-05:00",
-      "priceLabel": "$13 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "STUDIO SATURDAYS",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/studio-saturdays?ev=2026-12-26T18%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/studio%20saturdays%20new.png?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/studio-saturdays?ev=2026-12-26T18%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
       "id": "cbar1-the-lineup-1226",
       "slug": "cbar-the-lineup",
       "title": "The Lineup",
@@ -6337,6 +5885,71 @@
       }
     },
     {
+      "id": "cbar2-crush-christmas-1226",
+      "slug": "cbar-crush-christmas",
+      "title": "CRUSH CHRISTMAS",
+      "summary": "Welcome to CRUSH CHRISTMAS, the hilarious, improv comedy show that joyfully roasts all the things yo...",
+      "curatedNote": "Comedy Bar Danforth · $23 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2026-12-26T20:00:00-05:00",
+      "priceLabel": "$23 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "CRUSH CHRISTMAS",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/crush-christmas?ev=2026-12-26T20%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/CC%20OCT%2018%20(Instagram%20Post%20(45",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/crush-christmas?ev=2026-12-26T20%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
       "id": "drom-flamenco-saturday-1226",
       "slug": "drom-flamenco-saturday",
       "title": "Flamenco Saturday @ Drom Taberna",
@@ -6451,71 +6064,6 @@
         {
           "name": "Comedy Bar Bloor",
           "url": "https://comedybar.ca/shows/the-rundown-the-best-of-comedy-bar?ev=2026-12-26T21%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
-      "id": "cbar2-house-party-1226",
-      "slug": "cbar-house-party",
-      "title": "HOUSE PARTY",
-      "summary": "Get ready for the wildest, most improvised house party you’ve ever been welcomed into because all of...",
-      "curatedNote": "Comedy Bar Danforth · $15 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2026-12-26T21:30:00-05:00",
-      "priceLabel": "$15 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "HOUSE PARTY",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/house-party?ev=2026-12-26T21%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/HOUSE%20PARTY_INSTAGRAM%20STORY.jpg?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/house-party?ev=2026-12-26T21%3A30%3A00",
           "kind": "primary"
         },
         {
@@ -6859,7 +6407,7 @@
       "id": "ra-2605433",
       "slug": "ra-404-kill-9-1-2605433",
       "title": "404: KILL 9 1",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), V (Toronto) at The Comfort Zone (Chinatown). 247 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), V (Toronto) at The Comfort Zone (Chinatown). 249 people tracking this night on RA.",
       "category": "warehouse",
       "venueName": "The Comfort Zone",
       "address": "480 Spadina Ave, Toronto",
@@ -6888,7 +6436,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 247,
+        "rsvpCount": 249,
         "velocityLabel": "+21/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -7116,6 +6664,71 @@
       }
     },
     {
+      "id": "cbar2-holly-jolly-improv-party-1227",
+      "slug": "cbar-holly-jolly-improv-party",
+      "title": "HOLLY JOLLY IMPROV PARTY",
+      "summary": "Holly Jolly Improv Party brings together all-star improvisers for a fast, festive, and totally famil...",
+      "curatedNote": "Comedy Bar Danforth · $15 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2026-12-27T17:00:00-05:00",
+      "priceLabel": "$15 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "HOLLY JOLLY IMPROV PARTY",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/holly-jolly-improv-party?ev=2026-12-27T17%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Holly%20Jolly%20Improv%20Party%20-%201080x1350.jpg?h=400",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 240,
+        "velocityLabel": "+20/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/holly-jolly-improv-party?ev=2026-12-27T17%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
       "id": "cbar1-canada-s-comedy-all-stars-1227",
       "slug": "cbar-canada-s-comedy-all-stars",
       "title": "Canada's Comedy All Stars",
@@ -7165,71 +6778,6 @@
         {
           "name": "Comedy Bar Bloor",
           "url": "https://comedybar.ca/shows/canadas-comedy-all-stars?ev=2026-12-27T19%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
-      "id": "cbar2-laughing-all-the-way-1227",
-      "slug": "cbar-laughing-all-the-way",
-      "title": "LAUGHING ALL THE WAY",
-      "summary": "Join us for a night of side-splitting laughter to close out the year! The show will feature an incre...",
-      "curatedNote": "Comedy Bar Danforth · $28 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2026-12-27T19:00:00-05:00",
-      "priceLabel": "$28 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "LAUGHING ALL THE WAY",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/laughing-all-the-way?ev=2026-12-27T19%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/IMG_3206.jpeg?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/laughing-all-the-way?ev=2026-12-27T19%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -7358,6 +6906,70 @@
         {
           "name": "Paradise Theatre",
           "url": "https://paradiseonbloor.com/movies/la-bola-negra/",
+          "kind": "primary"
+        },
+        {
+          "name": "Paradise Theatre (IG)",
+          "handle": "@paradiseonbloor",
+          "url": "https://www.instagram.com/paradiseonbloor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@paradiseonbloor",
+        "url": "https://www.instagram.com/paradiseonbloor/",
+        "label": "Paradise Theatre (IG)"
+      }
+    },
+    {
+      "id": "paradise-paper-tiger-1227",
+      "slug": "paradise-paper-tiger",
+      "title": "Paper Tiger — Paradise Theatre",
+      "summary": "All debts are paid in blood.",
+      "curatedNote": "Restored 1937 Art Deco cinema & bar · 1006 Bloor St W, Bloorcourt.",
+      "category": "film",
+      "venueName": "Paradise Theatre",
+      "address": "1006 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6612,
+      "lng": -79.4302,
+      "startIso": "2026-12-27T19:30:00-05:00",
+      "priceLabel": "$16–$22 CAD",
+      "ageOrFormat": "Art Deco Cinema",
+      "lineup": [
+        "Paradise Theatre"
+      ],
+      "source": "Paradise Theatre",
+      "parentUrl": "https://paradiseonbloor.com/movies/paper-tiger/",
+      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/12/04185447/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "tags": [
+        "Paradise Theatre",
+        "Cinema",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 215,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Paradise Theatre",
+          "url": "https://paradiseonbloor.com/movies/paper-tiger/",
           "kind": "primary"
         },
         {
@@ -7503,6 +7115,71 @@
       }
     },
     {
+      "id": "cbar2-another-red-hot-holiday-sh-1227",
+      "slug": "cbar-another-red-hot-holiday-show",
+      "title": "Another Red Hot Holiday Show",
+      "summary": "All the Sili Peppers are home for the holidays! Come out to Comedy Bar Danforth to laugh with them a...",
+      "curatedNote": "Comedy Bar Danforth · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2026-12-27T21:00:00-05:00",
+      "priceLabel": "$20 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Another Red Hot Holiday Show",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/another-red-hot-holiday-show?ev=2026-12-27T21%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Another%20red%20hot%20holiday%20show.jpeg?h=400",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/another-red-hot-holiday-show?ev=2026-12-27T21%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
       "id": "19hz-20261227-slander",
       "slug": "19hz-slander-1227",
       "title": "Slander",
@@ -7564,6 +7241,199 @@
         "handle": "@toronto_rave_community",
         "url": "https://www.instagram.com/toronto_rave_community/",
         "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
+      "id": "cbar1-late-mic-t-o-1227",
+      "slug": "cbar-late-mic-t-o",
+      "title": "Late Mic T.O.",
+      "summary": "Toronto's most chaotic late night talk show open mic! You never know who will drop by late mic.&nbsp...",
+      "curatedNote": "Comedy Bar Bloor · $10 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2026-12-27T22:00:00-05:00",
+      "priceLabel": "$10 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Late Mic T.O.",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/late-mic-to-bloor?ev=2026-12-27T22%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/LateMic_Sundays10.jpg?h=400",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/late-mic-to-bloor?ev=2026-12-27T22%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "revue-revue-event-the-twilight-saga--1228",
+      "slug": "revue-revue-event-the-twilight-saga-eclips",
+      "title": "Revue Event: THE TWILIGHT SAGA: ECLIPSE — Revue Cinema",
+      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Mon Dec 28, 06:30 PM.",
+      "curatedNote": "Independent repertory cinema · 1 upcoming screening · 400 Roncesvalles Ave.",
+      "category": "film",
+      "venueName": "Revue Cinema",
+      "address": "400 Roncesvalles Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Roncesvalles",
+      "lat": 43.6507,
+      "lng": -79.4508,
+      "startIso": "2026-12-28T18:30:00-05:00",
+      "priceLabel": "$14–$18 CAD",
+      "ageOrFormat": "Repertory Film",
+      "lineup": [
+        "Revue Cinema"
+      ],
+      "source": "Revue Cinema",
+      "parentUrl": "https://revuecinema.ca/films/special-event-the-twilight-saga-eclipse/",
+      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2024/11/the_twilight_saga_eclipse_tmdb-3mfm80dpzsqoxxuc2umvlirwx32.jpg",
+      "tags": [
+        "Revue Cinema",
+        "Repertory",
+        "Roncesvalles"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Revue Cinema",
+          "url": "https://revuecinema.ca/films/special-event-the-twilight-saga-eclipse/",
+          "kind": "primary"
+        },
+        {
+          "name": "Revue Cinema (IG)",
+          "handle": "@revuecinema",
+          "url": "https://www.instagram.com/revuecinema/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@revuecinema",
+        "url": "https://www.instagram.com/revuecinema/",
+        "label": "Revue Cinema (IG)"
+      }
+    },
+    {
+      "id": "paradise-a-league-of-their-own-1228",
+      "slug": "paradise-a-league-of-their-own",
+      "title": "A League of Their Own — Paradise Theatre",
+      "summary": "Once in a lifetime you get a chance to do something different.",
+      "curatedNote": "Restored 1937 Art Deco cinema & bar · 1006 Bloor St W, Bloorcourt.",
+      "category": "film",
+      "venueName": "Paradise Theatre",
+      "address": "1006 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6612,
+      "lng": -79.4302,
+      "startIso": "2026-12-28T19:30:00-05:00",
+      "priceLabel": "$16–$22 CAD",
+      "ageOrFormat": "Art Deco Cinema",
+      "lineup": [
+        "Paradise Theatre"
+      ],
+      "source": "Paradise Theatre",
+      "parentUrl": "https://paradiseonbloor.com/movies/a-league-of-their-own-2/",
+      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/12/14143913/kb2FuXGruaPA6ErjOpcifpCyPyY-scaled.jpg",
+      "tags": [
+        "Paradise Theatre",
+        "Cinema",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 215,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Paradise Theatre",
+          "url": "https://paradiseonbloor.com/movies/a-league-of-their-own-2/",
+          "kind": "primary"
+        },
+        {
+          "name": "Paradise Theatre (IG)",
+          "handle": "@paradiseonbloor",
+          "url": "https://www.instagram.com/paradiseonbloor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@paradiseonbloor",
+        "url": "https://www.instagram.com/paradiseonbloor/",
+        "label": "Paradise Theatre (IG)"
       }
     },
     {
@@ -7629,6 +7499,71 @@
         "handle": "@horseshoetavern",
         "url": "https://www.instagram.com/horseshoetavern/",
         "label": "Horseshoe Tavern (IG)"
+      }
+    },
+    {
+      "id": "cbar1-connect-four-ty-1228",
+      "slug": "cbar-connect-four-ty",
+      "title": "Connect Four-ty!",
+      "summary": "It's Connect Four-ty! $20 online, $22 at the doorVENUE INFORMATION AVAILABLE HERE",
+      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2026-12-28T21:30:00-05:00",
+      "priceLabel": "$20 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Connect Four-ty!",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/connect-four-ty-bloor?ev=2026-12-28T21%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Connect%20Four-ty.jpg?h=400",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/connect-four-ty-bloor?ev=2026-12-28T21%3A30%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -7890,6 +7825,71 @@
         "handle": "@garrisonto",
         "url": "https://www.instagram.com/garrisonto/",
         "label": "The Garrison (IG)"
+      }
+    },
+    {
+      "id": "cbar2-the-roll-players-1229",
+      "slug": "cbar-the-roll-players",
+      "title": "The Roll Players",
+      "summary": "Toronto's best improvisers play an actual game of Dungeons & Dragons - LIVE on stage!! Currently...",
+      "curatedNote": "Comedy Bar Danforth · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2026-12-29T20:30:00-05:00",
+      "priceLabel": "$20 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "The Roll Players",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/the-roll-players?ev=2026-12-29T20%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/CURSE%20OF%20STRAHD.jpg?h=400",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/the-roll-players?ev=2026-12-29T20%3A30%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -8223,7 +8223,7 @@
       "id": "ra-2600934",
       "slug": "ra-city-pool-warrior-and-1-800-sweat-rn-nye-2600934",
       "title": "City Pool Warrior and 1-800-SWEAT-RN: NYE",
-      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 165 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 166 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "Osler Records",
       "address": "2 A Osler St, Toronto, ON M6P 4A2, Canada",
@@ -8252,7 +8252,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 165,
+        "rsvpCount": 166,
         "velocityLabel": "+14/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -8290,7 +8290,7 @@
       "id": "ra-2605749",
       "slug": "ra-404-junkie-kid-2605749",
       "title": "404: Junkie Kid",
-      "summary": "Resident Advisor Toronto listing featuring Junkie Kid, Kyra Mastro, NPCgroove, R4TS at 821 Runnymede Rd (Downtown). 226 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Junkie Kid, Kyra Mastro, NPCgroove, R4TS at 821 Runnymede Rd (Downtown). 228 people tracking this night on RA.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -8320,7 +8320,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 226,
+        "rsvpCount": 228,
         "velocityLabel": "+19/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -8339,6 +8339,74 @@
         {
           "name": "Resident Advisor",
           "url": "https://ra.co/events/2605749",
+          "kind": "primary"
+        },
+        {
+          "name": "Resident Advisor (IG)",
+          "handle": "@resident_advisor",
+          "url": "https://www.instagram.com/resident_advisor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@resident_advisor",
+        "url": "https://www.instagram.com/resident_advisor/",
+        "label": "Resident Advisor (IG)"
+      }
+    },
+    {
+      "id": "ra-2604389",
+      "slug": "ra-boxed-in-2-a-holiday-rendezvous-2604389",
+      "title": "[_boxed in 2_]: a holiday rendezvous",
+      "summary": "Boxing Day brings more gifts to unwrap at Boxed In 2, as hometown heroes back for the holidays pair up with local heads for rare b2bs. (Note: An RA contributor is affiliated with this event)",
+      "curatedNote": "Resident Advisor Editor Pick",
+      "category": "warehouse",
+      "venueName": "1228 Dupont St.",
+      "address": "1228 Dupont St., Toronto, ON M6H 2A4",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Parkdale",
+      "lat": 43.64906,
+      "lng": -79.43916,
+      "startIso": "2026-12-26T22:00:00-05:00",
+      "endIso": "2026-12-27T04:30:00-05:00",
+      "priceLabel": "Ticketed (RA)",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Asha (4)",
+        "adobeprincess",
+        "Venus in Foil",
+        "florasystem"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2604389",
+      "flyerUrl": "https://images.ra.co/92c2d50e45623258fd1bdf760ec6a2e1c9b752b3.jpg",
+      "tags": [
+        "RA Live",
+        "Parkdale",
+        "Asha (4)"
+      ],
+      "hype": {
+        "score": 78,
+        "tier": "high",
+        "rsvpCount": 86,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 75,
+        "sparkline": [
+          34,
+          41,
+          49,
+          56,
+          63,
+          71,
+          78
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2604389",
           "kind": "primary"
         },
         {
@@ -8388,7 +8456,7 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 89,
+        "rsvpCount": 90,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
@@ -8456,7 +8524,7 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 127,
+        "rsvpCount": 128,
         "velocityLabel": "+11/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
@@ -8690,70 +8758,6 @@
         "handle": "@techtoronto",
         "url": "https://www.instagram.com/techtoronto/",
         "label": "Toronto AI & Tech (IG)"
-      }
-    },
-    {
-      "id": "19hz-20261222-rhythm-workshop-series-clu",
-      "slug": "19hz-rhythm-workshop-series-club-chec-1222",
-      "title": "Rhythm Workshop Series: Club Check",
-      "summary": "open format DJ workshop night at Rhythm (Downtown). Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Sound: open format DJ workshop",
-      "category": "warehouse",
-      "venueName": "Rhythm",
-      "address": "Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.64996,
-      "lng": -79.38119,
-      "startIso": "2026-12-22T18:00:00-05:00",
-      "priceLabel": "free w/rsvp",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Rhythm Workshop Series: Club Check"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://ra.co/events/2607080",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "open format DJ workshop",
-        "19+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 130,
-        "velocityLabel": "+11/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2607080",
-          "kind": "primary"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@toronto_rave_community",
-        "url": "https://www.instagram.com/toronto_rave_community/",
-        "label": "Toronto Electronic (IG)"
       }
     },
     {
@@ -9189,6 +9193,79 @@
       ]
     },
     {
+      "id": "19hz-20261227-break-for-love-holiday-par",
+      "slug": "19hz-break-for-love-holiday-party-w-s-1227",
+      "title": "Break For Love Holiday Party w/ Starting From Scratch, Dino & Terry, Dave Campbell, Yogi",
+      "summary": "house, club night at Harmony Social House (Downtown) presented by United Soul. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by United Soul · house, club.",
+      "category": "party_social",
+      "venueName": "Harmony Social House",
+      "address": "Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.6532,
+      "lng": -79.38045,
+      "startIso": "2026-12-27T22:00:00-05:00",
+      "priceLabel": "$28.40-34.10",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Break For Love Holiday Party",
+        "Starting From Scratch",
+        "Dino",
+        "Terry",
+        "Dave Campbell"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2586870",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "house",
+        "19+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 3,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2586870",
+          "kind": "primary"
+        },
+        {
+          "name": "Event Link",
+          "url": "https://unitedsoul.ca/",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
       "id": "luma-evt-MrHHjMwrRa1xybQ",
       "slug": "luma-crafts-hobbies-in-progress",
       "title": "Crafts & Hobbies in Progress",
@@ -9246,7 +9323,7 @@
       "id": "ra-2607666",
       "slug": "ra-nye-2027-w-sakiko-nagai-lily-gil-masuda-2607666",
       "title": "NYE 2027 w/Sakiko Nagai, Lily & GIL MASUDA",
-      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 100 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 102 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "915 Dupont, Unit 208",
       "address": "915 Dupont, Unit 208, Toronto, M6H 1Z1, CANADA",
@@ -9273,7 +9350,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 100,
+        "rsvpCount": 102,
         "velocityLabel": "+9/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -9701,7 +9778,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 41,
+        "rsvpCount": 44,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -9725,6 +9802,61 @@
       ]
     },
     {
+      "id": "luma-evt-8vq1ZEeOxgMXNl4",
+      "slug": "luma-snacks-and-games-w-designers",
+      "title": "snacks and games w/ designers",
+      "summary": "Live Luma Toronto gathering at Waterworks Food Hall (Queen West).",
+      "curatedNote": "Hosted by Allen Lu, Emaan Tariq, Mutammim on Luma Toronto.",
+      "category": "food_drink",
+      "venueName": "Waterworks Food Hall",
+      "address": "50 Brant St, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Queen West",
+      "lat": 43.64717,
+      "lng": -79.39941,
+      "startIso": "2026-12-23T23:00:00.000Z",
+      "endIso": "2026-12-24T01:00:00.000Z",
+      "priceLabel": "Free (Approval)",
+      "ageOrFormat": "RSVP Only",
+      "lineup": [
+        "Allen Lu",
+        "Emaan Tariq",
+        "Mutammim"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/kp26mqv0",
+      "flyerUrl": "https://images.lumacdn.com/uploads/my/95f61679-2cc6-4e9c-9575-1a62924510e3.png",
+      "tags": [
+        "Luma Live",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 69,
+        "tier": "elevated",
+        "rsvpCount": 41,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 66,
+        "sparkline": [
+          25,
+          32,
+          40,
+          47,
+          54,
+          62,
+          69
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/kp26mqv0",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "luma-evt-axCeghcVIFMI3DL",
       "slug": "luma-authors-at-caversham-vera-tarman-on-food-addiction-and-w",
       "title": "Authors at Caversham: Vera Tarman on food addiction and what Ozempic can't fix",
@@ -9739,7 +9871,7 @@
       "lng": -79.44055,
       "startIso": "2027-01-14T00:00:00.000Z",
       "endIso": "2027-01-14T02:00:00.000Z",
-      "priceLabel": "Free w/ RSVP (8 left)",
+      "priceLabel": "Free w/ RSVP (7 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Caversham Booksellers"
@@ -9754,7 +9886,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 52,
+        "rsvpCount": 53,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -9879,61 +10011,6 @@
         {
           "name": "Luma Toronto",
           "url": "https://lu.ma/0hks3wzj",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "id": "luma-evt-8vq1ZEeOxgMXNl4",
-      "slug": "luma-snacks-and-games-w-designers",
-      "title": "snacks and games w/ designers",
-      "summary": "Live Luma Toronto gathering at Waterworks Food Hall (Queen West).",
-      "curatedNote": "Hosted by Allen Lu, Emaan Tariq, Mutammim on Luma Toronto.",
-      "category": "food_drink",
-      "venueName": "Waterworks Food Hall",
-      "address": "50 Brant St, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Queen West",
-      "lat": 43.64717,
-      "lng": -79.39941,
-      "startIso": "2026-12-23T23:00:00.000Z",
-      "endIso": "2026-12-24T01:00:00.000Z",
-      "priceLabel": "Free (Approval) (15 left)",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Allen Lu",
-        "Emaan Tariq",
-        "Mutammim"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/kp26mqv0",
-      "flyerUrl": "https://images.lumacdn.com/uploads/my/95f61679-2cc6-4e9c-9575-1a62924510e3.png",
-      "tags": [
-        "Luma Live",
-        "Queen West"
-      ],
-      "hype": {
-        "score": 63,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 60,
-        "sparkline": [
-          20,
-          27,
-          34,
-          42,
-          49,
-          56,
-          63
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/kp26mqv0",
           "kind": "primary"
         }
       ]
@@ -10108,60 +10185,6 @@
         "url": "https://www.instagram.com/resident_advisor/",
         "label": "Resident Advisor (IG)"
       }
-    },
-    {
-      "id": "luma-evt-Z4fBLd5GQmczjqn",
-      "slug": "luma-side-project-social",
-      "title": "Side Project Social",
-      "summary": "Live Luma Toronto gathering at 1RG (Dundas West).",
-      "curatedNote": "Hosted by Team 1RG, Henry Wilkinson on Luma Toronto.",
-      "category": "party_social",
-      "venueName": "1RG",
-      "address": "2567 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.66251,
-      "lng": -79.45621,
-      "startIso": "2027-01-07T23:00:00.000Z",
-      "endIso": "2027-01-08T02:00:00.000Z",
-      "priceLabel": "Free w/ RSVP",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Team 1RG",
-        "Henry Wilkinson"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/1rg-6m0d",
-      "flyerUrl": "https://images.lumacdn.com/uploads/w7/4c6712d1-ffae-4abb-879a-8028c104d82a.png",
-      "tags": [
-        "Luma Live",
-        "Dundas West"
-      ],
-      "hype": {
-        "score": 63,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 60,
-        "sparkline": [
-          20,
-          27,
-          34,
-          42,
-          49,
-          56,
-          63
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/1rg-6m0d",
-          "kind": "primary"
-        }
-      ]
     }
   ]
 }
