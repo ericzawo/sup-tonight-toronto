@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Pull live Toronto events from 17 feeds + 12 Substacks
+      - name: Pull live Toronto events from 26 feeds + 12 Substacks
         run: node scripts/ingest-live-toronto.mjs
 
       - name: Commit refreshed live-events.json
