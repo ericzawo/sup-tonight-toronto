@@ -2856,46 +2856,17 @@ async function fetchTorontoSubstacks() {
         let pubDate = '';
         let desc = pub.focus;
 
-        // Tier 1: Direct RSS /feed
-        try {
-          const ctrl = new AbortController();
-          const timer = setTimeout(() => ctrl.abort(), 7000);
-          const res = await fetch(pub.feedUrl, {
-            signal: ctrl.signal,
-            headers: {
-              'User-Agent': BROWSER_UA,
-              Accept: 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
-              'Accept-Language': 'en-CA,en;q=0.9',
-            },
-          });
-          clearTimeout(timer);
-          if (res.ok) {
-            const xml = await res.text();
-            const item = xml.match(/<item>([\s\S]*?)<\/item>/i)?.[1];
-            if (item) {
-              title = decodeHtml(
-                item.match(/<title><!\[CDATA\[([\s\S]*?)\]\]><\/title>/i)?.[1] ||
-                  item.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ||
-                  pub.name
-              );
-              link = (item.match(/<link>([\s\S]*?)<\/link>/i)?.[1] || pub.siteUrl).trim();
-              pubDate = (item.match(/<pubDate>([\s\S]*?)<\/pubDate>/i)?.[1] || '').trim();
-              desc = decodeHtml(
-                item.match(/<description><!\[CDATA\[([\s\S]*?)\]\]><\/description>/i)?.[1] ||
-                  item.match(/<description>([\s\S]*?)<\/description>/i)?.[1] ||
-                  pub.focus
-              ).slice(0, 180);
-            }
-          }
-        } catch {}
-
-        // Tier 2: Substack JSON Archive API fallback
-        if (!title && /substack\.com/i.test(pub.siteUrl)) {
+        // Tier 1 (Substack): Lightweight JSON Archive API (~8KB vs 800KB RSS XML — avoids CI timeouts!)
+        if (/substack\.com/i.test(pub.siteUrl)) {
           try {
+            const ctrl = new AbortController();
+            const timer = setTimeout(() => ctrl.abort(), 11000);
             const apiBase = pub.siteUrl.replace(/\/$/, '');
             const apiRes = await fetch(`${apiBase}/api/v1/archive?sort=new&limit=1`, {
+              signal: ctrl.signal,
               headers: { 'User-Agent': BROWSER_UA, Accept: 'application/json' },
             });
+            clearTimeout(timer);
             if (apiRes.ok) {
               const json = await apiRes.json();
               const post = Array.isArray(json) ? json[0] : json?.posts?.[0];
@@ -2904,6 +2875,41 @@ async function fetchTorontoSubstacks() {
                 link = post.canonical_url || `${apiBase}/p/${post.slug || ''}`;
                 pubDate = post.post_date || '';
                 desc = decodeHtml(post.subtitle || post.truncated_body_text || pub.focus).slice(0, 180);
+              }
+            }
+          } catch {}
+        }
+
+        // Tier 2: Direct RSS /feed
+        if (!title) {
+          try {
+            const ctrl = new AbortController();
+            const timer = setTimeout(() => ctrl.abort(), 11000);
+            const res = await fetch(pub.feedUrl, {
+              signal: ctrl.signal,
+              headers: {
+                'User-Agent': BROWSER_UA,
+                Accept: 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+                'Accept-Language': 'en-CA,en;q=0.9',
+              },
+            });
+            clearTimeout(timer);
+            if (res.ok) {
+              const xml = await res.text();
+              const item = xml.match(/<item>([\s\S]*?)<\/item>/i)?.[1];
+              if (item) {
+                title = decodeHtml(
+                  item.match(/<title><!\[CDATA\[([\s\S]*?)\]\]><\/title>/i)?.[1] ||
+                    item.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ||
+                    pub.name
+                );
+                link = (item.match(/<link>([\s\S]*?)<\/link>/i)?.[1] || pub.siteUrl).trim();
+                pubDate = (item.match(/<pubDate>([\s\S]*?)<\/pubDate>/i)?.[1] || '').trim();
+                desc = decodeHtml(
+                  item.match(/<description><!\[CDATA\[([\s\S]*?)\]\]><\/description>/i)?.[1] ||
+                    item.match(/<description>([\s\S]*?)<\/description>/i)?.[1] ||
+                    pub.focus
+                ).slice(0, 180);
               }
             }
           } catch {}
@@ -3062,12 +3068,23 @@ async function main() {
   ]);
 
   let substackDispatches = substackResult.dispatches || [];
-  if (!substackDispatches.length && fs.existsSync(OUT_PATH)) {
+  if (substackDispatches.length < TORONTO_SUBSTACK_FEEDS.length && fs.existsSync(OUT_PATH)) {
     try {
       const prev = JSON.parse(fs.readFileSync(OUT_PATH, 'utf-8'));
       if (Array.isArray(prev.substackDispatches) && prev.substackDispatches.length) {
-        substackDispatches = prev.substackDispatches;
-        console.log(`[ingest] Preserved ${substackDispatches.length} cached Toronto dispatches after transient empty fetch.`);
+        const byName = new Map(substackDispatches.map((d) => [d.name, d]));
+        let restored = 0;
+        for (const cached of prev.substackDispatches) {
+          if (cached?.name && !byName.has(cached.name)) {
+            byName.set(cached.name, cached);
+            restored++;
+          }
+        }
+        if (restored > 0) {
+          const order = new Map(TORONTO_SUBSTACK_FEEDS.map((p, idx) => [p.name, idx]));
+          substackDispatches = [...byName.values()].sort((a, b) => (order.get(a.name) ?? 99) - (order.get(b.name) ?? 99));
+          console.log(`[ingest] Preserved ${restored} cached Toronto dispatches after partial transient timeout (total ${substackDispatches.length}/${TORONTO_SUBSTACK_FEEDS.length}).`);
+        }
       }
     } catch {}
   }

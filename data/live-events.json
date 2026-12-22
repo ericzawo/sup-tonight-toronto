@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:03:29.737Z",
+  "updatedAt": "2026-12-22T06:07:32.398Z",
   "weather": {
     "tempC": 0,
     "feelsC": -3,
@@ -41,7 +41,7 @@
     "stacktMarket": 5,
     "theDrakeHotel": 3,
     "harbourfrontCentre": 7,
-    "substackPubs": 9
+    "substackPubs": 12
   },
   "substackDispatches": [
     {
@@ -51,8 +51,30 @@
       "focus": "Curated weekly calendar of Toronto indie shows, underground parties, film nights & neighborhood gems.",
       "latestTitle": "Toronto Event Generator: December 21, 2026",
       "latestUrl": "https://torontoeventgenerator.substack.com/p/toronto-event-generator-december-397",
-      "latestDate": "2026-12-21T23:31:28.000Z",
+      "latestDate": "2026-12-21T23:31:28.116Z",
       "latestSnippet": "Only 34 more days till Tu Be’Shvat!!",
+      "eventsParsed": 0
+    },
+    {
+      "name": "Taste Buds (TasteToronto)",
+      "author": "TasteToronto",
+      "siteUrl": "https://tastetoronto.substack.com/",
+      "focus": "New Toronto restaurant openings, smash burgers, cocktail bars, pop-up dinners & culinary dispatches.",
+      "latestTitle": "Burger Crew Smashes onto College, Kōyō Lands on The Queensway and a Mint Pain Suisse Worth the Trip",
+      "latestUrl": "https://tastetoronto.substack.com/p/burger-crew-smashes-onto-college",
+      "latestDate": "2026-12-15T17:02:10.073Z",
+      "latestSnippet": "Plus: Ariete e Toro closes its Dundas West shop, Bernhardt's trades chicken for prime rib on New Year's Eve, and Cono teams up with Gateau Ghost.",
+      "eventsParsed": 0
+    },
+    {
+      "name": "Arts Near You: Toronto",
+      "author": "Arts Near You",
+      "siteUrl": "https://anytoronto.substack.com/",
+      "focus": "Daily curated digest of Toronto gallery exhibitions, artist talks, theatre & literary openings.",
+      "latestTitle": "Good Morning! — 21/12/2026",
+      "latestUrl": "https://anytoronto.substack.com/p/good-morning-21122026",
+      "latestDate": "2026-12-21T11:01:57.213Z",
+      "latestSnippet": "🎵 “Way Down Hadestown” — Anaïs Mitchell 📝 “Helen Considers Leaving Troy” — Jeanann Verlee",
       "eventsParsed": 0
     },
     {
@@ -62,7 +84,7 @@
       "focus": "Toronto live music history, indie rock criticism, playlists & Canadian music deep-dives.",
       "latestTitle": "2026 playlists",
       "latestUrl": "https://michaelbarclay.substack.com/p/2026-playlists",
-      "latestDate": "2026-12-19T20:59:09.000Z",
+      "latestDate": "2026-12-19T20:59:09.857Z",
       "latestSnippet": "Mixtapes for xmas",
       "eventsParsed": 0
     },
@@ -73,8 +95,8 @@
       "focus": "Opinionated Toronto dining, neighborhood lunch spots, bars & city food culture.",
       "latestTitle": "The Second Annual Michael Awards for Achievement in Lunch & Libations",
       "latestUrl": "https://mikeylikeyllc.substack.com/p/the-second-annual-michael-awards",
-      "latestDate": "2026-12-19T12:07:28.000Z",
-      "latestSnippet": "Who will be certified Mikey Likey? Who be crowned best new sandwich shop? Who will make it through my arm-chair anthropologizing without their eyes glazing over? Read on to find ou",
+      "latestDate": "2026-12-19T12:07:28.067Z",
+      "latestSnippet": "Who will be certified Mikey Likey? Who will be crowned best new sandwich shop? Who will make it through my arm-chair anthropologizing without their eyes glazing over? Read on to fi",
       "eventsParsed": 0
     },
     {
@@ -84,8 +106,19 @@
       "focus": "Weekly roundup of every indie play, comedy showcase & stage production running across Toronto.",
       "latestTitle": "The Toronto Theatre Guide: December 21st to December 27th 2026",
       "latestUrl": "https://thetorontotheatreguide.substack.com/p/the-toronto-theatre-guide-december-c9b",
-      "latestDate": "2026-12-21T17:25:22.000Z",
+      "latestDate": "2026-12-21T17:25:22.113Z",
       "latestSnippet": "A weekly guide to the city’s vibrant offerings of musicals and traditional plays. From Mirvish shows to small indie theatre productions, we track every stage within approximately 5",
+      "eventsParsed": 0
+    },
+    {
+      "name": "Not Dead Yet",
+      "author": "Not Dead Yet Toronto",
+      "siteUrl": "https://ndygigs.substack.com/",
+      "focus": "Toronto DIY punk, hardcore, post-punk & underground gig announcements and zine notes.",
+      "latestTitle": "#48 A Record Year",
+      "latestUrl": "https://ndygigs.substack.com/p/48-a-record-year",
+      "latestDate": "2026-11-13T14:51:09.294Z",
+      "latestSnippet": "And it’s not over",
       "eventsParsed": 0
     },
     {
@@ -95,8 +128,8 @@
       "focus": "Toronto & Canadian tech, founders, AI startups, venture capital & founder community rundowns.",
       "latestTitle": "The Rundown 12/21/26: 2027 Predictions Rundown",
       "latestUrl": "https://tanktalks.substack.com/p/the-rundown-122126-2027-predictions",
-      "latestDate": "2026-12-21T15:50:08.000Z",
-      "latestSnippet": "Watch now (40 mins) | Episode 359 - Matt and John have put their predictions on the record. Now, the countdown begins.",
+      "latestDate": "2026-12-21T15:50:08.839Z",
+      "latestSnippet": "Episode 359 - Matt and John have put their predictions on the record. Now, the countdown begins.",
       "eventsParsed": 0
     },
     {
