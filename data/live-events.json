@@ -1,31 +1,30 @@
 {
-  "updatedAt": "2026-12-23T18:38:29.427Z",
+  "updatedAt": "2026-12-23T23:57:08.067Z",
   "weather": {
-    "tempC": 7,
-    "feelsC": 3,
-    "tempF": 45,
-    "feelsF": 38,
-    "feelsLikeF": 38,
+    "tempC": 1,
+    "feelsC": -3,
+    "tempF": 34,
+    "feelsF": 27,
+    "feelsLikeF": 27,
     "windKmh": 16,
     "windMph": 10,
-    "label": "Overcast",
-    "condition": "Overcast",
-    "icon": "☁️",
-    "isDay": true,
-    "city": "Toronto, ON",
-    "updatedAt": "2026-12-23T13:30"
+    "label": "Clear Night",
+    "condition": "Clear Night",
+    "icon": "🌙",
+    "isDay": false,
+    "city": "Toronto, ON"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 32,
     "hz19": 26,
-    "lumaDiscover": 22,
+    "lumaDiscover": 26,
     "lumaTechCalendars": 8,
     "horseshoeTavern": 10,
     "leesPalace": 10,
     "theRex": 8,
     "elMocambo": 1,
     "dromTaberna": 5,
-    "phoenixConcertTheatre": 5,
+    "phoenixConcertTheatre": 0,
     "theGarrison": 8,
     "theBabyG": 3,
     "concertsTO": 10,
@@ -51,7 +50,7 @@
       "focus": "Curated weekly calendar of Toronto indie shows, underground parties, film nights & neighborhood gems.",
       "latestTitle": "Toronto Event Generator: December 21, 2026",
       "latestUrl": "https://torontoeventgenerator.substack.com/p/toronto-event-generator-december-397",
-      "latestDate": "2026-12-21T23:31:28.000Z",
+      "latestDate": "2026-12-21T23:31:28.116Z",
       "latestSnippet": "Only 34 more days till Tu Be’Shvat!!",
       "eventsParsed": 0
     },
@@ -62,7 +61,7 @@
       "focus": "New Toronto restaurant openings, smash burgers, cocktail bars, pop-up dinners & culinary dispatches.",
       "latestTitle": "Burger Crew Smashes onto College, Kōyō Lands on The Queensway and a Mint Pain Suisse Worth the Trip",
       "latestUrl": "https://tastetoronto.substack.com/p/burger-crew-smashes-onto-college",
-      "latestDate": "2026-12-15T17:02:10.000Z",
+      "latestDate": "2026-12-15T17:02:10.073Z",
       "latestSnippet": "Plus: Ariete e Toro closes its Dundas West shop, Bernhardt's trades chicken for prime rib on New Year's Eve, and Cono teams up with Gateau Ghost.",
       "eventsParsed": 0
     },
@@ -71,10 +70,10 @@
       "author": "Arts Near You",
       "siteUrl": "https://anytoronto.substack.com/",
       "focus": "Daily curated digest of Toronto gallery exhibitions, artist talks, theatre & literary openings.",
-      "latestTitle": "Good Morning! — 22/12/2026",
-      "latestUrl": "https://anytoronto.substack.com/p/good-morning-22122026",
-      "latestDate": "2026-12-22T11:02:06.000Z",
-      "latestSnippet": "🎵 “mes nuits à toi” — Alma Rechtman 📝 “Night Was Done” — Mikhail Kuzmin",
+      "latestTitle": "The Coffee Break: Music Toronto’s Patty Jarvis",
+      "latestUrl": "https://anytoronto.substack.com/p/the-coffee-break-music-torontos-patty",
+      "latestDate": "2026-12-23T19:07:36.063Z",
+      "latestSnippet": "INTERVIEW — On the work behind the curtain, helping kids to write and perform their own music, and why collaboration is “the thing that will save us”",
       "eventsParsed": 0
     },
     {
@@ -84,7 +83,7 @@
       "focus": "Toronto live music history, indie rock criticism, playlists & Canadian music deep-dives.",
       "latestTitle": "2026 playlists",
       "latestUrl": "https://michaelbarclay.substack.com/p/2026-playlists",
-      "latestDate": "2026-12-19T20:59:09.000Z",
+      "latestDate": "2026-12-19T20:59:09.857Z",
       "latestSnippet": "Mixtapes for xmas",
       "eventsParsed": 0
     },
@@ -95,8 +94,8 @@
       "focus": "Opinionated Toronto dining, neighborhood lunch spots, bars & city food culture.",
       "latestTitle": "The Second Annual Michael Awards for Achievement in Lunch & Libations",
       "latestUrl": "https://mikeylikeyllc.substack.com/p/the-second-annual-michael-awards",
-      "latestDate": "2026-12-19T12:07:28.000Z",
-      "latestSnippet": "Who will be certified Mikey Likey? Who be crowned best new sandwich shop? Who will make it through my arm-chair anthropologizing without their eyes glazing over? Read on to find ou",
+      "latestDate": "2026-12-19T12:07:28.067Z",
+      "latestSnippet": "Who will be certified Mikey Likey? Who will be crowned best new sandwich shop? Who will make it through my arm-chair anthropologizing without their eyes glazing over? Read on to fi",
       "eventsParsed": 0
     },
     {
@@ -106,7 +105,7 @@
       "focus": "Weekly roundup of every indie play, comedy showcase & stage production running across Toronto.",
       "latestTitle": "The Toronto Theatre Guide: December 21st to December 27th 2026",
       "latestUrl": "https://thetorontotheatreguide.substack.com/p/the-toronto-theatre-guide-december-c9b",
-      "latestDate": "2026-12-21T17:25:22.000Z",
+      "latestDate": "2026-12-21T17:25:22.113Z",
       "latestSnippet": "A weekly guide to the city’s vibrant offerings of musicals and traditional plays. From Mirvish shows to small indie theatre productions, we track every stage within approximately 5",
       "eventsParsed": 0
     },
@@ -117,7 +116,7 @@
       "focus": "Toronto DIY punk, hardcore, post-punk & underground gig announcements and zine notes.",
       "latestTitle": "#48 A Record Year",
       "latestUrl": "https://ndygigs.substack.com/p/48-a-record-year",
-      "latestDate": "2026-11-13T14:51:09.000Z",
+      "latestDate": "2026-11-13T14:51:09.294Z",
       "latestSnippet": "And it’s not over",
       "eventsParsed": 0
     },
@@ -126,10 +125,10 @@
       "author": "Matt Cohen",
       "siteUrl": "https://tanktalks.substack.com/",
       "focus": "Toronto & Canadian tech, founders, AI startups, venture capital & founder community rundowns.",
-      "latestTitle": "The Rundown 12/21/26: 2027 Predictions Rundown",
-      "latestUrl": "https://tanktalks.substack.com/p/the-rundown-122126-2027-predictions",
-      "latestDate": "2026-12-21T15:50:08.000Z",
-      "latestSnippet": "Watch now (40 mins) | Episode 359 - Matt and John have put their predictions on the record. Now, the countdown begins.",
+      "latestTitle": "Building at the Frontier: Superintelligence, Drone Manufacturing, and Why Canadian Founders Should Think Global | Ali Asaria & Kath Intson",
+      "latestUrl": "https://tanktalks.substack.com/p/building-at-the-frontier-superintelligence",
+      "latestDate": "2026-12-23T14:02:37.688Z",
+      "latestSnippet": "Episode 360 - Inside the race to shape global power through AI breakthroughs, autonomous agents, and next-generation defense technology.",
       "eventsParsed": 0
     },
     {
@@ -170,10 +169,10 @@
       "author": "Streets of Toronto",
       "siteUrl": "https://streetsoftoronto.com/",
       "focus": "Toronto neighborhood news, dining guides, weekend events & local lifestyle picks.",
-      "latestTitle": "10 free things to do on New Year’s Eve in Toronto",
-      "latestUrl": "https://streetsoftoronto.com/toronto-culture/10-free-things-to-do-on-new-years-eve-in-toronto/",
-      "latestDate": "2026-12-23T18:27:13.000Z",
-      "latestSnippet": "Looking to ring in the New Year without breaking the bank? Toronto has you covered with a range of free events that’ll help you celebrate in any style. Whether you’re into live mus",
+      "latestTitle": "10 restaurants where you can pop the bubbly on New Year’s Eve in Toronto",
+      "latestUrl": "https://streetsoftoronto.com/food/restaurants/10-restaurants-where-you-can-pop-the-bubbly-on-new-years-eve-in-toronto/",
+      "latestDate": "2026-12-23T20:35:15.000Z",
+      "latestSnippet": "There is no point in getting dressed up to watch 2026 end if you are not going to eat well while doing it. Across Toronto, restaurants are planning special New Year’s Eve menus for",
       "eventsParsed": 0
     }
   ],
@@ -183,8 +182,8 @@
       "id": "ra-2577468",
       "slug": "ra-takeover-6ix-presents-boxing-day-special-w-eczodia-4-hr--2577468",
       "title": "TAKEOVER 6IX presents BOXING DAY SPECIAL w/ ECZODIA [ 4 HR SET ]",
-      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 1,580 people tracking this night on RA.",
-      "curatedNote": "1,580+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 1,601 people tracking this night on RA.",
+      "curatedNote": "1,601+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "Liberty Grand",
       "address": "25 British Columbia Rd, Toronto",
@@ -204,14 +203,14 @@
       "flyerUrl": "https://images.ra.co/4a61853a3e621b4e34910060b3554b50b98a0352.png",
       "tags": [
         "RA Live",
-        "1580+ on RA",
+        "1601+ on RA",
         "ECZODIA"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1580,
-        "velocityLabel": "+134/hr",
+        "rsvpCount": 1601,
+        "velocityLabel": "+136/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -271,14 +270,14 @@
       "flyerUrl": "https://images.ra.co/03045a4cbee622c4c31cba03c65cc3d25059642e.jpg",
       "tags": [
         "RA Live",
-        "622+ on RA",
+        "632+ on RA",
         "D.Dan"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 622,
-        "velocityLabel": "+53/hr",
+        "rsvpCount": 632,
+        "velocityLabel": "+54/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -341,14 +340,14 @@
       "flyerUrl": "https://images.ra.co/b9838987659835ca7eb8b3604ee451f5a222ffa4.jpg",
       "tags": [
         "RA Live",
-        "729+ on RA",
+        "741+ on RA",
         "Ciel"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 729,
-        "velocityLabel": "+62/hr",
+        "rsvpCount": 741,
+        "velocityLabel": "+63/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -411,14 +410,14 @@
       "flyerUrl": "https://images.ra.co/1026bbf1a8f252fb052e08f3cf68e552d8f35e46.jpg",
       "tags": [
         "RA Live",
-        "472+ on RA",
+        "480+ on RA",
         "Alx Hale"
       ],
       "hype": {
         "score": 97,
         "tier": "critical",
-        "rsvpCount": 472,
-        "velocityLabel": "+40/hr",
+        "rsvpCount": 480,
+        "velocityLabel": "+41/hr",
         "sourceMentions": 4,
         "capacityPct": 91,
         "sparkline": [
@@ -455,8 +454,8 @@
       "id": "ra-2586528",
       "slug": "ra-reset-2586528",
       "title": "RESET",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 648 people tracking this night on RA.",
-      "curatedNote": "648+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 658 people tracking this night on RA.",
+      "curatedNote": "658+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - St Lawrence North Market",
       "address": "St. Lawrence, Toronto, ON",
@@ -479,14 +478,14 @@
       "flyerUrl": "https://images.ra.co/4e6abc5979b284b2689c8f9388b419ada386017b.jpg",
       "tags": [
         "RA Live",
-        "648+ on RA",
+        "658+ on RA",
         "KILL 9 1"
       ],
       "hype": {
         "score": 96,
         "tier": "critical",
-        "rsvpCount": 648,
-        "velocityLabel": "+55/hr",
+        "rsvpCount": 658,
+        "velocityLabel": "+56/hr",
         "sourceMentions": 3,
         "capacityPct": 92,
         "sparkline": [
@@ -523,8 +522,8 @@
       "id": "ra-2589757",
       "slug": "ra-kruelty-2589757",
       "title": "KRUELTY",
-      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 400 people tracking this night on RA.",
-      "curatedNote": "400+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 405 people tracking this night on RA.",
+      "curatedNote": "405+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -547,13 +546,13 @@
       "flyerUrl": "https://images.ra.co/e964d4361ec3604cb16ac0b0378e51bdebfa175f.jpg",
       "tags": [
         "RA Live",
-        "400+ on RA",
+        "405+ on RA",
         "KRUELTY"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 400,
+        "rsvpCount": 405,
         "velocityLabel": "+34/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
@@ -847,7 +846,7 @@
       "slug": "hf-skate-by-the-lake",
       "title": "Skate by the Lake",
       "summary": "Waterfront arts, skating & cultural programming at Harbourfront Centre (Recreation · Skating).",
-      "curatedNote": "Wednesday, December 23, 2026 · 235 Queens Quay W · FREE*.",
+      "curatedNote": "Wednesday, December 23, 2026 · 235 Queens Quay W · Harbourfront Centre.",
       "category": "outdoors",
       "venueName": "Harbourfront Centre",
       "address": "235 Queens Quay W, Toronto",
@@ -856,7 +855,7 @@
       "lat": 43.6387,
       "lng": -79.3822,
       "startIso": "2026-12-23T13:00:00-05:00",
-      "priceLabel": "Free Entry",
+      "priceLabel": "See Tickets",
       "ageOrFormat": "All Ages · Waterfront",
       "lineup": [
         "Harbourfront Centre"
@@ -2059,8 +2058,8 @@
       "id": "ra-2603589",
       "slug": "ra-takeover-6ix-presents-nonchalant-nye-2603589",
       "title": "TAKEOVER 6IX presents NONCHALANT NYE",
-      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 357 people tracking this night on RA.",
-      "curatedNote": "357+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 362 people tracking this night on RA.",
+      "curatedNote": "362+ RSVPs & interested on Resident Advisor.",
       "category": "party_social",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -2085,14 +2084,14 @@
       "flyerUrl": "https://images.ra.co/be1af60ad486388fa923976079df08892fb36799.png",
       "tags": [
         "RA Live",
-        "357+ on RA",
+        "362+ on RA",
         "A_C_E."
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 357,
-        "velocityLabel": "+30/hr",
+        "rsvpCount": 362,
+        "velocityLabel": "+31/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
         "sparkline": [
@@ -2129,8 +2128,8 @@
       "id": "ra-2588773",
       "slug": "ra-format-unannounced-ii-2588773",
       "title": "FORMAT: UNANNOUNCED II",
-      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (385 interested).",
-      "curatedNote": "385+ RSVPs & interested on Resident Advisor.",
+      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (393 interested).",
+      "curatedNote": "393+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Downtown Toronto",
       "address": "Downtown, Toronto, ON",
@@ -2148,12 +2147,12 @@
       "flyerUrl": "https://images.ra.co/9741603174f7e3755f820985dba690926a6c4861.jpg",
       "tags": [
         "RA Live",
-        "385+ on RA"
+        "393+ on RA"
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 385,
+        "rsvpCount": 393,
         "velocityLabel": "+33/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -2348,7 +2347,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 184,
+        "rsvpCount": 188,
         "velocityLabel": "+16/hr",
         "sourceMentions": 4,
         "capacityPct": 81,
@@ -2396,8 +2395,8 @@
       "id": "ra-2605433",
       "slug": "ra-404-kill-9-1-2605433",
       "title": "404: KILL 9 1",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), V (Toronto) at The Comfort Zone (Chinatown). 289 people tracking this night on RA.",
-      "curatedNote": "289+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), V (Toronto) at The Comfort Zone (Chinatown). 294 people tracking this night on RA.",
+      "curatedNote": "294+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "The Comfort Zone",
       "address": "480 Spadina Ave, Toronto",
@@ -2426,7 +2425,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 289,
+        "rsvpCount": 294,
         "velocityLabel": "+25/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
@@ -2529,8 +2528,8 @@
       "id": "ra-2605749",
       "slug": "ra-404-junkie-kid-2605749",
       "title": "404: Junkie Kid",
-      "summary": "Resident Advisor Toronto listing featuring Junkie Kid, Kyra Mastro, NPCgroove, R4TS at 821 Runnymede Rd (Downtown). 258 people tracking this night on RA.",
-      "curatedNote": "258+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring Junkie Kid, Kyra Mastro, NPCgroove, R4TS at 821 Runnymede Rd (Downtown). 260 people tracking this night on RA.",
+      "curatedNote": "260+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -2560,7 +2559,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 258,
+        "rsvpCount": 260,
         "velocityLabel": "+22/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
@@ -3708,7 +3707,7 @@
       "lng": -79.38244,
       "startIso": "2027-01-14T13:00:00.000Z",
       "endIso": "2027-01-14T15:00:00.000Z",
-      "priceLabel": "Free (Approval) (1 left)",
+      "priceLabel": "Free (Approval) (7 left)",
       "ageOrFormat": "Founders · Approval",
       "lineup": [
         "Reggie Waterman",
@@ -3894,70 +3893,6 @@
       }
     },
     {
-      "id": "bentway-32320",
-      "slug": "bentway-billy-bishop-free-rental-thursday-ja",
-      "title": "Billy Bishop Free Rental Thursday: January 21",
-      "summary": "Make Thursday your skate night! Thanks to the generous support of Billy Bishop Toronto City Airport, skate rentals are free every Thursday evening from January 7–February 25. Bring your friends, lace up on site, and take a spin beneath the Gardiner without wor",
-      "curatedNote": "January 21, 2027 · 5:00 pm · Under the Gardiner at Fort York.",
-      "category": "outdoors",
-      "venueName": "The Bentway",
-      "address": "The Bentway Skate Trail, Fort York Boulevard, Toronto, ON",
-      "neighborhood": "king_west",
-      "subNeighborhood": "Fort York",
-      "lat": 43.63779,
-      "lng": -79.40631,
-      "startIso": "2027-01-21T17:00:00-05:00",
-      "priceLabel": "Free Public Access",
-      "ageOrFormat": "All Ages · Outdoors",
-      "lineup": [
-        "The Bentway"
-      ],
-      "source": "The Bentway",
-      "parentUrl": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-january-21/",
-      "flyerUrl": "https://thebentway.ca/wp-content/uploads/2026/01/The-Bentway-Opening-Skate-Day-Dec20-Mila-Bright-Zlatanovic-25.jpg",
-      "tags": [
-        "The Bentway",
-        "Outdoors",
-        "Fort York"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 210,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Bentway",
-          "url": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-january-21/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Bentway (IG)",
-          "handle": "@thebentway",
-          "url": "https://www.instagram.com/thebentway/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thebentway",
-        "url": "https://www.instagram.com/thebentway/",
-        "label": "The Bentway (IG)"
-      }
-    },
-    {
       "id": "bentway-32361",
       "slug": "bentway-skate-create-winter-beasts-puppetmak",
       "title": "Skate & Create: Winter Beasts Puppetmaking",
@@ -4006,6 +3941,70 @@
         {
           "name": "The Bentway",
           "url": "https://thebentway.ca/event/skate-create-winter-beasts-puppetmaking/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Bentway (IG)",
+          "handle": "@thebentway",
+          "url": "https://www.instagram.com/thebentway/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thebentway",
+        "url": "https://www.instagram.com/thebentway/",
+        "label": "The Bentway (IG)"
+      }
+    },
+    {
+      "id": "bentway-32322",
+      "slug": "bentway-billy-bishop-free-rental-thursday-ja",
+      "title": "Billy Bishop Free Rental Thursday: January 28",
+      "summary": "Make Thursday your skate night! Thanks to the generous support of Billy Bishop Toronto City Airport, skate rentals are free every Thursday evening from January 7–February 25. Bring your friends, lace up on site, and take a spin beneath the Gardiner without wor",
+      "curatedNote": "January 28, 2027 · 5:00 pm · Under the Gardiner at Fort York.",
+      "category": "outdoors",
+      "venueName": "The Bentway",
+      "address": "The Bentway Skate Trail, Fort York Boulevard, Toronto, ON",
+      "neighborhood": "king_west",
+      "subNeighborhood": "Fort York",
+      "lat": 43.63779,
+      "lng": -79.40631,
+      "startIso": "2027-01-28T17:00:00-05:00",
+      "priceLabel": "Free Public Access",
+      "ageOrFormat": "All Ages · Outdoors",
+      "lineup": [
+        "The Bentway"
+      ],
+      "source": "The Bentway",
+      "parentUrl": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-january-28/",
+      "flyerUrl": "https://thebentway.ca/wp-content/uploads/2025/01/The-Bentway-Skating-rink-general-shoot-Dec21-by-@milabright_photo-4734.jpg",
+      "tags": [
+        "The Bentway",
+        "Outdoors",
+        "Fort York"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 210,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Bentway",
+          "url": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-january-28/",
           "kind": "primary"
         },
         {
@@ -4959,7 +4958,7 @@
       ],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/the-beat-goes-on-apres-santa-4am-last-call/",
-      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/apres-claus-santa-scooter-toronto-christmas-party.jpg",
+      "flyerUrl": "",
       "tags": [
         "19hz Live",
         "house",
@@ -5930,7 +5929,7 @@
       ],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/boxing-day-special-kenny-glasgow-house-set/",
-      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-toronto.jpg",
+      "flyerUrl": "",
       "tags": [
         "19hz Live",
         "house",
@@ -5971,71 +5970,6 @@
         "handle": "@wiggleroomtoronto",
         "url": "https://www.instagram.com/wiggleroomtoronto/",
         "label": "Wiggle Room (IG)"
-      }
-    },
-    {
-      "id": "phoenix-tashan-the-finale-1226",
-      "slug": "phoenix-tashan-the-finale",
-      "title": "Tashan : THE FINALE",
-      "summary": "Live at The Phoenix Concert Theatre on Sherbourne St. Saturday, Dec 26, Doors: 10pm. Historic 1,350-capacity Toronto concert hall.",
-      "curatedNote": "Saturday, Dec 26, Doors: 10pm · 19+ · 410 Sherbourne St.",
-      "category": "party_social",
-      "venueName": "The Phoenix Concert Theatre",
-      "address": "410 Sherbourne St, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Sherbourne / Downtown",
-      "lat": 43.6644,
-      "lng": -79.3738,
-      "startIso": "2026-12-26T22:00:00-05:00",
-      "priceLabel": "$25–$45 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Tashan : THE FINALE",
-        "Phoenix Concert Theatre"
-      ],
-      "source": "Phoenix Concert Theatre",
-      "parentUrl": "https://thephoenixconcerttheatre.com/events/event/tashan-the-finale/",
-      "flyerUrl": "https://thephoenixconcerttheatre.com/wp-content/uploads/2026/11/The-Finale-2026-1-415x488.png",
-      "tags": [
-        "Phoenix Theatre",
-        "Late Night",
-        "Downtown"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 245,
-        "velocityLabel": "+21/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Phoenix Concert Theatre",
-          "url": "https://thephoenixconcerttheatre.com/events/event/tashan-the-finale/",
-          "kind": "primary"
-        },
-        {
-          "name": "Phoenix Concert Theatre (IG)",
-          "handle": "@thephoenixtoronto",
-          "url": "https://www.instagram.com/thephoenixtoronto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thephoenixtoronto",
-        "url": "https://www.instagram.com/thephoenixtoronto/",
-        "label": "Phoenix Concert Theatre (IG)"
       }
     },
     {
@@ -6704,7 +6638,7 @@
       ],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/sunday-service-digiram-buf-manzone-strong/",
-      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup.jpg",
+      "flyerUrl": "",
       "tags": [
         "19hz Live",
         "house",
@@ -8112,71 +8046,6 @@
       }
     },
     {
-      "id": "phoenix-innellea-new-year-s-eve-1231",
-      "slug": "phoenix-innellea-new-year-s-eve",
-      "title": "INNELLEA: NEW YEAR’S EVE",
-      "summary": "Live at The Phoenix Concert Theatre on Sherbourne St. Thursday, Dec 31, Doors: 9pm. Historic 1,350-capacity Toronto concert hall.",
-      "curatedNote": "Thursday, Dec 31, Doors: 9pm · 19+ · 410 Sherbourne St.",
-      "category": "party_social",
-      "venueName": "The Phoenix Concert Theatre",
-      "address": "410 Sherbourne St, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Sherbourne / Downtown",
-      "lat": 43.6644,
-      "lng": -79.3738,
-      "startIso": "2026-12-31T21:00:00-05:00",
-      "priceLabel": "$25–$45 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "INNELLEA: NEW YEAR’S EVE",
-        "Phoenix Concert Theatre"
-      ],
-      "source": "Phoenix Concert Theatre",
-      "parentUrl": "https://thephoenixconcerttheatre.com/events/event/innellea-new-years-eve/",
-      "flyerUrl": "https://thephoenixconcerttheatre.com/wp-content/uploads/2026/11/Innellea-Flyer-4x5-415x488.png",
-      "tags": [
-        "Phoenix Theatre",
-        "Late Night",
-        "Downtown"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 245,
-        "velocityLabel": "+21/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Phoenix Concert Theatre",
-          "url": "https://thephoenixconcerttheatre.com/events/event/innellea-new-years-eve/",
-          "kind": "primary"
-        },
-        {
-          "name": "Phoenix Concert Theatre (IG)",
-          "handle": "@thephoenixtoronto",
-          "url": "https://www.instagram.com/thephoenixtoronto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thephoenixtoronto",
-        "url": "https://www.instagram.com/thephoenixtoronto/",
-        "label": "Phoenix Concert Theatre (IG)"
-      }
-    },
-    {
       "id": "babyg-beam-me-up-new-year-s-eve--1231",
       "slug": "babyg-beam-me-up-new-year-s-eve-disco",
       "title": "BEAM ME UP NEW YEAR'S EVE DISCO",
@@ -8245,7 +8114,7 @@
       "id": "ra-2600594",
       "slug": "ra-spacetime-warehouse-nye-2027-w-kenny-glasgow-2600594",
       "title": "Spacetime Warehouse NYE 2027 w/Kenny Glasgow",
-      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 221 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 222 people tracking this night on RA.",
       "category": "warehouse",
       "venueName": "Mooi Space",
       "address": "75 Pelham Avenue, Toronto, ON, M6N1A5",
@@ -8273,7 +8142,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 221,
+        "rsvpCount": 222,
         "velocityLabel": "+19/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -8408,8 +8277,8 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 97,
-        "velocityLabel": "+8/hr",
+        "rsvpCount": 112,
+        "velocityLabel": "+10/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
         "sparkline": [
@@ -8476,7 +8345,7 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 92,
+        "rsvpCount": 96,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
@@ -8544,7 +8413,7 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 137,
+        "rsvpCount": 139,
         "velocityLabel": "+12/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
@@ -8579,61 +8448,6 @@
       }
     },
     {
-      "id": "luma-evt-dlL77ZzS03dtXSp",
-      "slug": "luma-dragonfruit-warehouse-launch-party",
-      "title": "Dragonfruit Warehouse: Launch Party",
-      "summary": "Live Luma Toronto gathering at Old Toronto (East End).",
-      "curatedNote": "Hosted by Christian Ibanez, Matt Shoss, Omar Kabir on Luma Toronto.",
-      "category": "warehouse",
-      "venueName": "Old Toronto",
-      "address": "Toronto, ON",
-      "neighborhood": "east_end",
-      "subNeighborhood": "East End",
-      "lat": 43.65479,
-      "lng": -79.36203,
-      "startIso": "2027-01-08T00:00:00.000Z",
-      "endIso": "2027-01-08T04:00:00.000Z",
-      "priceLabel": "Free (Approval)",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Christian Ibanez",
-        "Matt Shoss",
-        "Omar Kabir"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/ufeildfw",
-      "flyerUrl": "https://images.lumacdn.com/uploads/sq/0111dbe0-ecca-4636-b3b6-b0191dab13d9.jpg",
-      "tags": [
-        "Luma Live",
-        "East End"
-      ],
-      "hype": {
-        "score": 78,
-        "tier": "high",
-        "rsvpCount": 85,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 75,
-        "sparkline": [
-          34,
-          41,
-          49,
-          56,
-          63,
-          71,
-          78
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/ufeildfw",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
       "id": "luma-evt-vxsSUOQ3F9fayAf",
       "slug": "luma-the-bgt-club-manifest-vision-board-social",
       "title": "The BGT Club: Manifest Vision Board Social",
@@ -8648,7 +8462,7 @@
       "lng": -79.42445,
       "startIso": "2027-01-10T16:30:00.000Z",
       "endIso": "2027-01-10T18:30:00.000Z",
-      "priceLabel": "$38 CAD (3 left)",
+      "priceLabel": "$38 CAD (2 left)",
       "ageOrFormat": "Ticketed",
       "lineup": [
         "Brown Girls Thriving Club"
@@ -8909,8 +8723,8 @@
       "address": "Toronto, ON",
       "neighborhood": "downtown",
       "subNeighborhood": "Downtown",
-      "lat": 43.66273,
-      "lng": -79.38484,
+      "lat": 43.66182,
+      "lng": -79.38229,
       "startIso": "2027-01-20T22:30:00.000Z",
       "endIso": "2027-01-21T01:30:00.000Z",
       "priceLabel": "Free (Approval)",
@@ -9022,6 +8836,70 @@
         {
           "name": "19hz.info",
           "url": "https://www.eventbrite.com/e/christmas-special-community-wednesdays-at-bar-dem-free-entry-tickets-2006223254761",
+          "kind": "primary"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
+      "id": "19hz-20261223-everything-for-sale",
+      "slug": "19hz-everything-for-sale-1223",
+      "title": "Everything for Sale",
+      "summary": "house, tech house night at Future (Downtown) presented by Toronto House Community. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Toronto House Community · house, tech house.",
+      "category": "warehouse",
+      "venueName": "Future",
+      "address": "Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.65546,
+      "lng": -79.38342,
+      "startIso": "2026-12-23T23:00:00-05:00",
+      "priceLabel": "free w/rsvp / free",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Everything for Sale"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://buy.mrblackapp.com/embed/8770/event?date=2026-12-10&eventId=53464&referrerId=665250",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "house",
+        "19+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://buy.mrblackapp.com/embed/8770/event?date=2026-12-10&eventId=53464&referrerId=665250",
           "kind": "primary"
         },
         {
@@ -9288,10 +9166,63 @@
       ]
     },
     {
+      "id": "luma-evt-BDawC3qfL6f73SU",
+      "slug": "luma-nye-2027-the-dirty-laundry-the-washening",
+      "title": "NYE 2027 @ THE DIRTY LAUNDRY - THE WASHENING!",
+      "summary": "Live Luma Toronto gathering at Dirty Laundry BAR (Queen West).",
+      "curatedNote": "Hosted by Dirty Laundry on Luma Toronto.",
+      "category": "party_social",
+      "venueName": "Dirty Laundry BAR",
+      "address": "1186 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Queen West",
+      "lat": 43.64284,
+      "lng": -79.42616,
+      "startIso": "2026-12-31T22:00:00.000Z",
+      "endIso": "2027-01-01T07:00:00.000Z",
+      "priceLabel": "$68 CAD",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Dirty Laundry"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/woqvkcsg",
+      "flyerUrl": "https://images.lumacdn.com/uploads/dp/3d08baec-9b61-410c-967c-32f5e64e423f.png",
+      "tags": [
+        "Luma Live",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/woqvkcsg",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "ra-2607666",
       "slug": "ra-nye-2027-w-sakiko-nagai-lily-gil-masuda-2607666",
       "title": "NYE 2027 w/Sakiko Nagai, Lily & GIL MASUDA",
-      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 112 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 121 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "915 Dupont, Unit 208",
       "address": "915 Dupont, Unit 208, Toronto, M6H 1Z1, CANADA",
@@ -9318,7 +9249,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 112,
+        "rsvpCount": 121,
         "velocityLabel": "+10/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -9586,8 +9517,8 @@
       "address": "Toronto, ON",
       "neighborhood": "downtown",
       "subNeighborhood": "Downtown",
-      "lat": 43.6483,
-      "lng": -79.38293,
+      "lat": 43.65103,
+      "lng": -79.38544,
       "startIso": "2027-01-21T15:00:00.000Z",
       "endIso": "2027-01-21T17:00:00.000Z",
       "priceLabel": "Free (Approval)",
@@ -9819,7 +9750,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 40,
+        "rsvpCount": 44,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -10002,6 +9933,59 @@
       ]
     },
     {
+      "id": "luma-evt-dxCDCOJiDH21hgj",
+      "slug": "luma-the-2nd-night-walk-for-night-people",
+      "title": "The 2nd Night Walk for Night People!",
+      "summary": "Live Luma Toronto gathering at Scotiabank (Downtown).",
+      "curatedNote": "Hosted by Abed A on Luma Toronto.",
+      "category": "party_social",
+      "venueName": "Scotiabank",
+      "address": "One Bloor, 1 Bloor St E Unit CRU3A, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.67012,
+      "lng": -79.38652,
+      "startIso": "2026-12-27T00:00:00.000Z",
+      "endIso": "2026-12-27T02:30:00.000Z",
+      "priceLabel": "Free (Approval)",
+      "ageOrFormat": "RSVP Only",
+      "lineup": [
+        "Abed A"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/08b6pvdi",
+      "flyerUrl": "https://images.lumacdn.com/uploads/u8/c3272373-9bbf-42e5-8e2b-dca618e640c9.png",
+      "tags": [
+        "Luma Live",
+        "Downtown"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/08b6pvdi",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "luma-evt-XifFalO5mRRIyBA",
       "slug": "luma-shut-up-code-north-york-finch-and-yonge",
       "title": "Shut Up & Code - NORTH YORK (Finch and Yonge)",
@@ -10055,10 +10039,63 @@
       ]
     },
     {
+      "id": "luma-evt-h0S2Wzx6aNPdJFF",
+      "slug": "luma-social-reading-night-41",
+      "title": "Social Reading Night #41",
+      "summary": "Live Luma Toronto gathering at Creeds Coffee Bar (Dupont / Annex).",
+      "curatedNote": "Hosted by Quiet Smile on Luma Toronto.",
+      "category": "party_social",
+      "venueName": "Creeds Coffee Bar",
+      "address": "450 Dupont St, Toronto",
+      "neighborhood": "midtown",
+      "subNeighborhood": "Dupont / Annex",
+      "lat": 43.67353,
+      "lng": -79.41328,
+      "startIso": "2026-12-29T23:00:00.000Z",
+      "endIso": "2026-12-30T02:00:00.000Z",
+      "priceLabel": "Free–$15 CAD",
+      "ageOrFormat": "RSVP Only",
+      "lineup": [
+        "Quiet Smile"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/g6qu8sxj",
+      "flyerUrl": "https://images.lumacdn.com/uploads/43/7c2da1e6-f9af-49b7-b48f-207558ca8cdd.png",
+      "tags": [
+        "Luma Live",
+        "Dupont / Annex"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/g6qu8sxj",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "ra-2587536",
       "slug": "ra-daydreams-nye-mark-grusane-dj-dirty-dale-at-the-jama-2587536",
       "title": "DAYDREAMS - NYE: Mark Grusane & Dj Dirty Dale at The Jama",
-      "summary": "Resident Advisor Toronto listing featuring Mark Grusane, Dirty Dale at 1point4hertz (Little Italy). 38 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Mark Grusane, Dirty Dale at 1point4hertz (Little Italy). 39 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "1point4hertz",
       "address": "961 College St, Toronto, ON M6H 1A6",
@@ -10118,60 +10155,6 @@
         "url": "https://www.instagram.com/resident_advisor/",
         "label": "Resident Advisor (IG)"
       }
-    },
-    {
-      "id": "luma-evt-Z4fBLd5GQmczjqn",
-      "slug": "luma-side-project-social",
-      "title": "Side Project Social",
-      "summary": "Live Luma Toronto gathering at 1RG (Dundas West).",
-      "curatedNote": "Hosted by Team 1RG, Henry Wilkinson on Luma Toronto.",
-      "category": "party_social",
-      "venueName": "1RG",
-      "address": "2567 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.66251,
-      "lng": -79.45621,
-      "startIso": "2027-01-07T23:00:00.000Z",
-      "endIso": "2027-01-08T02:00:00.000Z",
-      "priceLabel": "Free w/ RSVP",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Team 1RG",
-        "Henry Wilkinson"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/1rg-6m0d",
-      "flyerUrl": "https://images.lumacdn.com/uploads/w7/4c6712d1-ffae-4abb-879a-8028c104d82a.png",
-      "tags": [
-        "Luma Live",
-        "Dundas West"
-      ],
-      "hype": {
-        "score": 63,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 60,
-        "sparkline": [
-          20,
-          27,
-          34,
-          42,
-          49,
-          56,
-          63
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/1rg-6m0d",
-          "kind": "primary"
-        }
-      ]
     }
   ]
 }
