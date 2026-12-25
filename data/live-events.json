@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-25T18:18:13.602Z",
+  "updatedAt": "2026-12-25T23:41:14.700Z",
   "weather": {
-    "tempC": -2,
-    "feelsC": -9,
-    "tempF": 29,
-    "feelsF": 16,
-    "feelsLikeF": 16,
-    "windKmh": 29,
-    "windMph": 18,
+    "tempC": -1,
+    "feelsC": -8,
+    "tempF": 30,
+    "feelsF": 17,
+    "feelsLikeF": 17,
+    "windKmh": 28,
+    "windMph": 17,
     "label": "Overcast",
     "condition": "Overcast",
     "icon": "☁️",
-    "isDay": true,
+    "isDay": false,
     "city": "Toronto, ON",
-    "updatedAt": "2026-12-25T13:15"
+    "updatedAt": "2026-12-25T18:30"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 32,
@@ -40,7 +40,7 @@
     "theBentway": 9,
     "stacktMarket": 5,
     "theDrakeHotel": 3,
-    "harbourfrontCentre": 7,
+    "harbourfrontCentre": 6,
     "substackPubs": 12
   },
   "substackDispatches": [
@@ -71,10 +71,10 @@
       "author": "Arts Near You",
       "siteUrl": "https://anytoronto.substack.com/",
       "focus": "Daily curated digest of Toronto gallery exhibitions, artist talks, theatre & literary openings.",
-      "latestTitle": "Good Morning! — 24/12/2026",
-      "latestUrl": "https://anytoronto.substack.com/p/good-morning-24122026",
-      "latestDate": "2026-12-24T11:02:26.000Z",
-      "latestSnippet": "🎵 “Merry Christmas Mr. Lawrence” — Ryuichi Sakamoto 📝 “Snow in the Suburbs” — Thomas Hardy",
+      "latestTitle": "Good Morning! — 25/12/2026",
+      "latestUrl": "https://anytoronto.substack.com/p/good-morning-25122026",
+      "latestDate": "2026-12-25T11:01:54.000Z",
+      "latestSnippet": "🎵 “My Little Drum” — Vince Guaraldi Trio 📝 “The Children’s Hour” — Henry Wadsworth Longfellow",
       "eventsParsed": 0
     },
     {
@@ -183,8 +183,8 @@
       "id": "ra-2577468",
       "slug": "ra-takeover-6ix-presents-boxing-day-special-w-eczodia-4-hr--2577468",
       "title": "TAKEOVER 6IX presents BOXING DAY SPECIAL w/ ECZODIA [ 4 HR SET ]",
-      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 1,824 people tracking this night on RA.",
-      "curatedNote": "1,824+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 1,892 people tracking this night on RA.",
+      "curatedNote": "1,892+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "Liberty Grand",
       "address": "25 British Columbia Rd, Toronto",
@@ -204,14 +204,14 @@
       "flyerUrl": "https://images.ra.co/4a61853a3e621b4e34910060b3554b50b98a0352.png",
       "tags": [
         "RA Live",
-        "1824+ on RA",
+        "1892+ on RA",
         "ECZODIA"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1824,
-        "velocityLabel": "+155/hr",
+        "rsvpCount": 1892,
+        "velocityLabel": "+161/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -271,14 +271,14 @@
       "flyerUrl": "https://images.ra.co/03045a4cbee622c4c31cba03c65cc3d25059642e.jpg",
       "tags": [
         "RA Live",
-        "681+ on RA",
+        "700+ on RA",
         "D.Dan"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 681,
-        "velocityLabel": "+58/hr",
+        "rsvpCount": 700,
+        "velocityLabel": "+60/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -341,14 +341,14 @@
       "flyerUrl": "https://images.ra.co/b9838987659835ca7eb8b3604ee451f5a222ffa4.jpg",
       "tags": [
         "RA Live",
-        "802+ on RA",
+        "817+ on RA",
         "Ciel"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 802,
-        "velocityLabel": "+68/hr",
+        "rsvpCount": 817,
+        "velocityLabel": "+69/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -411,13 +411,13 @@
       "flyerUrl": "https://images.ra.co/1026bbf1a8f252fb052e08f3cf68e552d8f35e46.jpg",
       "tags": [
         "RA Live",
-        "507+ on RA",
+        "511+ on RA",
         "Alx Hale"
       ],
       "hype": {
         "score": 97,
         "tier": "critical",
-        "rsvpCount": 507,
+        "rsvpCount": 511,
         "velocityLabel": "+43/hr",
         "sourceMentions": 4,
         "capacityPct": 91,
@@ -455,8 +455,8 @@
       "id": "ra-2586528",
       "slug": "ra-reset-2586528",
       "title": "RESET",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 789 people tracking this night on RA.",
-      "curatedNote": "789+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 803 people tracking this night on RA.",
+      "curatedNote": "803+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - St Lawrence North Market",
       "address": "St. Lawrence, Toronto, ON",
@@ -479,14 +479,14 @@
       "flyerUrl": "https://images.ra.co/4e6abc5979b284b2689c8f9388b419ada386017b.jpg",
       "tags": [
         "RA Live",
-        "789+ on RA",
+        "803+ on RA",
         "KILL 9 1"
       ],
       "hype": {
         "score": 96,
         "tier": "critical",
-        "rsvpCount": 789,
-        "velocityLabel": "+67/hr",
+        "rsvpCount": 803,
+        "velocityLabel": "+68/hr",
         "sourceMentions": 3,
         "capacityPct": 92,
         "sparkline": [
@@ -520,11 +520,73 @@
       }
     },
     {
+      "id": "ra-2588773",
+      "slug": "ra-format-unannounced-ii-2588773",
+      "title": "FORMAT: UNANNOUNCED II",
+      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (400 interested).",
+      "curatedNote": "400+ RSVPs & interested on Resident Advisor.",
+      "category": "warehouse",
+      "venueName": "TBA - Downtown Toronto",
+      "address": "Downtown, Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.65534,
+      "lng": -79.38214,
+      "startIso": "2027-01-01T16:00:00-05:00",
+      "endIso": "2027-01-02T04:00:00-05:00",
+      "priceLabel": "$15–$30 CAD",
+      "ageOrFormat": "19+",
+      "lineup": [],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2588773",
+      "flyerUrl": "https://images.ra.co/9741603174f7e3755f820985dba690926a6c4861.jpg",
+      "tags": [
+        "RA Live",
+        "400+ on RA"
+      ],
+      "hype": {
+        "score": 92,
+        "tier": "critical",
+        "rsvpCount": 400,
+        "velocityLabel": "+34/hr",
+        "sourceMentions": 3,
+        "capacityPct": 88,
+        "sparkline": [
+          48,
+          55,
+          63,
+          70,
+          77,
+          85,
+          92
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2588773",
+          "kind": "primary"
+        },
+        {
+          "name": "Resident Advisor (IG)",
+          "handle": "@resident_advisor",
+          "url": "https://www.instagram.com/resident_advisor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@resident_advisor",
+        "url": "https://www.instagram.com/resident_advisor/",
+        "label": "Resident Advisor (IG)"
+      }
+    },
+    {
       "id": "ra-2589757",
       "slug": "ra-kruelty-2589757",
       "title": "KRUELTY",
-      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 414 people tracking this night on RA.",
-      "curatedNote": "414+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 419 people tracking this night on RA.",
+      "curatedNote": "419+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -547,14 +609,14 @@
       "flyerUrl": "https://images.ra.co/e964d4361ec3604cb16ac0b0378e51bdebfa175f.jpg",
       "tags": [
         "RA Live",
-        "414+ on RA",
+        "419+ on RA",
         "KRUELTY"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 414,
-        "velocityLabel": "+35/hr",
+        "rsvpCount": 419,
+        "velocityLabel": "+36/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
         "sparkline": [
@@ -591,8 +653,8 @@
       "id": "ra-2605433",
       "slug": "ra-404-kill-9-1-2605433",
       "title": "404: KILL 9 1",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), Don't Look Back at The Comfort Zone (Chinatown). 379 people tracking this night on RA.",
-      "curatedNote": "379+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), Don't Look Back at The Comfort Zone (Chinatown). 384 people tracking this night on RA.",
+      "curatedNote": "384+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "The Comfort Zone",
       "address": "480 Spadina Ave, Toronto",
@@ -617,14 +679,14 @@
       "flyerUrl": "https://images.ra.co/d5b9eb7baaf0877092090d8d74675233619aabd8.png",
       "tags": [
         "RA Live",
-        "379+ on RA",
+        "384+ on RA",
         "KILL 9 1"
       ],
       "hype": {
         "score": 90,
         "tier": "critical",
-        "rsvpCount": 379,
-        "velocityLabel": "+32/hr",
+        "rsvpCount": 384,
+        "velocityLabel": "+33/hr",
         "sourceMentions": 5,
         "capacityPct": 84,
         "sparkline": [
@@ -2221,8 +2283,8 @@
       "id": "ra-2603589",
       "slug": "ra-takeover-6ix-presents-nonchalant-nye-2603589",
       "title": "TAKEOVER 6IX presents NONCHALANT NYE",
-      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 387 people tracking this night on RA.",
-      "curatedNote": "387+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 391 people tracking this night on RA.",
+      "curatedNote": "391+ RSVPs & interested on Resident Advisor.",
       "category": "party_social",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -2247,13 +2309,13 @@
       "flyerUrl": "https://images.ra.co/be1af60ad486388fa923976079df08892fb36799.png",
       "tags": [
         "RA Live",
-        "387+ on RA",
+        "391+ on RA",
         "A_C_E."
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 387,
+        "rsvpCount": 391,
         "velocityLabel": "+33/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -2272,68 +2334,6 @@
         {
           "name": "Resident Advisor",
           "url": "https://ra.co/events/2603589",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
-    {
-      "id": "ra-2588773",
-      "slug": "ra-format-unannounced-ii-2588773",
-      "title": "FORMAT: UNANNOUNCED II",
-      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (397 interested).",
-      "curatedNote": "397+ RSVPs & interested on Resident Advisor.",
-      "category": "warehouse",
-      "venueName": "TBA - Downtown Toronto",
-      "address": "Downtown, Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.65534,
-      "lng": -79.38214,
-      "startIso": "2027-01-01T16:00:00-05:00",
-      "endIso": "2027-01-02T04:00:00-05:00",
-      "priceLabel": "$15–$30 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2588773",
-      "flyerUrl": "https://images.ra.co/9741603174f7e3755f820985dba690926a6c4861.jpg",
-      "tags": [
-        "RA Live",
-        "397+ on RA"
-      ],
-      "hype": {
-        "score": 88,
-        "tier": "high",
-        "rsvpCount": 397,
-        "velocityLabel": "+34/hr",
-        "sourceMentions": 3,
-        "capacityPct": 84,
-        "sparkline": [
-          44,
-          51,
-          59,
-          66,
-          73,
-          81,
-          88
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2588773",
           "kind": "primary"
         },
         {
@@ -2515,7 +2515,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 211,
+        "rsvpCount": 214,
         "velocityLabel": "+18/hr",
         "sourceMentions": 4,
         "capacityPct": 81,
@@ -2628,8 +2628,8 @@
       "id": "ra-2600594",
       "slug": "ra-spacetime-warehouse-nye-2027-w-kenny-glasgow-2600594",
       "title": "Spacetime Warehouse NYE 2027 w/Kenny Glasgow",
-      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 262 people tracking this night on RA.",
-      "curatedNote": "262+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 269 people tracking this night on RA.",
+      "curatedNote": "269+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "Mooi Space",
       "address": "75 Pelham Avenue, Toronto, ON, M6N1A5",
@@ -2657,8 +2657,8 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 262,
-        "velocityLabel": "+22/hr",
+        "rsvpCount": 269,
+        "velocityLabel": "+23/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
         "sparkline": [
@@ -8276,7 +8276,7 @@
       "id": "ra-2600934",
       "slug": "ra-city-pool-warrior-and-1-800-sweat-rn-nye-2600934",
       "title": "City Pool Warrior and 1-800-SWEAT-RN: NYE",
-      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 175 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 176 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "Osler Records",
       "address": "2 A Osler St, Toronto, ON M6P 4A2, Canada",
@@ -8305,7 +8305,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 175,
+        "rsvpCount": 176,
         "velocityLabel": "+15/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -8438,8 +8438,8 @@
       "hype": {
         "score": 80,
         "tier": "high",
-        "rsvpCount": 147,
-        "velocityLabel": "+12/hr",
+        "rsvpCount": 149,
+        "velocityLabel": "+13/hr",
         "sourceMentions": 5,
         "capacityPct": 75,
         "sparkline": [
@@ -8667,8 +8667,8 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 147,
-        "velocityLabel": "+12/hr",
+        "rsvpCount": 148,
+        "velocityLabel": "+13/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
         "sparkline": [
@@ -9047,7 +9047,7 @@
       "id": "ra-2613343",
       "slug": "ra-christmas-rave-2613343",
       "title": "CHRISTMAS RAVE",
-      "summary": "Resident Advisor Toronto listing featuring Mane Campos, DANGAR at The Comfort Zone (Chinatown). 147 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Mane Campos, DANGAR at The Comfort Zone (Chinatown). 149 people tracking this night on RA.",
       "category": "warehouse",
       "venueName": "The Comfort Zone",
       "address": "480 Spadina Ave, Toronto",
@@ -9074,8 +9074,8 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 147,
-        "velocityLabel": "+12/hr",
+        "rsvpCount": 149,
+        "velocityLabel": "+13/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
         "sparkline": [
@@ -9590,7 +9590,7 @@
       "id": "ra-2607666",
       "slug": "ra-nye-2027-w-sakiko-nagai-lily-gil-masuda-2607666",
       "title": "NYE 2027 w/Sakiko Nagai, Lily & GIL MASUDA",
-      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 124 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 125 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "915 Dupont, Unit 208",
       "address": "915 Dupont, Unit 208, Toronto, M6H 1Z1, CANADA",
@@ -9617,7 +9617,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 124,
+        "rsvpCount": 125,
         "velocityLabel": "+11/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -9666,7 +9666,7 @@
       "lng": -79.42339,
       "startIso": "2027-01-02T15:00:00.000Z",
       "endIso": "2027-01-03T01:00:00.000Z",
-      "priceLabel": "Free (Approval) (17 left)",
+      "priceLabel": "Free (Approval) (16 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Lucas Zhao",
@@ -9683,7 +9683,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 83,
+        "rsvpCount": 84,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
