@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-26T17:18:03.312Z",
+  "updatedAt": "2026-12-26T23:23:25.720Z",
   "weather": {
-    "tempC": 5,
-    "feelsC": 0,
-    "tempF": 42,
-    "feelsF": 32,
-    "feelsLikeF": 32,
+    "tempC": 3,
+    "feelsC": -3,
+    "tempF": 37,
+    "feelsF": 27,
+    "feelsLikeF": 27,
     "windKmh": 21,
     "windMph": 13,
-    "label": "Partly Cloudy",
-    "condition": "Partly Cloudy",
-    "icon": "⛅",
-    "isDay": true,
+    "label": "Clear Night",
+    "condition": "Clear Night",
+    "icon": "🌙",
+    "isDay": false,
     "city": "Toronto, ON",
-    "updatedAt": "2026-12-26T12:15"
+    "updatedAt": "2026-12-26T18:15"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 32,
     "hz19": 26,
-    "lumaDiscover": 28,
+    "lumaDiscover": 30,
     "lumaTechCalendars": 9,
     "horseshoeTavern": 10,
     "leesPalace": 10,
     "theRex": 8,
     "elMocambo": 1,
-    "dromTaberna": 4,
+    "dromTaberna": 3,
     "phoenixConcertTheatre": 5,
     "theGarrison": 8,
     "theBabyG": 4,
@@ -40,7 +40,7 @@
     "theBentway": 9,
     "stacktMarket": 5,
     "theDrakeHotel": 6,
-    "harbourfrontCentre": 6,
+    "harbourfrontCentre": 5,
     "substackPubs": 12
   },
   "substackDispatches": [
@@ -71,10 +71,10 @@
       "author": "Arts Near You",
       "siteUrl": "https://anytoronto.substack.com/",
       "focus": "Daily curated digest of Toronto gallery exhibitions, artist talks, theatre & literary openings.",
-      "latestTitle": "Good Morning! — 25/12/2026",
-      "latestUrl": "https://anytoronto.substack.com/p/good-morning-25122026",
-      "latestDate": "2026-12-25T11:01:54.000Z",
-      "latestSnippet": "🎵 “My Little Drum” — Vince Guaraldi Trio 📝 “The Children’s Hour” — Henry Wadsworth Longfellow",
+      "latestTitle": "Good Morning! — 26/12/2026",
+      "latestUrl": "https://anytoronto.substack.com/p/good-morning-26122026",
+      "latestDate": "2026-12-26T11:00:45.000Z",
+      "latestSnippet": "🎵 “blade bird” — Oklou 📝 “Late Bird” — Angela Narciso Torres",
       "eventsParsed": 0
     },
     {
@@ -183,8 +183,8 @@
       "id": "ra-2577468",
       "slug": "ra-takeover-6ix-presents-boxing-day-special-w-eczodia-4-hr--2577468",
       "title": "TAKEOVER 6IX presents BOXING DAY SPECIAL w/ ECZODIA [ 4 HR SET ]",
-      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 1,976 people tracking this night on RA.",
-      "curatedNote": "1,976+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring ECZODIA at Liberty Grand (Exhibition Place). 2,111 people tracking this night on RA.",
+      "curatedNote": "2,111+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "Liberty Grand",
       "address": "25 British Columbia Rd, Toronto",
@@ -204,14 +204,14 @@
       "flyerUrl": "https://images.ra.co/4a61853a3e621b4e34910060b3554b50b98a0352.png",
       "tags": [
         "RA Live",
-        "1976+ on RA",
+        "2111+ on RA",
         "ECZODIA"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1976,
-        "velocityLabel": "+168/hr",
+        "rsvpCount": 2111,
+        "velocityLabel": "+179/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -271,14 +271,14 @@
       "flyerUrl": "https://images.ra.co/03045a4cbee622c4c31cba03c65cc3d25059642e.jpg",
       "tags": [
         "RA Live",
-        "736+ on RA",
+        "770+ on RA",
         "D.Dan"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 736,
-        "velocityLabel": "+63/hr",
+        "rsvpCount": 770,
+        "velocityLabel": "+65/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -341,14 +341,14 @@
       "flyerUrl": "https://images.ra.co/b9838987659835ca7eb8b3604ee451f5a222ffa4.jpg",
       "tags": [
         "RA Live",
-        "830+ on RA",
+        "843+ on RA",
         "Ciel"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 830,
-        "velocityLabel": "+71/hr",
+        "rsvpCount": 843,
+        "velocityLabel": "+72/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -411,14 +411,14 @@
       "flyerUrl": "https://images.ra.co/1026bbf1a8f252fb052e08f3cf68e552d8f35e46.jpg",
       "tags": [
         "RA Live",
-        "523+ on RA",
+        "524+ on RA",
         "Alx Hale"
       ],
       "hype": {
         "score": 97,
         "tier": "critical",
-        "rsvpCount": 523,
-        "velocityLabel": "+44/hr",
+        "rsvpCount": 524,
+        "velocityLabel": "+45/hr",
         "sourceMentions": 4,
         "capacityPct": 91,
         "sparkline": [
@@ -455,8 +455,8 @@
       "id": "ra-2586528",
       "slug": "ra-reset-2586528",
       "title": "RESET",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 835 people tracking this night on RA.",
-      "curatedNote": "835+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at TBA - St Lawrence North Market (St. Lawrence). 856 people tracking this night on RA.",
+      "curatedNote": "856+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - St Lawrence North Market",
       "address": "St. Lawrence, Toronto, ON",
@@ -479,14 +479,14 @@
       "flyerUrl": "https://images.ra.co/4e6abc5979b284b2689c8f9388b419ada386017b.jpg",
       "tags": [
         "RA Live",
-        "835+ on RA",
+        "856+ on RA",
         "KILL 9 1"
       ],
       "hype": {
         "score": 96,
         "tier": "critical",
-        "rsvpCount": 835,
-        "velocityLabel": "+71/hr",
+        "rsvpCount": 856,
+        "velocityLabel": "+73/hr",
         "sourceMentions": 3,
         "capacityPct": 92,
         "sparkline": [
@@ -523,8 +523,8 @@
       "id": "ra-2605433",
       "slug": "ra-404-kill-9-1-2605433",
       "title": "404: KILL 9 1",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), Don't Look Back at The Comfort Zone (Chinatown). 405 people tracking this night on RA.",
-      "curatedNote": "405+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, KAYN, WENG (2), Don't Look Back at The Comfort Zone (Chinatown). 420 people tracking this night on RA.",
+      "curatedNote": "420+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "The Comfort Zone",
       "address": "480 Spadina Ave, Toronto",
@@ -549,14 +549,14 @@
       "flyerUrl": "https://images.ra.co/d5b9eb7baaf0877092090d8d74675233619aabd8.png",
       "tags": [
         "RA Live",
-        "405+ on RA",
+        "420+ on RA",
         "KILL 9 1"
       ],
       "hype": {
         "score": 94,
         "tier": "critical",
-        "rsvpCount": 405,
-        "velocityLabel": "+34/hr",
+        "rsvpCount": 420,
+        "velocityLabel": "+36/hr",
         "sourceMentions": 5,
         "capacityPct": 88,
         "sparkline": [
@@ -609,8 +609,8 @@
       "id": "ra-2603589",
       "slug": "ra-takeover-6ix-presents-nonchalant-nye-2603589",
       "title": "TAKEOVER 6IX presents NONCHALANT NYE",
-      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 400 people tracking this night on RA.",
-      "curatedNote": "400+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 409 people tracking this night on RA.",
+      "curatedNote": "409+ RSVPs & interested on Resident Advisor.",
       "category": "party_social",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -635,14 +635,14 @@
       "flyerUrl": "https://images.ra.co/be1af60ad486388fa923976079df08892fb36799.png",
       "tags": [
         "RA Live",
-        "400+ on RA",
+        "409+ on RA",
         "A_C_E."
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 400,
-        "velocityLabel": "+34/hr",
+        "rsvpCount": 409,
+        "velocityLabel": "+35/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
         "sparkline": [
@@ -679,8 +679,8 @@
       "id": "ra-2588773",
       "slug": "ra-format-unannounced-ii-2588773",
       "title": "FORMAT: UNANNOUNCED II",
-      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (406 interested).",
-      "curatedNote": "406+ RSVPs & interested on Resident Advisor.",
+      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (416 interested).",
+      "curatedNote": "416+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Downtown Toronto",
       "address": "Downtown, Toronto, ON",
@@ -698,12 +698,12 @@
       "flyerUrl": "https://images.ra.co/9741603174f7e3755f820985dba690926a6c4861.jpg",
       "tags": [
         "RA Live",
-        "406+ on RA"
+        "416+ on RA"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 406,
+        "rsvpCount": 416,
         "velocityLabel": "+35/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
@@ -741,8 +741,8 @@
       "id": "ra-2589757",
       "slug": "ra-kruelty-2589757",
       "title": "KRUELTY",
-      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 421 people tracking this night on RA.",
-      "curatedNote": "421+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 424 people tracking this night on RA.",
+      "curatedNote": "424+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -765,13 +765,13 @@
       "flyerUrl": "https://images.ra.co/e964d4361ec3604cb16ac0b0378e51bdebfa175f.jpg",
       "tags": [
         "RA Live",
-        "421+ on RA",
+        "424+ on RA",
         "KRUELTY"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 421,
+        "rsvpCount": 424,
         "velocityLabel": "+36/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
@@ -803,6 +803,82 @@
         "handle": "@resident_advisor",
         "url": "https://www.instagram.com/resident_advisor/",
         "label": "Resident Advisor (IG)"
+      }
+    },
+    {
+      "id": "ra-2583322",
+      "slug": "ra-peach-b2b-ciel-open-to-close-2583322",
+      "title": "Peach b2b Ciel - Open to Close",
+      "summary": "Hometown heroes Peach and Ciel spend Boxing Day behind the decks together, dishing out wiggly '00s tech house and playful selects from open to close.",
+      "curatedNote": "Resident Advisor Editor Pick",
+      "category": "warehouse",
+      "venueName": "Standard Time",
+      "address": "165 Geary Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Geary Ave",
+      "lat": 43.6708,
+      "lng": -79.4337,
+      "startIso": "2026-12-26T22:00:00-05:00",
+      "endIso": "2026-12-27T03:00:00-05:00",
+      "priceLabel": "Ticketed (RA)",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Peach",
+        "Ciel"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2583322",
+      "flyerUrl": "https://images.ra.co/cd63f4654e4dc593c58819b02f8e92a5f1481331.jpg",
+      "tags": [
+        "RA Live",
+        "Geary Ave",
+        "Peach"
+      ],
+      "hype": {
+        "score": 91,
+        "tier": "critical",
+        "rsvpCount": 264,
+        "velocityLabel": "+22/hr",
+        "sourceMentions": 4,
+        "capacityPct": 85,
+        "sparkline": [
+          45,
+          52,
+          60,
+          67,
+          74,
+          82,
+          89
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2583322",
+          "kind": "primary"
+        },
+        {
+          "name": "Standard Time (IG)",
+          "handle": "@standardtime.to",
+          "url": "https://www.instagram.com/standardtime.to/",
+          "kind": "instagram"
+        },
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2583322",
+          "kind": "primary"
+        },
+        {
+          "name": "Event Link",
+          "url": "https://dice.fm/event/nyled8-boxing-day-with-peach-b2b-ciel-open-to-close-26th-dec-standard-time-toronto-tickets",
+          "kind": "aggregator"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@standardtime.to",
+        "url": "https://www.instagram.com/standardtime.to/",
+        "label": "Standard Time (IG)"
       }
     },
     {
@@ -2559,82 +2635,6 @@
       }
     },
     {
-      "id": "ra-2583322",
-      "slug": "ra-peach-b2b-ciel-open-to-close-2583322",
-      "title": "Peach b2b Ciel - Open to Close",
-      "summary": "Hometown heroes Peach and Ciel spend Boxing Day behind the decks together, dishing out wiggly '00s tech house and playful selects from open to close.",
-      "curatedNote": "Resident Advisor Editor Pick",
-      "category": "warehouse",
-      "venueName": "Standard Time",
-      "address": "165 Geary Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Geary Ave",
-      "lat": 43.6708,
-      "lng": -79.4337,
-      "startIso": "2026-12-26T22:00:00-05:00",
-      "endIso": "2026-12-27T03:00:00-05:00",
-      "priceLabel": "Ticketed (RA)",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Peach",
-        "Ciel"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2583322",
-      "flyerUrl": "https://images.ra.co/cd63f4654e4dc593c58819b02f8e92a5f1481331.jpg",
-      "tags": [
-        "RA Live",
-        "Geary Ave",
-        "Peach"
-      ],
-      "hype": {
-        "score": 86,
-        "tier": "high",
-        "rsvpCount": 245,
-        "velocityLabel": "+21/hr",
-        "sourceMentions": 4,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2583322",
-          "kind": "primary"
-        },
-        {
-          "name": "Standard Time (IG)",
-          "handle": "@standardtime.to",
-          "url": "https://www.instagram.com/standardtime.to/",
-          "kind": "instagram"
-        },
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2583322",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "https://dice.fm/event/nyled8-boxing-day-with-peach-b2b-ciel-open-to-close-26th-dec-standard-time-toronto-tickets",
-          "kind": "aggregator"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@standardtime.to",
-        "url": "https://www.instagram.com/standardtime.to/",
-        "label": "Standard Time (IG)"
-      }
-    },
-    {
       "id": "ra-2604389",
       "slug": "ra-boxed-in-2-a-holiday-rendezvous-2604389",
       "title": "[_boxed in 2_]: a holiday rendezvous",
@@ -2668,8 +2668,8 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 164,
-        "velocityLabel": "+14/hr",
+        "rsvpCount": 176,
+        "velocityLabel": "+15/hr",
         "sourceMentions": 5,
         "capacityPct": 81,
         "sparkline": [
@@ -2852,8 +2852,8 @@
       "id": "ra-2600594",
       "slug": "ra-spacetime-warehouse-nye-2027-w-kenny-glasgow-2600594",
       "title": "Spacetime Warehouse NYE 2027 w/Kenny Glasgow",
-      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 285 people tracking this night on RA.",
-      "curatedNote": "285+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 295 people tracking this night on RA.",
+      "curatedNote": "295+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "Mooi Space",
       "address": "75 Pelham Avenue, Toronto, ON, M6N1A5",
@@ -2881,8 +2881,8 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 285,
-        "velocityLabel": "+24/hr",
+        "rsvpCount": 295,
+        "velocityLabel": "+25/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
         "sparkline": [
@@ -2981,71 +2981,6 @@
       }
     },
     {
-      "id": "garrison-4am-last-call-1226",
-      "slug": "garrison-4am-last-call",
-      "title": "4am LAST CALL",
-      "summary": "DJ LArA — Live at The Garrison on Dundas St W (12:00 AM ~ 4:00 AM No cover in front room).",
-      "curatedNote": "The Garrison · Dundas West indie institution · $15–$20 Door.",
-      "category": "live_music",
-      "venueName": "The Garrison",
-      "address": "1197 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.6497,
-      "lng": -79.4222,
-      "startIso": "2026-12-26T00:00:00-05:00",
-      "priceLabel": "$15–$20 Door",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "4am LAST CALL",
-        "The Garrison"
-      ],
-      "source": "The Garrison",
-      "parentUrl": "http://www.garrisontoronto.com/",
-      "flyerUrl": "https://www.garrisontoronto.com/images/listing_thumbs/2026%20LISTINGS/records13.jpg",
-      "tags": [
-        "The Garrison",
-        "Live Music",
-        "Dundas West"
-      ],
-      "hype": {
-        "score": 85,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 4,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Garrison",
-          "url": "http://www.garrisontoronto.com/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Garrison (IG)",
-          "handle": "@garrisonto",
-          "url": "https://www.instagram.com/garrisonto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@garrisonto",
-        "url": "https://www.instagram.com/garrisonto/",
-        "label": "The Garrison (IG)"
-      }
-    },
-    {
       "id": "garrison-boxing-week-special-2026-1226",
       "slug": "garrison-boxing-week-special-2026",
       "title": "BOXING WEEK SPECIAL 2026",
@@ -3095,6 +3030,71 @@
         {
           "name": "The Garrison",
           "url": "https://www.facebook.com/events/28745137448493861",
+          "kind": "primary"
+        },
+        {
+          "name": "The Garrison (IG)",
+          "handle": "@garrisonto",
+          "url": "https://www.instagram.com/garrisonto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@garrisonto",
+        "url": "https://www.instagram.com/garrisonto/",
+        "label": "The Garrison (IG)"
+      }
+    },
+    {
+      "id": "garrison-4am-last-call-1227",
+      "slug": "garrison-4am-last-call",
+      "title": "4am LAST CALL",
+      "summary": "DJ BOYFRIEND & SODA PRESSED — Live at The Garrison on Dundas St W (12:00 AM ~ 4:00 AM No cover in front room).",
+      "curatedNote": "The Garrison · Dundas West indie institution · $15–$20 Door.",
+      "category": "live_music",
+      "venueName": "The Garrison",
+      "address": "1197 Dundas St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Dundas West",
+      "lat": 43.6497,
+      "lng": -79.4222,
+      "startIso": "2026-12-27T00:00:00-05:00",
+      "priceLabel": "$15–$20 Door",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "4am LAST CALL",
+        "The Garrison"
+      ],
+      "source": "The Garrison",
+      "parentUrl": "http://www.garrisontoronto.com/",
+      "flyerUrl": "https://www.garrisontoronto.com/images/listing_thumbs/2026%20LISTINGS/records16.jpg",
+      "tags": [
+        "The Garrison",
+        "Live Music",
+        "Dundas West"
+      ],
+      "hype": {
+        "score": 85,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 4,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Garrison",
+          "url": "http://www.garrisontoronto.com/",
           "kind": "primary"
         },
         {
@@ -4176,8 +4176,8 @@
       "hype": {
         "score": 84,
         "tier": "high",
-        "rsvpCount": 154,
-        "velocityLabel": "+13/hr",
+        "rsvpCount": 159,
+        "velocityLabel": "+14/hr",
         "sourceMentions": 2,
         "capacityPct": 81,
         "sparkline": [
@@ -4731,39 +4731,39 @@
       }
     },
     {
-      "id": "drom-dj-kaia-1225",
-      "slug": "drom-dj-kaia",
-      "title": "Dj Kaia @ Drom Taberna",
-      "summary": "House, Tech, Brazilian Rhythms, Disco — Live Balkan, world, funk & brass music at Drom Taberna on Queen West. Late-night kitchen & Eastern European tavern vibes.",
-      "curatedNote": "House, Tech, Brazilian Rhythms, Disco · Starts 22:30 · 458 Queen St W.",
+      "id": "garrison-boxing-week-special-2026-1229",
+      "slug": "garrison-boxing-week-special-2026",
+      "title": "BOXING WEEK SPECIAL 2026",
+      "summary": "MARKER STARLING WESTELAKEN ÉPOQUE SELECTOR — Live at The Garrison on Dundas St W (8:00 PM $11.64 advance).",
+      "curatedNote": "The Garrison · Dundas West indie institution · $11.64 CAD.",
       "category": "live_music",
-      "venueName": "Drom Taberna",
-      "address": "458 Queen St W, Toronto",
+      "venueName": "The Garrison",
+      "address": "1197 Dundas St W, Toronto",
       "neighborhood": "queen_west",
-      "subNeighborhood": "Queen West",
-      "lat": 43.648,
-      "lng": -79.3996,
-      "startIso": "2026-12-25T22:30:00-05:00",
-      "priceLabel": "$10–$20 Cover",
-      "ageOrFormat": "19+ · Tavern",
+      "subNeighborhood": "Dundas West",
+      "lat": 43.6497,
+      "lng": -79.4222,
+      "startIso": "2026-12-29T20:00:00-05:00",
+      "priceLabel": "$11.64 CAD",
+      "ageOrFormat": "19+",
       "lineup": [
-        "Dj Kaia",
-        "Drom Taberna"
+        "BOXING WEEK SPECIAL 2026",
+        "The Garrison"
       ],
-      "source": "Drom Taberna",
-      "parentUrl": "https://www.dromtaberna.com/events/dj-kaia-20261225-2230",
-      "flyerUrl": "",
+      "source": "The Garrison",
+      "parentUrl": "https://www.facebook.com/events/28745137448493861",
+      "flyerUrl": "https://www.garrisontoronto.com/images/listing_thumbs/2026%20LISTINGS/2026122630-BWS.jpg",
       "tags": [
-        "Drom Taberna",
-        "House, Tech, Brazilian Rhythms, Disco",
-        "Queen West"
+        "The Garrison",
+        "Live Music",
+        "Dundas West"
       ],
       "hype": {
-        "score": 81,
+        "score": 83,
         "tier": "high",
         "rsvpCount": 185,
         "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
+        "sourceMentions": 3,
         "capacityPct": 78,
         "sparkline": [
           37,
@@ -4778,21 +4778,21 @@
       "realEvent": true,
       "sources": [
         {
-          "name": "Drom Taberna",
-          "url": "https://www.dromtaberna.com/events/dj-kaia-20261225-2230",
+          "name": "The Garrison",
+          "url": "https://www.facebook.com/events/28745137448493861",
           "kind": "primary"
         },
         {
-          "name": "Drom Taberna (IG)",
-          "handle": "@dromtaberna",
-          "url": "https://www.instagram.com/dromtaberna/",
+          "name": "The Garrison (IG)",
+          "handle": "@garrisonto",
+          "url": "https://www.instagram.com/garrisonto/",
           "kind": "instagram"
         }
       ],
       "instagramPost": {
-        "handle": "@dromtaberna",
-        "url": "https://www.instagram.com/dromtaberna/",
-        "label": "Drom Taberna (IG)"
+        "handle": "@garrisonto",
+        "url": "https://www.instagram.com/garrisonto/",
+        "label": "The Garrison (IG)"
       }
     },
     {
@@ -7203,71 +7203,6 @@
       }
     },
     {
-      "id": "garrison-4am-last-call-1229",
-      "slug": "garrison-4am-last-call",
-      "title": "4am LAST CALL",
-      "summary": "DJ ZONES — Live at The Garrison on Dundas St W (12:00 AM ~ 4:00 AM No cover in front room).",
-      "curatedNote": "The Garrison · Dundas West indie institution · $15–$20 Door.",
-      "category": "live_music",
-      "venueName": "The Garrison",
-      "address": "1197 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.6497,
-      "lng": -79.4222,
-      "startIso": "2026-12-29T00:00:00-05:00",
-      "priceLabel": "$15–$20 Door",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "4am LAST CALL",
-        "The Garrison"
-      ],
-      "source": "The Garrison",
-      "parentUrl": "http://www.garrisontoronto.com/",
-      "flyerUrl": "https://www.garrisontoronto.com/images/listing_thumbs/2026%20LISTINGS/records14.jpg",
-      "tags": [
-        "The Garrison",
-        "Live Music",
-        "Dundas West"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Garrison",
-          "url": "http://www.garrisontoronto.com/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Garrison (IG)",
-          "handle": "@garrisonto",
-          "url": "https://www.instagram.com/garrisonto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@garrisonto",
-        "url": "https://www.instagram.com/garrisonto/",
-        "label": "The Garrison (IG)"
-      }
-    },
-    {
       "id": "revue-toon-holiday-howl-s-moving-cas-1229",
       "slug": "revue-toon-holiday-howl-s-moving-castle-20",
       "title": "Toon Holiday: HOWL’S MOVING CASTLE (2004) — Revue Cinema",
@@ -7721,71 +7656,6 @@
       }
     },
     {
-      "id": "garrison-boxing-week-special-2026-1229",
-      "slug": "garrison-boxing-week-special-2026",
-      "title": "BOXING WEEK SPECIAL 2026",
-      "summary": "MARKER STARLING WESTELAKEN ÉPOQUE SELECTOR — Live at The Garrison on Dundas St W (8:00 PM $11.64 advance).",
-      "curatedNote": "The Garrison · Dundas West indie institution · $11.64 CAD.",
-      "category": "live_music",
-      "venueName": "The Garrison",
-      "address": "1197 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.6497,
-      "lng": -79.4222,
-      "startIso": "2026-12-29T20:00:00-05:00",
-      "priceLabel": "$11.64 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "BOXING WEEK SPECIAL 2026",
-        "The Garrison"
-      ],
-      "source": "The Garrison",
-      "parentUrl": "https://www.facebook.com/events/28745137448493861",
-      "flyerUrl": "https://www.garrisontoronto.com/images/listing_thumbs/2026%20LISTINGS/2026122630-BWS.jpg",
-      "tags": [
-        "The Garrison",
-        "Live Music",
-        "Dundas West"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Garrison",
-          "url": "https://www.facebook.com/events/28745137448493861",
-          "kind": "primary"
-        },
-        {
-          "name": "The Garrison (IG)",
-          "handle": "@garrisonto",
-          "url": "https://www.instagram.com/garrisonto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@garrisonto",
-        "url": "https://www.instagram.com/garrisonto/",
-        "label": "The Garrison (IG)"
-      }
-    },
-    {
       "id": "cbar1-comedy-slam-1229",
       "slug": "cbar-comedy-slam",
       "title": "COMEDY SLAM",
@@ -8045,6 +7915,72 @@
       }
     },
     {
+      "id": "rex-6b09cbddb2834d1b438045f9",
+      "slug": "rex-andrew-boniwell-and-the-uncertainty-",
+      "title": "Andrew Boniwell and the Uncertainty Principle @ The Rex",
+      "summary": "Andrew Boniwell and the Uncertainty Principle December 30 @ 8:00 PM Andrew Boniwell - piano/spoken word Kevin Turcotte - trumpet Richard Underhill - alto sax Artie Roth - bass Mike McClelland- drums buy tickets #block-yui_3_17_2_1_1795804235243_3848 { --sqs-bl",
+      "curatedNote": "$15–$20 Door · Walk-in seating · Live jazz every night at 194 Queen St W.",
+      "category": "live_music",
+      "venueName": "The Rex Hotel Jazz & Blues Bar",
+      "address": "194 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Queen West",
+      "lat": 43.6506,
+      "lng": -79.3885,
+      "startIso": "2026-12-30T20:00:00-05:00",
+      "endIso": "2026-12-31T03:30:00.628Z",
+      "priceLabel": "$15–$20 Door",
+      "ageOrFormat": "All Ages / Licensed",
+      "lineup": [
+        "Andrew Boniwell and the Uncertainty Principle",
+        "The Rex"
+      ],
+      "source": "The Rex Jazz Bar",
+      "parentUrl": "https://www.therex.ca/events/andrew-boniwell-and-the-uncertainty-principle",
+      "flyerUrl": "https://static1.squarespace.com/static/61e26c8e87127058e405cc0c/62099f5a37eb917826df65cc/6b09cbddb2834d1b438045f9/1797017524395/",
+      "tags": [
+        "The Rex",
+        "Live Jazz",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Rex Jazz Bar",
+          "url": "https://www.therex.ca/events/andrew-boniwell-and-the-uncertainty-principle",
+          "kind": "primary"
+        },
+        {
+          "name": "The Rex Jazz Bar (IG)",
+          "handle": "@therexhotel",
+          "url": "https://www.instagram.com/therexhotel/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@therexhotel",
+        "url": "https://www.instagram.com/therexhotel/",
+        "label": "The Rex Jazz Bar (IG)"
+      }
+    },
+    {
       "id": "19hz-20261230-a-winter-solstice-celebrat",
       "slug": "19hz-a-winter-solstice-celebration-on-1230",
       "title": "A Winter Solstice Celebration On New Year's Eve-Eve",
@@ -8298,6 +8234,71 @@
         "handle": "@codatoronto",
         "url": "https://www.instagram.com/codatoronto/",
         "label": "CODA Toronto (IG)"
+      }
+    },
+    {
+      "id": "drom-new-years-eve-at-drom-1231",
+      "slug": "drom-new-years-eve-at-drom",
+      "title": "New Years Eve at Drom!!! @ Drom Taberna",
+      "summary": "Click for more info!!! — Live Balkan, world, funk & brass music at Drom Taberna on Queen West. Late-night kitchen & Eastern European tavern vibes.",
+      "curatedNote": "Click for more info!!! · Starts 19:00 · 458 Queen St W.",
+      "category": "live_music",
+      "venueName": "Drom Taberna",
+      "address": "458 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Queen West",
+      "lat": 43.648,
+      "lng": -79.3996,
+      "startIso": "2026-12-31T19:00:00-05:00",
+      "priceLabel": "$10–$20 Cover",
+      "ageOrFormat": "19+ · Tavern",
+      "lineup": [
+        "New Years Eve at Drom!!!",
+        "Drom Taberna"
+      ],
+      "source": "Drom Taberna",
+      "parentUrl": "https://www.dromtaberna.com/events/new-years-eve-at-drom-20261231-1900",
+      "flyerUrl": "",
+      "tags": [
+        "Drom Taberna",
+        "Click for more info!!!",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Drom Taberna",
+          "url": "https://www.dromtaberna.com/events/new-years-eve-at-drom-20261231-1900",
+          "kind": "primary"
+        },
+        {
+          "name": "Drom Taberna (IG)",
+          "handle": "@dromtaberna",
+          "url": "https://www.instagram.com/dromtaberna/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@dromtaberna",
+        "url": "https://www.instagram.com/dromtaberna/",
+        "label": "Drom Taberna (IG)"
       }
     },
     {
@@ -8563,7 +8564,7 @@
       "id": "ra-2600934",
       "slug": "ra-city-pool-warrior-and-1-800-sweat-rn-nye-2600934",
       "title": "City Pool Warrior and 1-800-SWEAT-RN: NYE",
-      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 179 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 181 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "Osler Records",
       "address": "2 A Osler St, Toronto, ON M6P 4A2, Canada",
@@ -8592,7 +8593,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 179,
+        "rsvpCount": 181,
         "velocityLabel": "+15/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -8868,7 +8869,7 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 80,
+        "rsvpCount": 82,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
@@ -8936,8 +8937,8 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 106,
-        "velocityLabel": "+9/hr",
+        "rsvpCount": 112,
+        "velocityLabel": "+10/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
         "sparkline": [
@@ -9327,7 +9328,7 @@
       "lng": -79.40548,
       "startIso": "2026-12-27T00:00:00.000Z",
       "endIso": "2026-12-27T04:00:00.000Z",
-      "priceLabel": "$15 CAD (9 left)",
+      "priceLabel": "$15 CAD (8 left)",
       "ageOrFormat": "Ticketed",
       "lineup": [
         "Joyce Tong",
@@ -9518,7 +9519,7 @@
       "lng": -79.40115,
       "startIso": "2026-12-27T23:00:00.000Z",
       "endIso": "2026-12-28T04:00:00.000Z",
-      "priceLabel": "$35–$40 CAD (21 left)",
+      "priceLabel": "$35–$40 CAD (17 left)",
       "ageOrFormat": "Ticketed",
       "lineup": [
         "Jara Studio"
@@ -9660,7 +9661,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 106,
+        "rsvpCount": 105,
         "velocityLabel": "+9/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -9740,7 +9741,7 @@
       "id": "ra-2607666",
       "slug": "ra-nye-2027-w-sakiko-nagai-lily-gil-masuda-2607666",
       "title": "NYE 2027 w/Sakiko Nagai, Lily & GIL MASUDA",
-      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 129 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at 915 Dupont, Unit 208 (Parkdale). 131 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "915 Dupont, Unit 208",
       "address": "915 Dupont, Unit 208, Toronto, M6H 1Z1, CANADA",
@@ -9767,7 +9768,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 129,
+        "rsvpCount": 131,
         "velocityLabel": "+11/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
