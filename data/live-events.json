@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T19:00:40.156Z",
+  "updatedAt": "2026-12-31T00:53:03.090Z",
   "weather": {
-    "tempC": 5,
-    "feelsC": -1,
-    "tempF": 40,
-    "feelsF": 30,
-    "feelsLikeF": 30,
-    "windKmh": 17,
-    "windMph": 11,
-    "label": "Clear Skies",
-    "condition": "Clear Skies",
-    "icon": "☀️",
-    "isDay": true,
+    "tempC": 0,
+    "feelsC": -5,
+    "tempF": 31,
+    "feelsF": 23,
+    "feelsLikeF": 23,
+    "windKmh": 10,
+    "windMph": 6,
+    "label": "Overcast",
+    "condition": "Overcast",
+    "icon": "☁️",
+    "isDay": false,
     "city": "Toronto, ON",
-    "updatedAt": "2026-12-30T14:00"
+    "updatedAt": "2026-12-30T19:45"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 32,
@@ -23,11 +23,11 @@
     "horseshoeTavern": 10,
     "leesPalace": 10,
     "theRex": 8,
-    "elMocambo": 1,
+    "elMocambo": 2,
     "dromTaberna": 3,
     "phoenixConcertTheatre": 5,
     "theGarrison": 8,
-    "theBabyG": 4,
+    "theBabyG": 6,
     "concertsTO": 15,
     "comedyBarBloor": 8,
     "comedyBarDanforth": 6,
@@ -117,7 +117,7 @@
       "focus": "Toronto DIY punk, hardcore, post-punk & underground gig announcements and zine notes.",
       "latestTitle": "#48 A Record Year",
       "latestUrl": "https://ndygigs.substack.com/p/48-a-record-year",
-      "latestDate": "2026-11-13T14:51:09.294Z",
+      "latestDate": "2026-11-13T14:51:09.000Z",
       "latestSnippet": "And it’s not over",
       "eventsParsed": 0
     },
@@ -170,10 +170,10 @@
       "author": "Streets of Toronto",
       "siteUrl": "https://streetsoftoronto.com/",
       "focus": "Toronto neighborhood news, dining guides, weekend events & local lifestyle picks.",
-      "latestTitle": "Where to get the best New Year’s Eve takeout feasts and party platters in Toronto",
-      "latestUrl": "https://streetsoftoronto.com/food/restaurants/where-to-get-the-best-new-years-eve-takeout-feasts-and-party-platters-in-toronto/",
-      "latestDate": "2026-12-30T18:30:38.000Z",
-      "latestSnippet": "New Year’s Eve doesn’t have to mean crowded bars or a freezing wait for a ride home. Toronto restaurants are making staying in a little more festive with family-style spreads, and ",
+      "latestTitle": "This is the only list of Toronto brunch spots actually open on New Year’s Day you need",
+      "latestUrl": "https://streetsoftoronto.com/food/restaurants/this-is-the-only-list-of-toronto-brunch-spots-actually-open-on-new-years-day-you-need/",
+      "latestDate": "2026-12-30T21:35:25.000Z",
+      "latestSnippet": "January 1 is not the day to be hunting around for an open restaurant. Fortunately, a handful of Toronto spots are making plans for the first brunch of 2027, whether that means a dr",
       "eventsParsed": 0
     }
   ],
@@ -187,11 +187,11 @@
       "curatedNote": "Resident Advisor Editor Pick",
       "category": "warehouse",
       "venueName": "TBA - Toronto",
-      "address": "To Be Announced",
+      "address": "Downtown, Toronto, ON",
       "neighborhood": "downtown",
       "subNeighborhood": "Downtown",
-      "lat": 43.65012,
-      "lng": -79.3809,
+      "lat": 43.6564,
+      "lng": -79.38089,
       "startIso": "2026-12-31T20:00:00-05:00",
       "endIso": "2027-01-01T20:00:00-05:00",
       "priceLabel": "Ticketed (RA)",
@@ -209,14 +209,14 @@
       "flyerUrl": "https://images.ra.co/1026bbf1a8f252fb052e08f3cf68e552d8f35e46.jpg",
       "tags": [
         "RA Live",
-        "693+ on RA",
+        "723+ on RA",
         "Alx Hale"
       ],
       "hype": {
         "score": 99,
         "tier": "critical",
-        "rsvpCount": 693,
-        "velocityLabel": "+59/hr",
+        "rsvpCount": 723,
+        "velocityLabel": "+61/hr",
         "sourceMentions": 4,
         "capacityPct": 94,
         "sparkline": [
@@ -253,8 +253,8 @@
       "id": "ra-2586528",
       "slug": "ra-reset-2586528",
       "title": "RESET",
-      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at St Lawrence North Market (St. Lawrence). 1,275 people tracking this night on RA.",
-      "curatedNote": "1,275+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KILL 9 1, Maul (2), R4TS, THREECARDMONTY at St Lawrence North Market (St. Lawrence). 1,361 people tracking this night on RA.",
+      "curatedNote": "1,361+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "St Lawrence North Market",
       "address": "92 Front St E",
@@ -277,14 +277,14 @@
       "flyerUrl": "https://images.ra.co/b78c6268681398831abf965ba8a4bf84a8dd1344.jpg",
       "tags": [
         "RA Live",
-        "1275+ on RA",
+        "1361+ on RA",
         "KILL 9 1"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1275,
-        "velocityLabel": "+108/hr",
+        "rsvpCount": 1361,
+        "velocityLabel": "+116/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -347,14 +347,14 @@
       "flyerUrl": "https://images.ra.co/b9838987659835ca7eb8b3604ee451f5a222ffa4.jpg",
       "tags": [
         "RA Live",
-        "1012+ on RA",
+        "1035+ on RA",
         "Ciel"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1012,
-        "velocityLabel": "+86/hr",
+        "rsvpCount": 1035,
+        "velocityLabel": "+88/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
         "sparkline": [
@@ -391,8 +391,8 @@
       "id": "ra-2600594",
       "slug": "ra-spacetime-warehouse-nye-2027-w-kenny-glasgow-2hr-set-2600594",
       "title": "Spacetime Warehouse NYE 2027 w/Kenny Glasgow 2hr set",
-      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 409 people tracking this night on RA.",
-      "curatedNote": "409+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring Kenny Glasgow, Darkova, Borzoo at Mooi Space (Downtown). 432 people tracking this night on RA.",
+      "curatedNote": "432+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "Mooi Space",
       "address": "75 Pelham Avenue, Toronto, ON, M6N1A5",
@@ -414,14 +414,14 @@
       "flyerUrl": "https://images.ra.co/53b6f80f7f0b4377dee40e9679802303de3c2a76.jpg",
       "tags": [
         "RA Live",
-        "409+ on RA",
+        "432+ on RA",
         "Kenny Glasgow"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 409,
-        "velocityLabel": "+35/hr",
+        "rsvpCount": 432,
+        "velocityLabel": "+37/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
         "sparkline": [
@@ -458,8 +458,8 @@
       "id": "ra-2603589",
       "slug": "ra-takeover-6ix-presents-nonchalant-nye-2603589",
       "title": "TAKEOVER 6IX presents NONCHALANT NYE",
-      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 545 people tracking this night on RA.",
-      "curatedNote": "545+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring A_C_E., AshNey, Axel Esphinoza, CRISTI:ANA at 821 Runnymede Rd (Downtown). 571 people tracking this night on RA.",
+      "curatedNote": "571+ RSVPs & interested on Resident Advisor.",
       "category": "party_social",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -484,14 +484,14 @@
       "flyerUrl": "https://images.ra.co/be1af60ad486388fa923976079df08892fb36799.png",
       "tags": [
         "RA Live",
-        "545+ on RA",
+        "571+ on RA",
         "A_C_E."
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 545,
-        "velocityLabel": "+46/hr",
+        "rsvpCount": 571,
+        "velocityLabel": "+49/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
         "sparkline": [
@@ -528,8 +528,8 @@
       "id": "ra-2588773",
       "slug": "ra-format-unannounced-ii-2588773",
       "title": "FORMAT: UNANNOUNCED II",
-      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (548 interested).",
-      "curatedNote": "548+ RSVPs & interested on Resident Advisor.",
+      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (568 interested).",
+      "curatedNote": "568+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Downtown Toronto",
       "address": "Downtown, Toronto, ON",
@@ -547,13 +547,13 @@
       "flyerUrl": "https://images.ra.co/9741603174f7e3755f820985dba690926a6c4861.jpg",
       "tags": [
         "RA Live",
-        "548+ on RA"
+        "568+ on RA"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 548,
-        "velocityLabel": "+47/hr",
+        "rsvpCount": 568,
+        "velocityLabel": "+48/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
         "sparkline": [
@@ -588,8 +588,8 @@
     },
     {
       "id": "ra-2589757",
-      "slug": "ra-kruelty-2589757",
-      "title": "KRUELTY",
+      "slug": "ra-astral-hive-presents-kruelty-2589757",
+      "title": "Astral Hive presents KRUELTY",
       "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 454 people tracking this night on RA.",
       "curatedNote": "454+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
@@ -597,8 +597,8 @@
       "address": "821 Runnymede Rd",
       "neighborhood": "downtown",
       "subNeighborhood": "Downtown",
-      "lat": 43.65456,
-      "lng": -79.38691,
+      "lat": 43.65441,
+      "lng": -79.38477,
       "startIso": "2027-01-09T22:00:00-05:00",
       "endIso": "2027-01-10T04:00:00-05:00",
       "priceLabel": "$40 CAD",
@@ -722,70 +722,6 @@
         "handle": "@danforthmusichall",
         "url": "https://www.instagram.com/danforthmusichall/",
         "label": "Danforth Music Hall (IG)"
-      }
-    },
-    {
-      "id": "bentway-31677",
-      "slug": "bentway-d-r-on-ice",
-      "title": "Àdìrẹ on Ice",
-      "summary": "This winter, The Bentway Skate Trail becomes a canvas for Àdìrẹ on Ice, a monumental public artwork by Toronto artist and designer Odudu Umoessien. Inspired by Yoruba textile traditions, the installation brings vibrant sculptural forms, light and projection to",
-      "curatedNote": "December 12, 2026 · 12:00 pm · Under the Gardiner at Fort York.",
-      "category": "outdoors",
-      "venueName": "The Bentway",
-      "address": "The Bentway Skate Trail, Fort York Boulevard, Toronto, ON",
-      "neighborhood": "king_west",
-      "subNeighborhood": "Fort York",
-      "lat": 43.63779,
-      "lng": -79.40631,
-      "startIso": "2026-12-30T12:00:00-05:00",
-      "priceLabel": "Free Public Access",
-      "ageOrFormat": "All Ages · Outdoors",
-      "lineup": [
-        "The Bentway"
-      ],
-      "source": "The Bentway",
-      "parentUrl": "https://thebentway.ca/event/adire-on-ice/",
-      "flyerUrl": "https://thebentway.ca/wp-content/uploads/2026/11/20261212_BENTWAY-SKATE-TRAIL-OPENING_BRANDON-FERGUSON_5397_0067-2-web-size.jpg",
-      "tags": [
-        "The Bentway",
-        "Outdoors",
-        "Fort York"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 285,
-        "velocityLabel": "+24/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Bentway",
-          "url": "https://thebentway.ca/event/adire-on-ice/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Bentway (IG)",
-          "handle": "@thebentway",
-          "url": "https://www.instagram.com/thebentway/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thebentway",
-        "url": "https://www.instagram.com/thebentway/",
-        "label": "The Bentway (IG)"
       }
     },
     {
@@ -2467,11 +2403,75 @@
       }
     },
     {
+      "id": "bentway-31704",
+      "slug": "bentway-d-r-on-ice-stitch-resist-indigo-dye-",
+      "title": "Àdìrẹ on Ice: Stitch-Resist Indigo Dye Workshop",
+      "summary": "Take a closer look at the patterns, stories and traditions behind Àdìrẹ on Ice. Begin with a guided viewing of Odudu Umoessien’s Transform the Trail installation, then head indoors for a hands-on textile workshop exploring Yoruba àdìrẹ traditions, pattern-maki",
+      "curatedNote": "February 4, 2027 · 6:00 pm · Under the Gardiner at Fort York.",
+      "category": "outdoors",
+      "venueName": "The Bentway",
+      "address": "The Bentway Skate Trail, Fort York Boulevard, Toronto, ON",
+      "neighborhood": "king_west",
+      "subNeighborhood": "Fort York",
+      "lat": 43.63779,
+      "lng": -79.40631,
+      "startIso": "2027-02-04T18:00:00-05:00",
+      "priceLabel": "Free Public Access",
+      "ageOrFormat": "All Ages · Outdoors",
+      "lineup": [
+        "The Bentway"
+      ],
+      "source": "The Bentway",
+      "parentUrl": "https://thebentway.ca/event/adire-on-ice-dye-workshop/",
+      "flyerUrl": "https://thebentway.ca/wp-content/uploads/2026/10/mid_00509868_001_%C2%A9-The-Trustees-of-the-British-Museum.-Shared-under-a-Creative-Commons-Attribution-NonCommercial-ShareAlike-4.0-International-CC-BY-NC-SA-4.0-licence.jpg",
+      "tags": [
+        "The Bentway",
+        "Outdoors",
+        "Fort York"
+      ],
+      "hype": {
+        "score": 89,
+        "tier": "high",
+        "rsvpCount": 285,
+        "velocityLabel": "+24/hr",
+        "sourceMentions": 2,
+        "capacityPct": 85,
+        "sparkline": [
+          45,
+          52,
+          60,
+          67,
+          74,
+          82,
+          89
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Bentway",
+          "url": "https://thebentway.ca/event/adire-on-ice-dye-workshop/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Bentway (IG)",
+          "handle": "@thebentway",
+          "url": "https://www.instagram.com/thebentway/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thebentway",
+        "url": "https://www.instagram.com/thebentway/",
+        "label": "The Bentway (IG)"
+      }
+    },
+    {
       "id": "ra-2605749",
       "slug": "ra-404-junkie-kid-2605749",
       "title": "404: Junkie Kid",
-      "summary": "Resident Advisor Toronto listing featuring Junkie Kid, Kyra Mastro, NPCgroove, R4TS at 821 Runnymede Rd (Downtown). 387 people tracking this night on RA.",
-      "curatedNote": "387+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring Junkie Kid, Kyra Mastro, NPCgroove, R4TS at 821 Runnymede Rd (Downtown). 394 people tracking this night on RA.",
+      "curatedNote": "394+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -2495,13 +2495,13 @@
       "flyerUrl": "https://images.ra.co/e6e37690a7932debae815535627dc394bd429bcd.png",
       "tags": [
         "RA Live",
-        "387+ on RA",
+        "394+ on RA",
         "Junkie Kid"
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 387,
+        "rsvpCount": 394,
         "velocityLabel": "+33/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -2539,8 +2539,8 @@
       "id": "ra-2522964",
       "slug": "ra-takeover-6ix-presents-future666-all-night-long-2522964",
       "title": "TAKEOVER 6IX presents FUTURE666 [ALL NIGHT LONG]",
-      "summary": "Resident Advisor Toronto listing featuring future.666 at 131 Mccormack St (Stockyards). 302 people tracking this night on RA.",
-      "curatedNote": "302+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring future.666 at 131 Mccormack St (Stockyards). 305 people tracking this night on RA.",
+      "curatedNote": "305+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "131 Mccormack St",
       "address": "131 McCormack St, Toronto",
@@ -2560,13 +2560,13 @@
       "flyerUrl": "https://images.ra.co/7c585b504b3ca3126a0c7e7555a87ab9075f6077.jpg",
       "tags": [
         "RA Live",
-        "302+ on RA",
+        "305+ on RA",
         "future.666"
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 302,
+        "rsvpCount": 305,
         "velocityLabel": "+26/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -3216,7 +3216,7 @@
       "hype": {
         "score": 84,
         "tier": "high",
-        "rsvpCount": 209,
+        "rsvpCount": 213,
         "velocityLabel": "+18/hr",
         "sourceMentions": 2,
         "capacityPct": 81,
@@ -3918,7 +3918,7 @@
       "lng": -79.41237,
       "startIso": "2027-01-21T23:00:00.000Z",
       "endIso": "2027-01-22T02:00:00.000Z",
-      "priceLabel": "Free w/ RSVP (13 left)",
+      "priceLabel": "Free w/ RSVP (12 left)",
       "ageOrFormat": "Founders & Tech",
       "lineup": [
         "Fatir Ali"
@@ -4038,70 +4038,6 @@
       }
     },
     {
-      "id": "bentway-32322",
-      "slug": "bentway-billy-bishop-free-rental-thursday-ja",
-      "title": "Billy Bishop Free Rental Thursday: January 28",
-      "summary": "Make Thursday your skate night! Thanks to the generous support of Billy Bishop Toronto City Airport, skate rentals are free every Thursday evening from January 7–February 25. Bring your friends, lace up on site, and take a spin beneath the Gardiner without wor",
-      "curatedNote": "January 28, 2027 · 5:00 pm · Under the Gardiner at Fort York.",
-      "category": "outdoors",
-      "venueName": "The Bentway",
-      "address": "The Bentway Skate Trail, Fort York Boulevard, Toronto, ON",
-      "neighborhood": "king_west",
-      "subNeighborhood": "Fort York",
-      "lat": 43.63779,
-      "lng": -79.40631,
-      "startIso": "2027-01-28T17:00:00-05:00",
-      "priceLabel": "Free Public Access",
-      "ageOrFormat": "All Ages · Outdoors",
-      "lineup": [
-        "The Bentway"
-      ],
-      "source": "The Bentway",
-      "parentUrl": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-january-28/",
-      "flyerUrl": "https://thebentway.ca/wp-content/uploads/2025/01/The-Bentway-Skating-rink-general-shoot-Dec21-by-@milabright_photo-4734.jpg",
-      "tags": [
-        "The Bentway",
-        "Outdoors",
-        "Fort York"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 210,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Bentway",
-          "url": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-january-28/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Bentway (IG)",
-          "handle": "@thebentway",
-          "url": "https://www.instagram.com/thebentway/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thebentway",
-        "url": "https://www.instagram.com/thebentway/",
-        "label": "The Bentway (IG)"
-      }
-    },
-    {
       "id": "bentway-32364",
       "slug": "bentway-skate-create-make-a-skate",
       "title": "Skate & Create: Make a Skate",
@@ -4150,6 +4086,70 @@
         {
           "name": "The Bentway",
           "url": "https://thebentway.ca/event/skate-create-make-a-skate/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Bentway (IG)",
+          "handle": "@thebentway",
+          "url": "https://www.instagram.com/thebentway/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thebentway",
+        "url": "https://www.instagram.com/thebentway/",
+        "label": "The Bentway (IG)"
+      }
+    },
+    {
+      "id": "bentway-32324",
+      "slug": "bentway-billy-bishop-free-rental-thursday-fe",
+      "title": "Billy Bishop Free Rental Thursday: February 4",
+      "summary": "Make Thursday your skate night! Thanks to the generous support of Billy Bishop Toronto City Airport, skate rentals are free every Thursday evening from January 7–February 25. Bring your friends, lace up on site, and take a spin beneath the Gardiner without wor",
+      "curatedNote": "February 4, 2027 · 5:00 pm · Under the Gardiner at Fort York.",
+      "category": "outdoors",
+      "venueName": "The Bentway",
+      "address": "The Bentway Skate Trail, Fort York Boulevard, Toronto, ON",
+      "neighborhood": "king_west",
+      "subNeighborhood": "Fort York",
+      "lat": 43.63779,
+      "lng": -79.40631,
+      "startIso": "2027-02-04T17:00:00-05:00",
+      "priceLabel": "Free Public Access",
+      "ageOrFormat": "All Ages · Outdoors",
+      "lineup": [
+        "The Bentway"
+      ],
+      "source": "The Bentway",
+      "parentUrl": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-february-4/",
+      "flyerUrl": "https://thebentway.ca/wp-content/uploads/2025/11/The-Bentway-Skating-rink-general-shoot-Dec21-by-@milabright_photo-3870.jpg",
+      "tags": [
+        "The Bentway",
+        "Outdoors",
+        "Fort York"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 210,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Bentway",
+          "url": "https://thebentway.ca/event/billy-bishop-free-rental-thursday-february-4/",
           "kind": "primary"
         },
         {
@@ -4233,7 +4233,7 @@
       "id": "ra-2577253",
       "slug": "ra-an-odd-soul-nye-featuring-keys-n-krates-afrique-like-me--2577253",
       "title": "An Odd Soul NYE featuring Keys N Krates, Afrique Like Me, Maves, Sakiko Nagai and Lily",
-      "summary": "Resident Advisor Toronto listing featuring Keys N Krates, Afrique Like Me, Maves, Sakiko Nagai at Standard Time (Geary Ave). 182 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Keys N Krates, Afrique Like Me, Maves, Sakiko Nagai at Standard Time (Geary Ave). 190 people tracking this night on RA.",
       "category": "warehouse",
       "venueName": "Standard Time",
       "address": "165 Geary Ave, Toronto",
@@ -4262,8 +4262,8 @@
       "hype": {
         "score": 83,
         "tier": "high",
-        "rsvpCount": 182,
-        "velocityLabel": "+15/hr",
+        "rsvpCount": 190,
+        "velocityLabel": "+16/hr",
         "sourceMentions": 3,
         "capacityPct": 78,
         "sparkline": [
@@ -6194,7 +6194,7 @@
       "id": "ra-2600104",
       "slug": "ra-finfire-nye-the-midnight-rebellion-an-immersive-rave-rit-2600104",
       "title": "FinFire NYE: The Midnight Rebellion - An Immersive Rave Ritual",
-      "summary": "Resident Advisor Toronto listing featuring Me Time, Jer (CA) at Blood Brothers (Geary Ave). 217 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Me Time, Jer (CA) at Blood Brothers (Geary Ave). 226 people tracking this night on RA.",
       "category": "warehouse",
       "venueName": "Blood Brothers",
       "address": "165 Geary Ave, Toronto, ON M6H 2B8",
@@ -6221,8 +6221,8 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 217,
-        "velocityLabel": "+18/hr",
+        "rsvpCount": 226,
+        "velocityLabel": "+19/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
         "sparkline": [
@@ -6327,7 +6327,7 @@
       "id": "ra-2600934",
       "slug": "ra-city-pool-warrior-and-1-800-sweat-rn-nye-2600934",
       "title": "City Pool Warrior and 1-800-SWEAT-RN: NYE",
-      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 218 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring SAWIFROMSPACE, Jacob de Hooge, DR 4SKYN, XANGA at Osler Records (Downtown). 220 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "Osler Records",
       "address": "2 A Osler St, Toronto, ON M6P 4A2, Canada",
@@ -6356,7 +6356,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 218,
+        "rsvpCount": 220,
         "velocityLabel": "+19/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -6394,7 +6394,7 @@
       "id": "ra-2607666",
       "slug": "ra-nye-2027-w-sakiko-nagai-lily-gil-masuda-2607666",
       "title": "NYE 2027 w/Sakiko Nagai, Lily & GIL MASUDA",
-      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at Xing Dance Theatre (Downtown). 219 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring Sakiko Nagai, Gil Masuda at Xing Dance Theatre (Downtown). 239 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "Xing Dance Theatre",
       "address": "70 Huron St, Toronto, ON M5T 2A7",
@@ -6421,8 +6421,8 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 219,
-        "velocityLabel": "+19/hr",
+        "rsvpCount": 239,
+        "velocityLabel": "+20/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
         "sparkline": [
@@ -6651,6 +6651,71 @@
       }
     },
     {
+      "id": "cbar1-yee-ha-comedy-0101",
+      "slug": "cbar-yee-ha-comedy",
+      "title": "Yee-Ha! Comedy",
+      "summary": "Giddy up for an evening of hilarious stand-up comedy! Once a month, we round up some of Toronto's fu...",
+      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2027-01-01T22:00:00-05:00",
+      "priceLabel": "$20 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Yee-Ha! Comedy",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/yee-ha-comedy?ev=2027-01-01T22%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/YEEHA.png?h=400",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/yee-ha-comedy?ev=2027-01-01T22%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
       "id": "stackt-wp-7168",
       "slug": "stackt-scoopdale-mystery-machine-pop-up-jan",
       "title": "ScoopDale Mystery Machine Pop-up! January 2-3",
@@ -6841,71 +6906,6 @@
         "handle": "@revuecinema",
         "url": "https://www.instagram.com/revuecinema/",
         "label": "Revue Cinema (IG)"
-      }
-    },
-    {
-      "id": "cbar1-the-lineup-0102",
-      "slug": "cbar-the-lineup",
-      "title": "The Lineup",
-      "summary": "'The Lineup' is Toronto's hottest new monthly stand up show. Hosted by John Mostyn (@jmos...",
-      "curatedNote": "Comedy Bar Bloor · $28 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Bloor",
-      "address": "945 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6615,
-      "lng": -79.4278,
-      "startIso": "2027-01-02T19:00:00-05:00",
-      "priceLabel": "$28 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "The Lineup",
-        "Comedy Bar Bloor"
-      ],
-      "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/the-lineup?ev=2027-01-02T19%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/1000012102%20(1",
-      "tags": [
-        "Comedy Bar Bloor",
-        "Stand-Up & Improv",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/the-lineup?ev=2027-01-02T19%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -7361,11 +7361,11 @@
       }
     },
     {
-      "id": "cbar1-comedy-bar-s-main-event-0102",
-      "slug": "cbar-comedy-bar-s-main-event",
-      "title": "Comedy Bar’s Main Event",
-      "summary": "Highlighting some of the most dynamic stand-up comedians the city has to offer! Rotating line-ups ea...",
-      "curatedNote": "Comedy Bar Bloor · $25 CAD · Toronto's premier indie comedy clubhouse.",
+      "id": "cbar1-the-best-comedians-tonight-0102",
+      "slug": "cbar-the-best-comedians-tonight",
+      "title": "The Best Comedians Tonight",
+      "summary": "Every month Dylan Gott (Comedy Central UK, Just For Laughs, Sirius XM Radio) hosts a lineup of the b...",
+      "curatedNote": "Comedy Bar Bloor · $22 CAD · Toronto's premier indie comedy clubhouse.",
       "category": "comedy",
       "venueName": "Comedy Bar Bloor",
       "address": "945 Bloor St W, Toronto",
@@ -7373,16 +7373,16 @@
       "subNeighborhood": "Bloorcourt",
       "lat": 43.6615,
       "lng": -79.4278,
-      "startIso": "2027-01-02T21:00:00-05:00",
-      "priceLabel": "$25 CAD",
+      "startIso": "2027-01-02T20:30:00-05:00",
+      "priceLabel": "$22 CAD",
       "ageOrFormat": "19+ · Comedy",
       "lineup": [
-        "Comedy Bar’s Main Event",
+        "The Best Comedians Tonight",
         "Comedy Bar Bloor"
       ],
       "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/comedy-bars-main-event?ev=2027-01-02T21%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/MAIN%20EVENT!%20(1920%20x%201080%20px",
+      "parentUrl": "https://comedybar.ca/shows/the-best-comedians-tonight?ev=2027-01-02T20%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/2926742.jpg?h=400",
       "tags": [
         "Comedy Bar Bloor",
         "Stand-Up & Improv",
@@ -7409,7 +7409,7 @@
       "sources": [
         {
           "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/comedy-bars-main-event?ev=2027-01-02T21%3A00%3A00",
+          "url": "https://comedybar.ca/shows/the-best-comedians-tonight?ev=2027-01-02T20%3A30%3A00",
           "kind": "primary"
         },
         {
@@ -7426,11 +7426,11 @@
       }
     },
     {
-      "id": "cbar1-crazy-funny-asians-0103",
-      "slug": "cbar-crazy-funny-asians",
-      "title": "Crazy Funny Asians",
-      "summary": "Crazy Funny Asians is a stand-up comedy fundraiser for Liang Jie Cai and his family, produced by Sid...",
-      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "id": "cbar1-above-ground-pool-0103",
+      "slug": "cbar-above-ground-pool",
+      "title": "Above Ground Pool",
+      "summary": "Above Ground Pool is back, baby and at Comedy Bar!Since 2017 Above Ground Pool has put a spotlight o...",
+      "curatedNote": "Comedy Bar Bloor · $15 CAD · Toronto's premier indie comedy clubhouse.",
       "category": "comedy",
       "venueName": "Comedy Bar Bloor",
       "address": "945 Bloor St W, Toronto",
@@ -7439,15 +7439,15 @@
       "lat": 43.6615,
       "lng": -79.4278,
       "startIso": "2027-01-03T19:00:00-05:00",
-      "priceLabel": "$20 CAD",
+      "priceLabel": "$15 CAD",
       "ageOrFormat": "19+ · Comedy",
       "lineup": [
-        "Crazy Funny Asians",
+        "Above Ground Pool",
         "Comedy Bar Bloor"
       ],
       "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/crazy-funny-asians?ev=2027-01-03T19%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/crazy-funny-asians-poster-final.jpg?h=400",
+      "parentUrl": "https://comedybar.ca/shows/above-ground-pool?ev=2027-01-03T19%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Above%20Ground%20Pool%20May%202026.png?h=400",
       "tags": [
         "Comedy Bar Bloor",
         "Stand-Up & Improv",
@@ -7474,7 +7474,7 @@
       "sources": [
         {
           "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/crazy-funny-asians?ev=2027-01-03T19%3A00%3A00",
+          "url": "https://comedybar.ca/shows/above-ground-pool?ev=2027-01-03T19%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -7556,11 +7556,11 @@
       }
     },
     {
-      "id": "cbar1-impulse-comedy-0105",
-      "slug": "cbar-impulse-comedy",
-      "title": "Impulse Comedy",
-      "summary": "The reason we do anything is because of electrical impulses transmitting across the neurons in our b...",
-      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "id": "cbar1-brain-freeze-0103",
+      "slug": "cbar-brain-freeze",
+      "title": "Brain Freeze",
+      "summary": "A huge collab between Laugh it off with Pooja and Awkard Adam Comedy productions brings you a dark c...",
+      "curatedNote": "Comedy Bar Bloor · $13 CAD · Toronto's premier indie comedy clubhouse.",
       "category": "comedy",
       "venueName": "Comedy Bar Bloor",
       "address": "945 Bloor St W, Toronto",
@@ -7568,16 +7568,16 @@
       "subNeighborhood": "Bloorcourt",
       "lat": 43.6615,
       "lng": -79.4278,
-      "startIso": "2027-01-05T20:00:00-05:00",
-      "priceLabel": "$20 CAD",
+      "startIso": "2027-01-03T21:00:00-05:00",
+      "priceLabel": "$13 CAD",
       "ageOrFormat": "19+ · Comedy",
       "lineup": [
-        "Impulse Comedy",
+        "Brain Freeze",
         "Comedy Bar Bloor"
       ],
       "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/impulse-comedy?ev=2027-01-05T20%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Copy%20of%20CB_LOGO_UNDERLINE_TORONTO_CANADA.png?h=400",
+      "parentUrl": "https://comedybar.ca/shows/brain-freeze?ev=2027-01-03T21%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/brain%20freeze%202027%201.png?h=400",
       "tags": [
         "Comedy Bar Bloor",
         "Stand-Up & Improv",
@@ -7604,7 +7604,7 @@
       "sources": [
         {
           "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/impulse-comedy?ev=2027-01-05T20%3A00%3A00",
+          "url": "https://comedybar.ca/shows/brain-freeze?ev=2027-01-03T21%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -8218,6 +8218,75 @@
       }
     },
     {
+      "id": "ra-2606271",
+      "slug": "ra-new-year-s-day-at-standard-time-mathew-jonson-live-vince-2606271",
+      "title": "New Year's Day at Standard Time: Mathew Jonson (live), Vincent Lemieux, Zoi, Cosmic JD",
+      "summary": "Mathew Jonson's hypnotic live electronics are the perfect addition to the New Year's Day festivities at Standard Time, alongside Vincent Lemieux and local favourites.",
+      "curatedNote": "Resident Advisor Editor Pick",
+      "category": "warehouse",
+      "venueName": "Standard Time",
+      "address": "165 Geary Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Geary Ave",
+      "lat": 43.6708,
+      "lng": -79.4337,
+      "startIso": "2027-01-01T19:00:00-05:00",
+      "endIso": "2027-01-02T03:00:00-05:00",
+      "priceLabel": "Ticketed (RA)",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Mathew Jonson",
+        "Vincent Lemieux",
+        "Zoi (CA)",
+        "Cosmic JD",
+        "Pursuit Grooves"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2606271",
+      "flyerUrl": "https://images.ra.co/380d3f3ac573ca8ebe2c829d034519d0f672456f.jpg",
+      "tags": [
+        "RA Live",
+        "Geary Ave",
+        "Mathew Jonson"
+      ],
+      "hype": {
+        "score": 78,
+        "tier": "high",
+        "rsvpCount": 82,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 75,
+        "sparkline": [
+          34,
+          41,
+          49,
+          56,
+          63,
+          71,
+          78
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2606271",
+          "kind": "primary"
+        },
+        {
+          "name": "Standard Time (IG)",
+          "handle": "@standardtime.to",
+          "url": "https://www.instagram.com/standardtime.to/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@standardtime.to",
+        "url": "https://www.instagram.com/standardtime.to/",
+        "label": "Standard Time (IG)"
+      }
+    },
+    {
       "id": "luma-evt-vxsSUOQ3F9fayAf",
       "slug": "luma-the-bgt-club-manifest-vision-board-social",
       "title": "The BGT Club: Manifest Vision Board Social",
@@ -8427,7 +8496,7 @@
       "lng": -79.40731,
       "startIso": "2027-01-19T00:45:00.000Z",
       "endIso": "2027-01-19T02:30:00.000Z",
-      "priceLabel": "$10–$30 CAD (4 left)",
+      "priceLabel": "$10–$30 CAD (3 left)",
       "ageOrFormat": "Ticketed",
       "lineup": [
         "Patrice Oliveira"
@@ -8645,7 +8714,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 89,
+        "rsvpCount": 90,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -9748,7 +9817,7 @@
       "lat": 43.65462,
       "lng": -79.36,
       "startIso": "2027-01-08T00:00:00.000Z",
-      "endIso": "2027-01-08T04:00:00.000Z",
+      "endIso": "2027-01-08T03:30:00.000Z",
       "priceLabel": "Free (Approval)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
@@ -9892,72 +9961,6 @@
         {
           "name": "Resident Advisor",
           "url": "https://ra.co/events/2593267",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
-    {
-      "id": "ra-2615351",
-      "slug": "ra-sideways-2615351",
-      "title": "sideways ~",
-      "summary": "Resident Advisor Toronto listing featuring Kiju, Hiroki, florasystem at Rhythm (King West). 119 people tracking this night on RA.",
-      "category": "warehouse",
-      "venueName": "Rhythm",
-      "address": "141 Bathurst Street, Toronto, Ontario, M5V 2R2, CANADA",
-      "neighborhood": "king_west",
-      "subNeighborhood": "King West",
-      "lat": 43.6462,
-      "lng": -79.39846,
-      "startIso": "2027-01-17T15:00:00-05:00",
-      "endIso": "2027-01-17T21:00:00-05:00",
-      "priceLabel": "$20–$25 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Kiju",
-        "Hiroki",
-        "florasystem"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2615351",
-      "flyerUrl": "https://images.ra.co/1c4cdaa40bf794b47040a6b10f657c9694dfebdb.png",
-      "tags": [
-        "RA Live",
-        "King West",
-        "Kiju"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 119,
-        "velocityLabel": "+10/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2615351",
           "kind": "primary"
         },
         {
