@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2027-01-01T19:25:51.977Z",
+  "updatedAt": "2027-01-02T01:03:53.693Z",
   "weather": {
-    "tempC": 5,
-    "feelsC": 2,
-    "tempF": 41,
-    "feelsF": 35,
-    "feelsLikeF": 35,
-    "windKmh": 8,
-    "windMph": 5,
-    "label": "Overcast",
-    "condition": "Overcast",
-    "icon": "☁️",
-    "isDay": true,
+    "tempC": 1,
+    "feelsC": -3,
+    "tempF": 34,
+    "feelsF": 27,
+    "feelsLikeF": 27,
+    "windKmh": 11,
+    "windMph": 7,
+    "label": "Freezing Drizzle",
+    "condition": "Freezing Drizzle",
+    "icon": "🌧️",
+    "isDay": false,
     "city": "Toronto, ON",
-    "updatedAt": "2027-01-01T14:15"
+    "updatedAt": "2027-01-01T20:00"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 32,
     "hz19": 26,
-    "lumaDiscover": 30,
+    "lumaDiscover": 31,
     "lumaTechCalendars": 10,
     "horseshoeTavern": 10,
     "leesPalace": 10,
@@ -28,7 +28,7 @@
     "phoenixConcertTheatre": 4,
     "theGarrison": 7,
     "theBabyG": 5,
-    "concertsTO": 14,
+    "concertsTO": 16,
     "comedyBarBloor": 8,
     "comedyBarDanforth": 6,
     "secondCity": 5,
@@ -39,7 +39,7 @@
     "akimbo": 8,
     "theBentway": 8,
     "stacktMarket": 3,
-    "theDrakeHotel": 4,
+    "theDrakeHotel": 5,
     "harbourfrontCentre": 5,
     "substackPubs": 12
   },
@@ -180,153 +180,6 @@
   "totalEvents": 152,
   "events": [
     {
-      "id": "ra-2588773",
-      "slug": "ra-format-unannounced-ii-2588773",
-      "title": "FORMAT: UNANNOUNCED II",
-      "summary": "Upcoming Toronto club & late-night electronic party at TBA - Downtown Toronto (Downtown) via Resident Advisor (709 interested).",
-      "curatedNote": "709+ RSVPs & interested on Resident Advisor.",
-      "category": "warehouse",
-      "venueName": "TBA - Downtown Toronto",
-      "address": "Downtown, Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.65534,
-      "lng": -79.38214,
-      "startIso": "2027-01-01T16:00:00-05:00",
-      "endIso": "2027-01-02T04:00:00-05:00",
-      "priceLabel": "$15–$30 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2588773",
-      "flyerUrl": "https://images.ra.co/9741603174f7e3755f820985dba690926a6c4861.jpg",
-      "tags": [
-        "RA Live",
-        "709+ on RA"
-      ],
-      "hype": {
-        "score": 98,
-        "tier": "critical",
-        "rsvpCount": 709,
-        "velocityLabel": "+60/hr",
-        "sourceMentions": 5,
-        "capacityPct": 92,
-        "sparkline": [
-          52,
-          59,
-          67,
-          74,
-          81,
-          89,
-          96
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2588773",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        },
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2588773",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "http://www.instagram.com/format.toronto",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
-    {
-      "id": "ra-2605749",
-      "slug": "ra-404-junkie-kid-2605749",
-      "title": "404: Junkie Kid",
-      "summary": "Resident Advisor Toronto listing featuring Junkie Kid, Kyra Mastro, NPCgroove, R4TS at 821 Runnymede Rd (Downtown). 483 people tracking this night on RA.",
-      "curatedNote": "483+ RSVPs & interested on Resident Advisor.",
-      "category": "warehouse",
-      "venueName": "821 Runnymede Rd",
-      "address": "821 Runnymede Rd",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.65119,
-      "lng": -79.38543,
-      "startIso": "2027-01-01T22:00:00-05:00",
-      "endIso": "2027-01-02T04:00:00-05:00",
-      "priceLabel": "$45 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Junkie Kid",
-        "Kyra Mastro",
-        "NPCgroove",
-        "R4TS",
-        "KILL 9 1"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2605749",
-      "flyerUrl": "https://images.ra.co/e6e37690a7932debae815535627dc394bd429bcd.png",
-      "tags": [
-        "RA Live",
-        "483+ on RA",
-        "Junkie Kid"
-      ],
-      "hype": {
-        "score": 92,
-        "tier": "critical",
-        "rsvpCount": 483,
-        "velocityLabel": "+41/hr",
-        "sourceMentions": 3,
-        "capacityPct": 88,
-        "sparkline": [
-          48,
-          55,
-          63,
-          70,
-          77,
-          85,
-          92
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2605749",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
-    {
       "id": "ra-2589757",
       "slug": "ra-astral-hive-presents-kruelty-2589757",
       "title": "Astral Hive presents KRUELTY",
@@ -465,70 +318,6 @@
       }
     },
     {
-      "id": "drake-noonyears-drag-brunch-w-miss-101",
-      "slug": "drake-noonyears-drag-brunch-w-miss-mo-o",
-      "title": "NoonYears Drag Brunch w/ Miss Moço @ The Drake Hotel",
-      "summary": "Happy Noon Year! A Jan 1st Drag Brunch W/Miss Moco!",
-      "curatedNote": "Fri. Jan. 01 · The Drake Hotel · All Ages.",
-      "category": "food_drink",
-      "venueName": "The Drake Hotel",
-      "address": "1150 Queen St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "West Queen West",
-      "lat": 43.6431,
-      "lng": -79.4244,
-      "startIso": "2027-01-01T12:00:00-05:00",
-      "priceLabel": "See Drake Tickets",
-      "ageOrFormat": "All Ages",
-      "lineup": [
-        "The Drake Hotel"
-      ],
-      "source": "The Drake Hotel",
-      "parentUrl": "https://thedrake.ca/event/noonyears-drag-brunch-w-miss-moco-2/",
-      "flyerUrl": "https://thedrake.ca/uploads/2026/11/noon-years-2027.jpg",
-      "tags": [
-        "The Drake",
-        "Food & Drink",
-        "Queen West"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 260,
-        "velocityLabel": "+22/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Drake Hotel",
-          "url": "https://thedrake.ca/event/noonyears-drag-brunch-w-miss-moco-2/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Drake Hotel (IG)",
-          "handle": "@thedrakehotel",
-          "url": "https://www.instagram.com/thedrakehotel/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thedrakehotel",
-        "url": "https://www.instagram.com/thedrakehotel/",
-        "label": "The Drake Hotel (IG)"
-      }
-    },
-    {
       "id": "stackt-holiday-hills-stackt-rediscove-0101",
       "slug": "stackt-holiday-hills-stackt-rediscover-the-",
       "title": "HOLIDAY HILLS @ STACKT: Rediscover the Magic",
@@ -596,7 +385,7 @@
       "slug": "hf-skate-by-the-lake",
       "title": "Skate by the Lake",
       "summary": "Waterfront arts, skating & cultural programming at Harbourfront Centre (Recreation · Skating).",
-      "curatedNote": "Friday, January 1, 2027 · 235 Queens Quay W · FREE*.",
+      "curatedNote": "Friday, January 1, 2027 · 235 Queens Quay W · Harbourfront Centre.",
       "category": "outdoors",
       "venueName": "Harbourfront Centre",
       "address": "235 Queens Quay W, Toronto",
@@ -605,7 +394,7 @@
       "lat": 43.6387,
       "lng": -79.3822,
       "startIso": "2027-01-01T13:00:00-05:00",
-      "priceLabel": "Free Entry",
+      "priceLabel": "See Tickets",
       "ageOrFormat": "All Ages · Waterfront",
       "lineup": [
         "Harbourfront Centre"
@@ -2073,11 +1862,151 @@
       }
     },
     {
+      "id": "cto-40-years-of-keyboard-fanta-25",
+      "slug": "cto-40-years-of-keyboard-fantasies-the-m",
+      "title": "40 Years Of Keyboard Fantasies: The Music Of Beverly Glenn-Copeland",
+      "summary": "Touring concert at Danforth Music Hall (The Danforth) tracked via ConcertsTO.",
+      "curatedNote": "Danforth Music Hall · 147 Danforth Ave, Toronto.",
+      "category": "live_music",
+      "venueName": "Danforth Music Hall",
+      "address": "147 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "The Danforth",
+      "lat": 43.6766,
+      "lng": -79.3571,
+      "startIso": "2027-02-05T20:00:00-05:00",
+      "priceLabel": "$35–$65 CAD",
+      "ageOrFormat": "19+ / All Ages",
+      "lineup": [
+        "40 Years Of Keyboard Fantasies: The Music Of Beverly Glenn-Copeland",
+        "Danforth Music Hall"
+      ],
+      "source": "ConcertsTO",
+      "parentUrl": "https://www.weare-inthefuture.com/tm-event/40-years-of-keyboard-fantasies-the-music-of-beverly-glenn-copeland/",
+      "flyerUrl": "",
+      "tags": [
+        "Danforth Music Hall",
+        "Live Music",
+        "The Danforth"
+      ],
+      "hype": {
+        "score": 89,
+        "tier": "high",
+        "rsvpCount": 250,
+        "velocityLabel": "+21/hr",
+        "sourceMentions": 3,
+        "capacityPct": 85,
+        "sparkline": [
+          45,
+          52,
+          60,
+          67,
+          74,
+          82,
+          89
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "ConcertsTO",
+          "url": "https://www.weare-inthefuture.com/tm-event/40-years-of-keyboard-fantasies-the-music-of-beverly-glenn-copeland/",
+          "kind": "primary"
+        },
+        {
+          "name": "ConcertsTO",
+          "url": "https://concertsto.com/",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Danforth Music Hall (IG)",
+          "handle": "@danforthmusichall",
+          "url": "https://www.instagram.com/danforthmusichall/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@danforthmusichall",
+        "url": "https://www.instagram.com/danforthmusichall/",
+        "label": "Danforth Music Hall (IG)"
+      }
+    },
+    {
+      "id": "cto-jacques-greene-25",
+      "slug": "cto-jacques-greene",
+      "title": "Jacques Greene",
+      "summary": "Touring concert at The Axis Club (Little Italy) tracked via ConcertsTO.",
+      "curatedNote": "The Axis Club · 722 College St, Toronto.",
+      "category": "live_music",
+      "venueName": "The Axis Club",
+      "address": "722 College St, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Little Italy",
+      "lat": 43.6552,
+      "lng": -79.4192,
+      "startIso": "2027-02-05T20:00:00-05:00",
+      "priceLabel": "$35–$65 CAD",
+      "ageOrFormat": "19+ / All Ages",
+      "lineup": [
+        "Jacques Greene",
+        "The Axis Club"
+      ],
+      "source": "ConcertsTO",
+      "parentUrl": "https://www.ticketmaster.ca/jacques-greene-toronto-ontario-02-05-2027/event/1000656207CDD60C",
+      "flyerUrl": "",
+      "tags": [
+        "The Axis Club",
+        "Live Music",
+        "Little Italy"
+      ],
+      "hype": {
+        "score": 89,
+        "tier": "high",
+        "rsvpCount": 250,
+        "velocityLabel": "+21/hr",
+        "sourceMentions": 3,
+        "capacityPct": 85,
+        "sparkline": [
+          45,
+          52,
+          60,
+          67,
+          74,
+          82,
+          89
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "ConcertsTO",
+          "url": "https://www.ticketmaster.ca/jacques-greene-toronto-ontario-02-05-2027/event/1000656207CDD60C",
+          "kind": "primary"
+        },
+        {
+          "name": "ConcertsTO",
+          "url": "https://concertsto.com/",
+          "kind": "aggregator"
+        },
+        {
+          "name": "The Axis Club (IG)",
+          "handle": "@theaxisclub",
+          "url": "https://www.instagram.com/theaxisclub/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@theaxisclub",
+        "url": "https://www.instagram.com/theaxisclub/",
+        "label": "The Axis Club (IG)"
+      }
+    },
+    {
       "id": "ra-2522964",
       "slug": "ra-takeover-6ix-presents-future666-all-night-long-2522964",
       "title": "TAKEOVER 6IX presents FUTURE666 [ALL NIGHT LONG]",
-      "summary": "Resident Advisor Toronto listing featuring future.666 at 131 Mccormack St (Stockyards). 315 people tracking this night on RA.",
-      "curatedNote": "315+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring future.666 at 131 Mccormack St (Stockyards). 318 people tracking this night on RA.",
+      "curatedNote": "318+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "131 Mccormack St",
       "address": "131 McCormack St, Toronto",
@@ -2097,13 +2026,13 @@
       "flyerUrl": "https://images.ra.co/7c585b504b3ca3126a0c7e7555a87ab9075f6077.jpg",
       "tags": [
         "RA Live",
-        "315+ on RA",
+        "318+ on RA",
         "future.666"
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 315,
+        "rsvpCount": 318,
         "velocityLabel": "+27/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -2397,198 +2326,6 @@
       }
     },
     {
-      "id": "drake-night-service-w-dj-phil-tess-101",
-      "slug": "drake-night-service-w-dj-phil-tessis",
-      "title": "Night Service W/ DJ Phil Tessis @ The Drake Hotel",
-      "summary": "Clock in for Night Service.",
-      "curatedNote": "Fri. Jan. 01 · The Drake Hotel · All Ages.",
-      "category": "party_social",
-      "venueName": "The Drake Hotel",
-      "address": "1150 Queen St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "West Queen West",
-      "lat": 43.6431,
-      "lng": -79.4244,
-      "startIso": "2027-01-01T20:00:00-05:00",
-      "priceLabel": "See Drake Tickets",
-      "ageOrFormat": "All Ages",
-      "lineup": [
-        "The Drake Hotel"
-      ],
-      "source": "The Drake Hotel",
-      "parentUrl": "https://thedrake.ca/event/night-service-w-dj-phil-tessis-11/",
-      "flyerUrl": "https://thedrake.ca/uploads/2026/01/DSC02606-1-scaled-e1768335103605.jpg",
-      "tags": [
-        "The Drake",
-        "West Queen West",
-        "Queen West"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Drake Hotel",
-          "url": "https://thedrake.ca/event/night-service-w-dj-phil-tessis-11/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Drake Hotel (IG)",
-          "handle": "@thedrakehotel",
-          "url": "https://www.instagram.com/thedrakehotel/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thedrakehotel",
-        "url": "https://www.instagram.com/thedrakehotel/",
-        "label": "The Drake Hotel (IG)"
-      }
-    },
-    {
-      "id": "drake-10pm-on-queen-west-w-dj-desi-101",
-      "slug": "drake-10pm-on-queen-west-w-dj-desiire",
-      "title": "10PM on Queen West W/ DJ DESIIRE @ The Drake Hotel",
-      "summary": "Lounge first, dance later.",
-      "curatedNote": "Fri. Jan. 01 · The Drake Hotel · 19+.",
-      "category": "party_social",
-      "venueName": "The Drake Hotel",
-      "address": "1150 Queen St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "West Queen West",
-      "lat": 43.6431,
-      "lng": -79.4244,
-      "startIso": "2027-01-01T20:00:00-05:00",
-      "priceLabel": "See Drake Tickets",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "The Drake Hotel"
-      ],
-      "source": "The Drake Hotel",
-      "parentUrl": "https://thedrake.ca/event/10pm-on-queen-west-w-dj-desiire-2/",
-      "flyerUrl": "https://thedrake.ca/uploads/2026/01/DSC02606-1-scaled-e1768335103605.jpg",
-      "tags": [
-        "The Drake",
-        "West Queen West",
-        "Queen West"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Drake Hotel",
-          "url": "https://thedrake.ca/event/10pm-on-queen-west-w-dj-desiire-2/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Drake Hotel (IG)",
-          "handle": "@thedrakehotel",
-          "url": "https://www.instagram.com/thedrakehotel/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thedrakehotel",
-        "url": "https://www.instagram.com/thedrakehotel/",
-        "label": "The Drake Hotel (IG)"
-      }
-    },
-    {
-      "id": "drake-happy-hour-101",
-      "slug": "drake-happy-hour",
-      "title": "Happy Hour @ The Drake Hotel",
-      "summary": "Every day 4-6PM: $13 cocktails + 30% off our favourite Drake plates",
-      "curatedNote": "Fri. Jan. 01 · The Drake Hotel · All ages.",
-      "category": "food_drink",
-      "venueName": "The Drake Hotel",
-      "address": "1150 Queen St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "West Queen West",
-      "lat": 43.6431,
-      "lng": -79.4244,
-      "startIso": "2027-01-01T20:00:00-05:00",
-      "priceLabel": "No Cover / Menu",
-      "ageOrFormat": "All ages",
-      "lineup": [
-        "The Drake Hotel"
-      ],
-      "source": "The Drake Hotel",
-      "parentUrl": "https://thedrake.ca/event/happy-hour-15/",
-      "flyerUrl": "",
-      "tags": [
-        "The Drake",
-        "Food & Drink",
-        "Queen West"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Drake Hotel",
-          "url": "https://thedrake.ca/event/happy-hour-15/",
-          "kind": "primary"
-        },
-        {
-          "name": "The Drake Hotel (IG)",
-          "handle": "@thedrakehotel",
-          "url": "https://www.instagram.com/thedrakehotel/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thedrakehotel",
-        "url": "https://www.instagram.com/thedrakehotel/",
-        "label": "The Drake Hotel (IG)"
-      }
-    },
-    {
       "id": "moca-ex-60393",
       "slug": "moca-ex-bharti-kher",
       "title": "Bharti Kher (Exhibition) — MOCA",
@@ -2716,6 +2453,198 @@
         "handle": "@thepowerplantto",
         "url": "https://www.instagram.com/thepowerplantto/",
         "label": "The Power Plant (IG)"
+      }
+    },
+    {
+      "id": "drake-night-service-w-sinner-james-102",
+      "slug": "drake-night-service-w-sinner-james",
+      "title": "Night Service W/ Sinner & James @ The Drake Hotel",
+      "summary": "Clock in for Night Service.",
+      "curatedNote": "Sat. Jan. 02 · The Drake Hotel · All Ages.",
+      "category": "party_social",
+      "venueName": "The Drake Hotel",
+      "address": "1150 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "West Queen West",
+      "lat": 43.6431,
+      "lng": -79.4244,
+      "startIso": "2027-01-02T20:00:00-05:00",
+      "priceLabel": "See Drake Tickets",
+      "ageOrFormat": "All Ages",
+      "lineup": [
+        "The Drake Hotel"
+      ],
+      "source": "The Drake Hotel",
+      "parentUrl": "https://thedrake.ca/event/night-service-w-sinner-james/",
+      "flyerUrl": "https://thedrake.ca/uploads/2026/01/DSC02606-1-scaled-e1768335103605.jpg",
+      "tags": [
+        "The Drake",
+        "West Queen West",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Drake Hotel",
+          "url": "https://thedrake.ca/event/night-service-w-sinner-james/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Drake Hotel (IG)",
+          "handle": "@thedrakehotel",
+          "url": "https://www.instagram.com/thedrakehotel/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thedrakehotel",
+        "url": "https://www.instagram.com/thedrakehotel/",
+        "label": "The Drake Hotel (IG)"
+      }
+    },
+    {
+      "id": "drake-10pm-on-queen-west-w-dj-desi-102",
+      "slug": "drake-10pm-on-queen-west-w-dj-desiire",
+      "title": "10PM on Queen West W/ DJ DESIIRE @ The Drake Hotel",
+      "summary": "Lounge first, dance later.",
+      "curatedNote": "Sat. Jan. 02 · The Drake Hotel · 19+.",
+      "category": "party_social",
+      "venueName": "The Drake Hotel",
+      "address": "1150 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "West Queen West",
+      "lat": 43.6431,
+      "lng": -79.4244,
+      "startIso": "2027-01-02T20:00:00-05:00",
+      "priceLabel": "See Drake Tickets",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "The Drake Hotel"
+      ],
+      "source": "The Drake Hotel",
+      "parentUrl": "https://thedrake.ca/event/10pm-on-queen-west-w-dj-desiire/",
+      "flyerUrl": "https://thedrake.ca/uploads/2026/01/DSC02606-1-scaled-e1768335103605.jpg",
+      "tags": [
+        "The Drake",
+        "West Queen West",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Drake Hotel",
+          "url": "https://thedrake.ca/event/10pm-on-queen-west-w-dj-desiire/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Drake Hotel (IG)",
+          "handle": "@thedrakehotel",
+          "url": "https://www.instagram.com/thedrakehotel/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thedrakehotel",
+        "url": "https://www.instagram.com/thedrakehotel/",
+        "label": "The Drake Hotel (IG)"
+      }
+    },
+    {
+      "id": "drake-happy-hour-102",
+      "slug": "drake-happy-hour",
+      "title": "Happy Hour @ The Drake Hotel",
+      "summary": "Every day 4-6PM: $13 cocktails + 30% off our favourite Drake plates",
+      "curatedNote": "Sat. Jan. 02 · The Drake Hotel · All ages.",
+      "category": "food_drink",
+      "venueName": "The Drake Hotel",
+      "address": "1150 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "West Queen West",
+      "lat": 43.6431,
+      "lng": -79.4244,
+      "startIso": "2027-01-02T20:00:00-05:00",
+      "priceLabel": "No Cover / Menu",
+      "ageOrFormat": "All ages",
+      "lineup": [
+        "The Drake Hotel"
+      ],
+      "source": "The Drake Hotel",
+      "parentUrl": "https://thedrake.ca/event/happy-hour-15/",
+      "flyerUrl": "",
+      "tags": [
+        "The Drake",
+        "Food & Drink",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Drake Hotel",
+          "url": "https://thedrake.ca/event/happy-hour-15/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Drake Hotel (IG)",
+          "handle": "@thedrakehotel",
+          "url": "https://www.instagram.com/thedrakehotel/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thedrakehotel",
+        "url": "https://www.instagram.com/thedrakehotel/",
+        "label": "The Drake Hotel (IG)"
       }
     },
     {
@@ -2849,6 +2778,70 @@
       }
     },
     {
+      "id": "drake-good-soul-103",
+      "slug": "drake-good-soul",
+      "title": "GOOD SOUL @ The Drake Hotel",
+      "summary": "Every Sunday in the Lounge.",
+      "curatedNote": "Sun. Jan. 03 · The Drake Hotel · All Ages.",
+      "category": "party_social",
+      "venueName": "The Drake Hotel",
+      "address": "1150 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "West Queen West",
+      "lat": 43.6431,
+      "lng": -79.4244,
+      "startIso": "2027-01-03T20:00:00-05:00",
+      "priceLabel": "See Drake Tickets",
+      "ageOrFormat": "All Ages",
+      "lineup": [
+        "The Drake Hotel"
+      ],
+      "source": "The Drake Hotel",
+      "parentUrl": "https://thedrake.ca/event/good-soul/",
+      "flyerUrl": "https://thedrake.ca/uploads/2026/04/shot-33-scaled-e1775592052459.jpg",
+      "tags": [
+        "The Drake",
+        "West Queen West",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Drake Hotel",
+          "url": "https://thedrake.ca/event/good-soul/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Drake Hotel (IG)",
+          "handle": "@thedrakehotel",
+          "url": "https://www.instagram.com/thedrakehotel/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thedrakehotel",
+        "url": "https://www.instagram.com/thedrakehotel/",
+        "label": "The Drake Hotel (IG)"
+      }
+    },
+    {
       "id": "moca-ex-58727",
       "slug": "moca-ex-sara-cwynar",
       "title": "Sara Cwynar (Exhibition) — MOCA",
@@ -2976,6 +2969,70 @@
         "handle": "@thepowerplantto",
         "url": "https://www.instagram.com/thepowerplantto/",
         "label": "The Power Plant (IG)"
+      }
+    },
+    {
+      "id": "drake-prime-cuts-104",
+      "slug": "drake-prime-cuts",
+      "title": "Prime Cuts @ The Drake Hotel",
+      "summary": "Every Monday: $38 8oz Bavette, hand-cut fries, along with select bottles of wine at half price",
+      "curatedNote": "Mon. Jan. 04 · The Drake Hotel · All Ages.",
+      "category": "food_drink",
+      "venueName": "The Drake Hotel",
+      "address": "1150 Queen St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "West Queen West",
+      "lat": 43.6431,
+      "lng": -79.4244,
+      "startIso": "2027-01-04T20:00:00-05:00",
+      "priceLabel": "See Drake Tickets",
+      "ageOrFormat": "All Ages",
+      "lineup": [
+        "The Drake Hotel"
+      ],
+      "source": "The Drake Hotel",
+      "parentUrl": "https://thedrake.ca/event/steak-night-mondays/",
+      "flyerUrl": "",
+      "tags": [
+        "The Drake",
+        "Food & Drink",
+        "Queen West"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Drake Hotel",
+          "url": "https://thedrake.ca/event/steak-night-mondays/",
+          "kind": "primary"
+        },
+        {
+          "name": "The Drake Hotel (IG)",
+          "handle": "@thedrakehotel",
+          "url": "https://www.instagram.com/thedrakehotel/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thedrakehotel",
+        "url": "https://www.instagram.com/thedrakehotel/",
+        "label": "The Drake Hotel (IG)"
       }
     },
     {
@@ -3372,76 +3429,6 @@
       }
     },
     {
-      "id": "tech-evt-oOaxYwfr1vbkkUv",
-      "slug": "tech-builder-s-club-ai-for-toronto-small-businesses-community",
-      "title": "Builder's Club: AI for Toronto Small Businesses: Community Meetup",
-      "summary": "Toronto founders, AI & tech community event at Book Bar (Kensington / Annex). Hosted by Fatir Ali. Synced live from AI In Toronto.",
-      "curatedNote": "AI In Toronto calendar pick · Open registration for Toronto founders, engineers & operators.",
-      "category": "networking",
-      "venueName": "Book Bar",
-      "address": "600 Markham St, Toronto",
-      "neighborhood": "kensington_annex",
-      "subNeighborhood": "Kensington / Annex",
-      "lat": 43.66407,
-      "lng": -79.41237,
-      "startIso": "2027-01-21T23:00:00.000Z",
-      "endIso": "2027-01-22T02:00:00.000Z",
-      "priceLabel": "Free w/ RSVP (1 left)",
-      "ageOrFormat": "Founders & Tech",
-      "lineup": [
-        "Fatir Ali"
-      ],
-      "source": "AI In Toronto",
-      "parentUrl": "https://lu.ma/uyfoo6jo",
-      "flyerUrl": "https://images.lumacdn.com/gallery-images/57/5f38f81b-f8da-4cb2-80ce-f954cdad54f3.png",
-      "tags": [
-        "Founders & Tech",
-        "AI In Toronto",
-        "Kensington / Annex"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 200,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 3,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "AI In Toronto",
-          "url": "https://lu.ma/uyfoo6jo",
-          "kind": "primary"
-        },
-        {
-          "name": "Luma Calendar",
-          "url": "https://lu.ma/AIInToronto",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Toronto AI & Tech (IG)",
-          "handle": "@techtoronto",
-          "url": "https://www.instagram.com/techtoronto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@techtoronto",
-        "url": "https://www.instagram.com/techtoronto/",
-        "label": "Toronto AI & Tech (IG)"
-      }
-    },
-    {
       "id": "bentway-32364",
       "slug": "bentway-skate-create-make-a-skate",
       "title": "Skate & Create: Make a Skate",
@@ -3652,7 +3639,7 @@
       "lineup": [],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/architextures-new-years-day-marathon-after-party-2027/",
-      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/architextures-nyd-2027.webp",
+      "flyerUrl": "",
       "tags": [
         "19hz Live",
         "house",
@@ -3967,71 +3954,6 @@
       }
     },
     {
-      "id": "cbar1-the-headliner-0101",
-      "slug": "cbar-the-headliner",
-      "title": "THE HEADLINER",
-      "summary": "One of the best comedians in Canada does an extended set. Hosted by Adam Christie. ...",
-      "curatedNote": "Comedy Bar Bloor · $22 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Bloor",
-      "address": "945 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6615,
-      "lng": -79.4278,
-      "startIso": "2027-01-01T19:00:00-05:00",
-      "priceLabel": "$22 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "THE HEADLINER",
-        "Comedy Bar Bloor"
-      ],
-      "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/the-headliner?ev=2027-01-01T19%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/ADAM%20HEADLINER%20(1",
-      "tags": [
-        "Comedy Bar Bloor",
-        "Stand-Up & Improv",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 240,
-        "velocityLabel": "+20/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/the-headliner?ev=2027-01-01T19%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
       "id": "revue-toon-holiday-after-dark-the-si-0101",
       "slug": "revue-toon-holiday-after-dark-the-simpsons",
       "title": "Toon Holiday After Dark: THE SIMPSONS MOVIE – 20th Anniversary Screening! — Revue Cinema",
@@ -4093,6 +4015,71 @@
         "handle": "@revuecinema",
         "url": "https://www.instagram.com/revuecinema/",
         "label": "Revue Cinema (IG)"
+      }
+    },
+    {
+      "id": "cbar1-shrimp-daddy-0101",
+      "slug": "cbar-shrimp-daddy",
+      "title": "SHRIMP DADDY",
+      "summary": "Get ready for a one night memorable event with Canada's funniest headliners and featuring special gu...",
+      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2027-01-01T20:30:00-05:00",
+      "priceLabel": "$20 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "SHRIMP DADDY",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/shrimp-daddy?ev=2027-01-01T20%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/shrimp%20daddy%20December%204%202026.jpg?h=400",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/shrimp-daddy?ev=2027-01-01T20%3A30%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -4286,71 +4273,6 @@
         "handle": "@toronto_rave_community",
         "url": "https://www.instagram.com/toronto_rave_community/",
         "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "cbar1-yee-ha-comedy-0101",
-      "slug": "cbar-yee-ha-comedy",
-      "title": "Yee-Ha! Comedy",
-      "summary": "Giddy up for an evening of hilarious stand-up comedy! Once a month, we round up some of Toronto's fu...",
-      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Bloor",
-      "address": "945 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6615,
-      "lng": -79.4278,
-      "startIso": "2027-01-01T22:00:00-05:00",
-      "priceLabel": "$20 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "Yee-Ha! Comedy",
-        "Comedy Bar Bloor"
-      ],
-      "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/yee-ha-comedy?ev=2027-01-01T22%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/YEEHA.png?h=400",
-      "tags": [
-        "Comedy Bar Bloor",
-        "Stand-Up & Improv",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/yee-ha-comedy?ev=2027-01-01T22%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -4733,6 +4655,71 @@
         {
           "name": "Comedy Bar Danforth",
           "url": "https://comedybar.ca/shows/studio-saturdays?ev=2027-01-02T18%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "cbar1-the-lineup-0102",
+      "slug": "cbar-the-lineup",
+      "title": "The Lineup",
+      "summary": "'The Lineup' is Toronto's hottest new monthly stand up show. Hosted by John Mostyn (@jmos...",
+      "curatedNote": "Comedy Bar Bloor · $28 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2027-01-02T19:00:00-05:00",
+      "priceLabel": "$28 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "The Lineup",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/the-lineup?ev=2027-01-02T19%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/1000012102%20(1",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/the-lineup?ev=2027-01-02T19%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -5135,71 +5122,6 @@
       }
     },
     {
-      "id": "cbar1-the-best-comedians-tonight-0102",
-      "slug": "cbar-the-best-comedians-tonight",
-      "title": "The Best Comedians Tonight",
-      "summary": "Every month Dylan Gott (Comedy Central UK, Just For Laughs, Sirius XM Radio) hosts a lineup of the b...",
-      "curatedNote": "Comedy Bar Bloor · $22 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Bloor",
-      "address": "945 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6615,
-      "lng": -79.4278,
-      "startIso": "2027-01-02T20:30:00-05:00",
-      "priceLabel": "$22 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "The Best Comedians Tonight",
-        "Comedy Bar Bloor"
-      ],
-      "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/the-best-comedians-tonight?ev=2027-01-02T20%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/2926742.jpg?h=400",
-      "tags": [
-        "Comedy Bar Bloor",
-        "Stand-Up & Improv",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/the-best-comedians-tonight?ev=2027-01-02T20%3A30%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
       "id": "19hz-20270102-reve-in-the-new-year-miss-",
       "slug": "19hz-reve-in-the-new-year-miss-kleio--0102",
       "title": "Reve In The New Year - Miss Kleio, Burnin' Vernon, Randa Rawas",
@@ -5263,6 +5185,71 @@
         "handle": "@toronto_rave_community",
         "url": "https://www.instagram.com/toronto_rave_community/",
         "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
+      "id": "cbar1-comedy-bar-s-main-event-0102",
+      "slug": "cbar-comedy-bar-s-main-event",
+      "title": "Comedy Bar’s Main Event",
+      "summary": "Highlighting some of the most dynamic stand-up comedians the city has to offer! Rotating line-ups ea...",
+      "curatedNote": "Comedy Bar Bloor · $25 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2027-01-02T21:00:00-05:00",
+      "priceLabel": "$25 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Comedy Bar’s Main Event",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/comedy-bars-main-event?ev=2027-01-02T21%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/MAIN%20EVENT!%20(Instagram%20Post%20(4_5",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/comedy-bars-main-event?ev=2027-01-02T21%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -5345,7 +5332,7 @@
       "lat": 43.666,
       "lng": -79.4112,
       "startIso": "2027-01-02T22:00:00-05:00",
-      "priceLabel": "$45.90",
+      "priceLabel": "$45.9",
       "ageOrFormat": "19+",
       "lineup": [
         "Hntr"
@@ -5417,7 +5404,7 @@
       ],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/tribal-bounce-david-herrero-spain/",
-      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2.jpg",
+      "flyerUrl": "",
       "tags": [
         "19hz Live",
         "house",
@@ -5463,71 +5450,6 @@
         "handle": "@wiggleroomtoronto",
         "url": "https://www.instagram.com/wiggleroomtoronto/",
         "label": "Wiggle Room (IG)"
-      }
-    },
-    {
-      "id": "cbar1-comedy-bar-after-dark-0102",
-      "slug": "cbar-comedy-bar-after-dark",
-      "title": "Comedy Bar: After Dark",
-      "summary": "Come see Toronto's best late night comedy showcase featuring a rotating cast of stand-up comics who ...",
-      "curatedNote": "Comedy Bar Bloor · $18 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Bloor",
-      "address": "945 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6615,
-      "lng": -79.4278,
-      "startIso": "2027-01-02T23:30:00-05:00",
-      "priceLabel": "$18 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "Comedy Bar: After Dark",
-        "Comedy Bar Bloor"
-      ],
-      "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/comedy-bar-after-dark?ev=2027-01-02T23%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/After%20(1",
-      "tags": [
-        "Comedy Bar Bloor",
-        "Stand-Up & Improv",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/comedy-bar-after-dark?ev=2027-01-02T23%3A30%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -5644,6 +5566,71 @@
         {
           "name": "Comedy Bar Danforth",
           "url": "https://comedybar.ca/shows/holly-jolly-improv-party?ev=2027-01-03T17%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "cbar1-above-ground-pool-0103",
+      "slug": "cbar-above-ground-pool",
+      "title": "Above Ground Pool",
+      "summary": "Above Ground Pool is back, baby and at Comedy Bar!Since 2017 Above Ground Pool has put a spotlight o...",
+      "curatedNote": "Comedy Bar Bloor · $15 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2027-01-03T19:00:00-05:00",
+      "priceLabel": "$15 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Above Ground Pool",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/above-ground-pool?ev=2027-01-03T19%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Above%20Ground%20Pool%20May%202026.png?h=400",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/above-ground-pool?ev=2027-01-03T19%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -5937,7 +5924,7 @@
       ],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/sunday-service-cozmic-cat-manzone-strong/",
-      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/cozmic-cat-wiggle-room-toronto-event.jpg",
+      "flyerUrl": "",
       "tags": [
         "19hz Live",
         "house",
@@ -5981,11 +5968,11 @@
       }
     },
     {
-      "id": "cbar1-break-point-comedy-0103",
-      "slug": "cbar-break-point-comedy",
-      "title": "Break Point Comedy",
-      "summary": "Welcome to Break Point Comedy! This show is a crowd favorite, selling out month after month—and for ...",
-      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
+      "id": "cbar1-brain-freeze-0103",
+      "slug": "cbar-brain-freeze",
+      "title": "Brain Freeze",
+      "summary": "A huge collab between Laugh it off with Pooja and Awkard Adam Comedy productions brings you a dark c...",
+      "curatedNote": "Comedy Bar Bloor · $13 CAD · Toronto's premier indie comedy clubhouse.",
       "category": "comedy",
       "venueName": "Comedy Bar Bloor",
       "address": "945 Bloor St W, Toronto",
@@ -5993,16 +5980,16 @@
       "subNeighborhood": "Bloorcourt",
       "lat": 43.6615,
       "lng": -79.4278,
-      "startIso": "2027-01-03T20:30:00-05:00",
-      "priceLabel": "$20 CAD",
+      "startIso": "2027-01-03T21:00:00-05:00",
+      "priceLabel": "$13 CAD",
       "ageOrFormat": "19+ · Comedy",
       "lineup": [
-        "Break Point Comedy",
+        "Brain Freeze",
         "Comedy Bar Bloor"
       ],
       "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/break-point-comedy?ev=2027-01-03T20%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Instagram%20Post%20Faces%20(1x1",
+      "parentUrl": "https://comedybar.ca/shows/brain-freeze?ev=2027-01-03T21%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/brain%20freeze%202027%201.png?h=400",
       "tags": [
         "Comedy Bar Bloor",
         "Stand-Up & Improv",
@@ -6029,7 +6016,7 @@
       "sources": [
         {
           "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/break-point-comedy?ev=2027-01-03T20%3A30%3A00",
+          "url": "https://comedybar.ca/shows/brain-freeze?ev=2027-01-03T21%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -6567,11 +6554,11 @@
       }
     },
     {
-      "id": "cbar1-comedy-slam-0105",
-      "slug": "cbar-comedy-slam",
-      "title": "COMEDY SLAM",
-      "summary": "Comedy Slam: Toronto's Top Weekly Pro Comedy Show at Comedy BarGet ready to laugh every Tuesday nigh...",
-      "curatedNote": "Comedy Bar Bloor · $10 CAD · Toronto's premier indie comedy clubhouse.",
+      "id": "cbar1-open-mic-the-bucket-show-0105",
+      "slug": "cbar-open-mic-the-bucket-show",
+      "title": "Open Mic: The Bucket Show",
+      "summary": "Open Mic show Put your name in the bucket: 12 names get picked",
+      "curatedNote": "Comedy Bar Bloor · $0 CAD · Toronto's premier indie comedy clubhouse.",
       "category": "comedy",
       "venueName": "Comedy Bar Bloor",
       "address": "945 Bloor St W, Toronto",
@@ -6579,16 +6566,16 @@
       "subNeighborhood": "Bloorcourt",
       "lat": 43.6615,
       "lng": -79.4278,
-      "startIso": "2027-01-05T21:30:00-05:00",
-      "priceLabel": "$10 CAD",
+      "startIso": "2027-01-05T23:00:00-05:00",
+      "priceLabel": "$0 CAD",
       "ageOrFormat": "19+ · Comedy",
       "lineup": [
-        "COMEDY SLAM",
+        "Open Mic: The Bucket Show",
         "Comedy Bar Bloor"
       ],
       "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/COMEDY-SLAM?ev=2027-01-05T21%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Comedy%20Slam%20Option%201%20Grey%20copy.jpg?h=400",
+      "parentUrl": "https://comedybar.ca/shows/open-mic-the-bucket-show?ev=2027-01-05T23%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/png_20211026_123539_0000.png?h=400",
       "tags": [
         "Comedy Bar Bloor",
         "Stand-Up & Improv",
@@ -6615,7 +6602,7 @@
       "sources": [
         {
           "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/COMEDY-SLAM?ev=2027-01-05T21%3A30%3A00",
+          "url": "https://comedybar.ca/shows/open-mic-the-bucket-show?ev=2027-01-05T23%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -6697,11 +6684,11 @@
       }
     },
     {
-      "id": "cbar1-nice-time-0106",
-      "slug": "cbar-nice-time",
-      "title": "Nice Time",
-      "summary": "Toronto's best comedians improvise a brand new hour long show for you every week. Featuring Dan Beir...",
-      "curatedNote": "Comedy Bar Bloor · $15 CAD · Toronto's premier indie comedy clubhouse.",
+      "id": "cbar1-snack-time-0106",
+      "slug": "cbar-snack-time",
+      "title": "SNACK TIME",
+      "summary": "COME HUNGRY!SNACK TIME is serving laughs featuring the best stand-up comedians in Toronto, hosted by...",
+      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
       "category": "comedy",
       "venueName": "Comedy Bar Bloor",
       "address": "945 Bloor St W, Toronto",
@@ -6709,16 +6696,16 @@
       "subNeighborhood": "Bloorcourt",
       "lat": 43.6615,
       "lng": -79.4278,
-      "startIso": "2027-01-06T20:00:00-05:00",
-      "priceLabel": "$15 CAD",
+      "startIso": "2027-01-06T21:30:00-05:00",
+      "priceLabel": "$20 CAD",
       "ageOrFormat": "19+ · Comedy",
       "lineup": [
-        "Nice Time",
+        "SNACK TIME",
         "Comedy Bar Bloor"
       ],
       "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/nice-time?ev=2027-01-06T20%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/New%20Nice%20Time.jpg?h=400",
+      "parentUrl": "https://comedybar.ca/shows/snack-time?ev=2027-01-06T21%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/snacktime.png?h=400",
       "tags": [
         "Comedy Bar Bloor",
         "Stand-Up & Improv",
@@ -6745,7 +6732,7 @@
       "sources": [
         {
           "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/nice-time?ev=2027-01-06T20%3A00%3A00",
+          "url": "https://comedybar.ca/shows/snack-time?ev=2027-01-06T21%3A30%3A00",
           "kind": "primary"
         },
         {
@@ -7083,78 +7070,6 @@
         "handle": "@toronto_rave_community",
         "url": "https://www.instagram.com/toronto_rave_community/",
         "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270108-spacedisco-records-winter-",
-      "slug": "19hz-spacedisco-records-winter-wiggle-0108",
-      "title": "Spacedisco Records Winter Wiggle w/ Hatiras, Vincent Caira, Virgil Thomas",
-      "summary": "disco night at Wiggle Room (Dundas West) presented by Spacedisco Records. Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Presented by Spacedisco Records · disco.",
-      "category": "warehouse",
-      "venueName": "Wiggle Room",
-      "address": "772 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.6515,
-      "lng": -79.4063,
-      "startIso": "2027-01-08T22:00:00-05:00",
-      "priceLabel": "$16-24",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Spacedisco Records Winter Wiggle",
-        "Hatiras",
-        "Vincent Caira",
-        "Virgil Thomas"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://www.tickettailor.com/events/spacediscorecords/2585950",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "disco",
-        "19+"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 245,
-        "velocityLabel": "+21/hr",
-        "sourceMentions": 3,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://www.tickettailor.com/events/spacediscorecords/2585950",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "https://wiggleroomtoronto.com/event/spacedisco-winter-wiggle/",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Wiggle Room (IG)",
-          "handle": "@wiggleroomtoronto",
-          "url": "https://www.instagram.com/wiggleroomtoronto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@wiggleroomtoronto",
-        "url": "https://www.instagram.com/wiggleroomtoronto/",
-        "label": "Wiggle Room (IG)"
       }
     },
     {
@@ -7548,136 +7463,6 @@
       }
     },
     {
-      "id": "horseshoe-gaeln-high-flyer-hymn-villa-113",
-      "slug": "horseshoe-gaeln-high-flyer-hymn-villa",
-      "title": "GAELN | HIGH FLYER | HYMN VILLA",
-      "summary": "Live at The Horseshoe Tavern in Queen West. Doors 8:00 pm. Toronto's legendary Queen West rock & roots tavern since 1947.",
-      "curatedNote": "Doors 8:00 pm · 19+ · $15.00 CAD",
-      "category": "live_music",
-      "venueName": "The Horseshoe Tavern",
-      "address": "370 Queen St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Queen West",
-      "lat": 43.649,
-      "lng": -79.3958,
-      "startIso": "2027-01-13T20:00:00-05:00",
-      "priceLabel": "$15.00 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "GAELN | HIGH FLYER | HYMN VILLA",
-        "The Horseshoe Tavern"
-      ],
-      "source": "Horseshoe Tavern",
-      "parentUrl": "https://tixr.com/e/216010",
-      "flyerUrl": "https://cdn.prod.website-files.com/609726353c07ae10344ffe37/6b04996f63d8636e02049122_f11a0cdb-0e94-4467-870f-d65a78371584.webp",
-      "tags": [
-        "Horseshoe Tavern",
-        "Live Music",
-        "Queen West"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Horseshoe Tavern",
-          "url": "https://tixr.com/e/216010",
-          "kind": "primary"
-        },
-        {
-          "name": "Horseshoe Tavern (IG)",
-          "handle": "@horseshoetavern",
-          "url": "https://www.instagram.com/horseshoetavern/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@horseshoetavern",
-        "url": "https://www.instagram.com/horseshoetavern/",
-        "label": "Horseshoe Tavern (IG)"
-      }
-    },
-    {
-      "id": "lees-saharan-maajins-w-shaio-114",
-      "slug": "lees-saharan-maajins-w-shaio",
-      "title": "Saharan & Maajins w/ Shaio",
-      "summary": "Live at Lee's Palace in The Annex. Doors 8:00 pm. Iconic Annex rock club & upstairs Dance Cave on Bloor St W.",
-      "curatedNote": "Doors 8:00 pm · All Ages · $25.00 CAD",
-      "category": "live_music",
-      "venueName": "Lee's Palace",
-      "address": "529 Bloor St W, Toronto",
-      "neighborhood": "kensington_annex",
-      "subNeighborhood": "The Annex",
-      "lat": 43.6655,
-      "lng": -79.4092,
-      "startIso": "2027-01-14T20:00:00-05:00",
-      "priceLabel": "$25.00 CAD",
-      "ageOrFormat": "All Ages",
-      "lineup": [
-        "Saharan & Maajins w/ Shaio",
-        "Lee's Palace"
-      ],
-      "source": "Lee's Palace",
-      "parentUrl": "https://www.leespalace.com/event/saharan-maajins",
-      "flyerUrl": "https://cdn.prod.website-files.com/60d48536148d2e3b7d489ce6/6b2148e9eb1214aa6ae9bb57_iu.png",
-      "tags": [
-        "Lee's Palace",
-        "Live Music",
-        "The Annex"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Lee's Palace",
-          "url": "https://www.leespalace.com/event/saharan-maajins",
-          "kind": "primary"
-        },
-        {
-          "name": "Lee's Palace (IG)",
-          "handle": "@leespalace",
-          "url": "https://www.instagram.com/leespalace/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@leespalace",
-        "url": "https://www.instagram.com/leespalace/",
-        "label": "Lee's Palace (IG)"
-      }
-    },
-    {
       "id": "babyg-big-shiny-bubbas-video-dan-129",
       "slug": "babyg-big-shiny-bubbas-video-dance-party",
       "title": "BIG SHINY BUBBAS: VIDEO DANCE PARTY",
@@ -7885,10 +7670,10 @@
       }
     },
     {
-      "id": "ra-2606271",
-      "slug": "ra-new-year-s-day-at-standard-time-mathew-jonson-live-vince-2606271",
-      "title": "New Year's Day at Standard Time: Mathew Jonson (live), Vincent Lemieux, Zoi, Cosmic JD",
-      "summary": "Mathew Jonson's hypnotic live electronics are the perfect addition to the New Year's Day festivities at Standard Time, alongside Vincent Lemieux and local favourites.",
+      "id": "ra-2600892",
+      "slug": "ra-pendulum-leonce-nyc-disthene-exochoreo-b2b-program-sam-2600892",
+      "title": "PENDULUM: Leonce (NYC), Disthene, Exochoreo b2b Program Sam",
+      "summary": "Start the year with some bounce. Leonce brings his eclectic strain of house, techno and mutant club sounds to Standard Time.",
       "curatedNote": "Resident Advisor Editor Pick",
       "category": "warehouse",
       "venueName": "Standard Time",
@@ -7897,30 +7682,29 @@
       "subNeighborhood": "Geary Ave",
       "lat": 43.6708,
       "lng": -79.4337,
-      "startIso": "2027-01-01T19:00:00-05:00",
-      "endIso": "2027-01-02T03:00:00-05:00",
+      "startIso": "2027-01-02T22:00:00-05:00",
+      "endIso": "2027-01-03T03:00:00-05:00",
       "priceLabel": "Ticketed (RA)",
       "ageOrFormat": "19+",
       "lineup": [
-        "Mathew Jonson",
-        "Vincent Lemieux",
-        "Zoi (CA)",
-        "Cosmic JD",
-        "Pursuit Grooves"
+        "Leonce",
+        "Disthene",
+        "exochoreo",
+        "Program Sam"
       ],
       "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2606271",
-      "flyerUrl": "https://images.ra.co/380d3f3ac573ca8ebe2c829d034519d0f672456f.jpg",
+      "parentUrl": "https://ra.co/events/2600892",
+      "flyerUrl": "https://images.ra.co/8df9f909cc6d1fb5985f4998e7f4bcd9315066ae.jpg",
       "tags": [
         "RA Live",
         "Geary Ave",
-        "Mathew Jonson"
+        "Leonce"
       ],
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 118,
-        "velocityLabel": "+10/hr",
+        "rsvpCount": 81,
+        "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
         "sparkline": [
@@ -7937,7 +7721,7 @@
       "sources": [
         {
           "name": "Resident Advisor",
-          "url": "https://ra.co/events/2606271",
+          "url": "https://ra.co/events/2600892",
           "kind": "primary"
         },
         {
@@ -7968,7 +7752,7 @@
       "lng": -79.42445,
       "startIso": "2027-01-10T16:30:00.000Z",
       "endIso": "2027-01-10T18:30:00.000Z",
-      "priceLabel": "$38 CAD (1 left)",
+      "priceLabel": "$38 CAD (3 left)",
       "ageOrFormat": "Ticketed",
       "lineup": [
         "Brown Girls Thriving Club"
@@ -8202,6 +7986,76 @@
       ]
     },
     {
+      "id": "tech-evt-oOaxYwfr1vbkkUv",
+      "slug": "tech-builder-s-club-ai-for-toronto-small-businesses-community",
+      "title": "Builder's Club: AI for Toronto Small Businesses: Community Meetup",
+      "summary": "Toronto founders, AI & tech community event at Book Bar (Kensington / Annex). Hosted by Fatir Ali. Synced live from AI In Toronto.",
+      "curatedNote": "AI In Toronto calendar pick · Open registration for Toronto founders, engineers & operators.",
+      "category": "networking",
+      "venueName": "Book Bar",
+      "address": "600 Markham St, Toronto",
+      "neighborhood": "kensington_annex",
+      "subNeighborhood": "Kensington / Annex",
+      "lat": 43.66407,
+      "lng": -79.41237,
+      "startIso": "2027-01-21T23:00:00.000Z",
+      "endIso": "2027-01-22T02:00:00.000Z",
+      "priceLabel": "Free w/ RSVP",
+      "ageOrFormat": "Founders & Tech",
+      "lineup": [
+        "Fatir Ali"
+      ],
+      "source": "AI In Toronto",
+      "parentUrl": "https://lu.ma/uyfoo6jo",
+      "flyerUrl": "https://images.lumacdn.com/gallery-images/57/5f38f81b-f8da-4cb2-80ce-f954cdad54f3.png",
+      "tags": [
+        "Founders & Tech",
+        "AI In Toronto",
+        "Kensington / Annex"
+      ],
+      "hype": {
+        "score": 78,
+        "tier": "high",
+        "rsvpCount": 145,
+        "velocityLabel": "+12/hr",
+        "sourceMentions": 3,
+        "capacityPct": 75,
+        "sparkline": [
+          34,
+          41,
+          49,
+          56,
+          63,
+          71,
+          78
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "AI In Toronto",
+          "url": "https://lu.ma/uyfoo6jo",
+          "kind": "primary"
+        },
+        {
+          "name": "Luma Calendar",
+          "url": "https://lu.ma/AIInToronto",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Toronto AI & Tech (IG)",
+          "handle": "@techtoronto",
+          "url": "https://www.instagram.com/techtoronto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@techtoronto",
+        "url": "https://www.instagram.com/techtoronto/",
+        "label": "Toronto AI & Tech (IG)"
+      }
+    },
+    {
       "id": "tech-evt-gCjZ21uGIvFVVfE",
       "slug": "tech-together-toronto-and-yc-spring-2027-p27-application-sess",
       "title": "Together Toronto and YC Spring 2027 (P27) Application Session",
@@ -8415,6 +8269,75 @@
       }
     },
     {
+      "id": "19hz-20270101-format-unannounced-ii",
+      "slug": "19hz-format-unannounced-ii-0101",
+      "title": "Format: Unannounced II",
+      "summary": "techno night at TBA Downtown (Downtown). Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Sound: techno",
+      "category": "warehouse",
+      "venueName": "TBA Downtown",
+      "address": "Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.6565,
+      "lng": -79.38178,
+      "startIso": "2027-01-01T16:00:00-05:00",
+      "priceLabel": "$16.25-37.90",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Format: Unannounced II"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2588773",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "techno",
+        "19+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 3,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2588773",
+          "kind": "primary"
+        },
+        {
+          "name": "Event Link",
+          "url": "http://www.instagram.com/format.toronto",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
       "id": "19hz-20270101-first-dance-of-2027-voel-b",
       "slug": "19hz-first-dance-of-2027-voel-b2b-mis-0101",
       "title": "First Dance Of 2027: Voel B2B Mistry, Maddmon, Florino, Delphi, Matt Lucker, Quantum, DJ Dvs",
@@ -8574,7 +8497,7 @@
       "lat": 43.65633,
       "lng": -79.38519,
       "startIso": "2027-01-01T22:30:00-05:00",
-      "priceLabel": "Free w/RSVP b4 midnight",
+      "priceLabel": "free w/rsvp b4 midnight",
       "ageOrFormat": "19+",
       "lineup": [
         "Nunchux",
@@ -8766,7 +8689,7 @@
       "lng": -79.42339,
       "startIso": "2027-01-02T15:00:00.000Z",
       "endIso": "2027-01-03T01:00:00.000Z",
-      "priceLabel": "Free (Approval) (24 left)",
+      "priceLabel": "Free (Approval) (16 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Lucas Zhao",
@@ -8783,8 +8706,8 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 111,
-        "velocityLabel": "+9/hr",
+        "rsvpCount": 119,
+        "velocityLabel": "+10/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
         "sparkline": [
@@ -8939,6 +8862,70 @@
       }
     },
     {
+      "id": "19hz-20270102-mustafa-ismaeel",
+      "slug": "19hz-mustafa-ismaeel-0102",
+      "title": "Mustafa Ismaeel",
+      "summary": "tech house, progressive house night at Vertigo (Downtown) presented by Vertigo Toronto. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Vertigo Toronto · tech house, progressive house.",
+      "category": "warehouse",
+      "venueName": "Vertigo",
+      "address": "66 Gerrard St E, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.6534,
+      "lng": -79.3792,
+      "startIso": "2027-01-02T23:59:00-05:00",
+      "priceLabel": "$30",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Mustafa Ismaeel"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2616790",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "tech house",
+        "19+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2616790",
+          "kind": "primary"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
       "id": "luma-evt-gLVBqVYiPm0XqoL",
       "slug": "luma-reading-rhythms-toronto-new-year-reading-party",
       "title": "Reading Rhythms Toronto: New Year Reading Party",
@@ -8984,6 +8971,61 @@
         {
           "name": "Luma Toronto",
           "url": "https://lu.ma/reading-1efa",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-dlL77ZzS03dtXSp",
+      "slug": "luma-dragonfruit-warehouse-launch-party",
+      "title": "Dragonfruit Warehouse: Launch Party",
+      "summary": "Live Luma Toronto gathering at Old Toronto (East End).",
+      "curatedNote": "Hosted by Christian Ibanez, Matt Shoss, Omar Kabir on Luma Toronto.",
+      "category": "warehouse",
+      "venueName": "Old Toronto",
+      "address": "Toronto, ON",
+      "neighborhood": "east_end",
+      "subNeighborhood": "East End",
+      "lat": 43.65462,
+      "lng": -79.36,
+      "startIso": "2027-01-08T00:00:00.000Z",
+      "endIso": "2027-01-08T03:30:00.000Z",
+      "priceLabel": "Free (Approval)",
+      "ageOrFormat": "RSVP Only",
+      "lineup": [
+        "Christian Ibanez",
+        "Matt Shoss",
+        "Omar Kabir"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/ufeildfw",
+      "flyerUrl": "https://images.lumacdn.com/uploads/sq/0111dbe0-ecca-4636-b3b6-b0191dab13d9.jpg",
+      "tags": [
+        "Luma Live",
+        "East End"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/ufeildfw",
           "kind": "primary"
         }
       ]
@@ -9122,7 +9164,7 @@
       "lng": -79.42714,
       "startIso": "2027-01-14T23:45:00.000Z",
       "endIso": "2027-01-15T01:15:00.000Z",
-      "priceLabel": "$5–$15 CAD",
+      "priceLabel": "$5–$15 CAD (25 left)",
       "ageOrFormat": "Ticketed",
       "lineup": [
         "Ese"
@@ -9479,6 +9521,59 @@
       }
     },
     {
+      "id": "luma-evt-9BEXy02PD7rwsrY",
+      "slug": "luma-afternoon-session-all-day-mahjong-party",
+      "title": "Afternoon session: All-Day Mahjong Party",
+      "summary": "Live Luma Toronto gathering at Again Again (Downtown).",
+      "curatedNote": "Hosted by again again on Luma Toronto.",
+      "category": "party_social",
+      "venueName": "Again Again",
+      "address": "30 Duncan St #608, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.64889,
+      "lng": -79.38917,
+      "startIso": "2027-01-31T19:00:00.000Z",
+      "endIso": "2027-01-31T22:00:00.000Z",
+      "priceLabel": "$25–$30 CAD",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "again again"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/i0ievmej",
+      "flyerUrl": "https://images.lumacdn.com/uploads/0a/1d6f36d6-f01f-4d1a-9a06-9b8037af1f02.png",
+      "tags": [
+        "Luma Live",
+        "Downtown"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/i0ievmej",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "luma-evt-8BRbcKQ02zxhM4s",
       "slug": "luma-reading-rhythms-x-osler-records-reading-party-with-live-",
       "title": "Reading Rhythms x Osler Records Reading Party (with Live DJ)",
@@ -9758,71 +9853,6 @@
       }
     },
     {
-      "id": "ra-2600119",
-      "slug": "ra-new-years-day-12-hour-mega-sesh-2600119",
-      "title": "NEW YEARS DAY 12 HOUR MEGA SESH",
-      "summary": "Resident Advisor Toronto listing featuring Coy Haste, Oreku at Supermarket (Kensington Market). 28 people tracking this night on RA.",
-      "category": "party_social",
-      "venueName": "Supermarket",
-      "address": "268 Augusta Ave, Toronto",
-      "neighborhood": "kensington_annex",
-      "subNeighborhood": "Kensington Market",
-      "lat": 43.6561,
-      "lng": -79.4023,
-      "startIso": "2027-01-01T14:00:00-05:00",
-      "endIso": "2027-01-02T02:00:00-05:00",
-      "priceLabel": "$15 CAD",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Coy Haste",
-        "Oreku"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2600119",
-      "flyerUrl": "https://images.ra.co/e02979e2f47418db44362bf6e5112339852a82a4.jpg",
-      "tags": [
-        "RA Live",
-        "Kensington Market",
-        "Coy Haste"
-      ],
-      "hype": {
-        "score": 63,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 60,
-        "sparkline": [
-          20,
-          27,
-          34,
-          42,
-          49,
-          56,
-          63
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2600119",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
-    {
       "id": "luma-evt-Z4fBLd5GQmczjqn",
       "slug": "luma-side-project-social",
       "title": "Side Project Social",
@@ -9872,59 +9902,6 @@
         {
           "name": "Luma Toronto",
           "url": "https://lu.ma/1rg-6m0d",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "id": "luma-evt-rz1jHCcFGKNsXCB",
-      "slug": "luma-444-wellness-morning",
-      "title": "444 Wellness Morning",
-      "summary": "Live Luma Toronto gathering at Studio Homme (Kensington Market).",
-      "curatedNote": "Hosted by Jess on Luma Toronto.",
-      "category": "party_social",
-      "venueName": "Studio Homme",
-      "address": "71 Grange Ave #304, Toronto",
-      "neighborhood": "kensington_annex",
-      "subNeighborhood": "Kensington Market",
-      "lat": 43.65192,
-      "lng": -79.3969,
-      "startIso": "2027-01-10T15:00:00.000Z",
-      "endIso": "2027-01-10T17:00:00.000Z",
-      "priceLabel": "$50 CAD",
-      "ageOrFormat": "Ticketed",
-      "lineup": [
-        "Jess"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/l75i7de4",
-      "flyerUrl": "https://images.lumacdn.com/uploads/e3/3eed51fb-e8b8-4a6d-928e-c8a9e323f45c.png",
-      "tags": [
-        "Luma Live",
-        "Kensington Market"
-      ],
-      "hype": {
-        "score": 63,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 60,
-        "sparkline": [
-          20,
-          27,
-          34,
-          42,
-          49,
-          56,
-          63
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/l75i7de4",
           "kind": "primary"
         }
       ]
@@ -9998,7 +9975,7 @@
       "lng": -79.39941,
       "startIso": "2027-01-27T23:30:00.000Z",
       "endIso": "2027-01-28T01:30:00.000Z",
-      "priceLabel": "Free w/ RSVP (21 left)",
+      "priceLabel": "Free w/ RSVP",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "CHiP Craft",
