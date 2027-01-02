@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2027-01-02T01:03:53.693Z",
+  "updatedAt": "2027-01-02T17:52:34.985Z",
   "weather": {
-    "tempC": 1,
-    "feelsC": -3,
-    "tempF": 34,
-    "feelsF": 27,
-    "feelsLikeF": 27,
-    "windKmh": 11,
-    "windMph": 7,
-    "label": "Freezing Drizzle",
-    "condition": "Freezing Drizzle",
-    "icon": "🌧️",
-    "isDay": false,
+    "tempC": 2,
+    "feelsC": -2,
+    "tempF": 36,
+    "feelsF": 29,
+    "feelsLikeF": 29,
+    "windKmh": 10,
+    "windMph": 6,
+    "label": "Clear Skies",
+    "condition": "Clear Skies",
+    "icon": "☀️",
+    "isDay": true,
     "city": "Toronto, ON",
-    "updatedAt": "2027-01-01T20:00"
+    "updatedAt": "2027-01-02T12:45"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 32,
     "hz19": 26,
-    "lumaDiscover": 31,
+    "lumaDiscover": 36,
     "lumaTechCalendars": 10,
     "horseshoeTavern": 10,
     "leesPalace": 10,
@@ -40,7 +40,7 @@
     "theBentway": 8,
     "stacktMarket": 3,
     "theDrakeHotel": 5,
-    "harbourfrontCentre": 5,
+    "harbourfrontCentre": 6,
     "substackPubs": 12
   },
   "substackDispatches": [
@@ -71,10 +71,10 @@
       "author": "Arts Near You",
       "siteUrl": "https://anytoronto.substack.com/",
       "focus": "Daily curated digest of Toronto gallery exhibitions, artist talks, theatre & literary openings.",
-      "latestTitle": "Good Morning! — 29/12/2026",
-      "latestUrl": "https://anytoronto.substack.com/p/good-morning-29122026",
-      "latestDate": "2026-12-29T11:02:30.000Z",
-      "latestSnippet": "🎵 “Diuré samsir” — Cocanha 📝 “The New Normal” — Anna Gual",
+      "latestTitle": "Good Morning! — 01/01/2027",
+      "latestUrl": "https://anytoronto.substack.com/p/good-morning-01012027",
+      "latestDate": "2027-01-01T11:00:50.000Z",
+      "latestSnippet": "🎵 “Still Sun” — Obongjayar 📝 “I Know My Soul” — Claude McKay",
       "eventsParsed": 0
     },
     {
@@ -82,10 +82,10 @@
       "author": "Michael Barclay",
       "siteUrl": "https://michaelbarclay.substack.com/",
       "focus": "Toronto live music history, indie rock criticism, playlists & Canadian music deep-dives.",
-      "latestTitle": "Comfort tunes",
-      "latestUrl": "https://michaelbarclay.substack.com/p/comfort-tunes",
-      "latestDate": "2026-12-24T13:56:21.000Z",
-      "latestSnippet": "Greg Keelor & Jimmy Bowskill + Toronto live music listings",
+      "latestTitle": "Tell you why I do like Mondays",
+      "latestUrl": "https://michaelbarclay.substack.com/p/tell-you-why-i-do-like-mondays",
+      "latestDate": "2026-12-31T13:02:26.000Z",
+      "latestSnippet": "Country Flash + Toronto live music listings",
       "eventsParsed": 0
     },
     {
@@ -115,10 +115,10 @@
       "author": "Not Dead Yet Toronto",
       "siteUrl": "https://ndygigs.substack.com/",
       "focus": "Toronto DIY punk, hardcore, post-punk & underground gig announcements and zine notes.",
-      "latestTitle": "#48 A Record Year",
-      "latestUrl": "https://ndygigs.substack.com/p/48-a-record-year",
-      "latestDate": "2026-11-13T14:51:09.000Z",
-      "latestSnippet": "And it’s not over",
+      "latestTitle": "#49 Best of 2026",
+      "latestUrl": "https://ndygigs.substack.com/p/49-best-of-2026",
+      "latestDate": "2026-12-30T13:44:55.000Z",
+      "latestSnippet": "Another year, another 20 records.",
       "eventsParsed": 0
     },
     {
@@ -126,10 +126,10 @@
       "author": "Matt Cohen",
       "siteUrl": "https://tanktalks.substack.com/",
       "focus": "Toronto & Canadian tech, founders, AI startups, venture capital & founder community rundowns.",
-      "latestTitle": "Building at the Frontier: Superintelligence, Drone Manufacturing, and Why Canadian Founders Should Think Global | Ali Asaria & Kath Intson",
-      "latestUrl": "https://tanktalks.substack.com/p/building-at-the-frontier-superintelligence",
-      "latestDate": "2026-12-23T14:02:37.000Z",
-      "latestSnippet": "Watch now (32 mins) | Episode 360 - Inside the race to shape global power through AI breakthroughs, autonomous agents, and next-generation defense technology.",
+      "latestTitle": "Distribution is the New Moat: AI Marketing, Building Clover Labs, and the Power of Volume | Matt Espinoza",
+      "latestUrl": "https://tanktalks.substack.com/p/distribution-is-the-new-moat-ai-marketing",
+      "latestDate": "2026-12-31T14:02:38.000Z",
+      "latestSnippet": "Watch now (35 mins) | Episode 361 - This conversation offers a closer look at the opportunities behind the next generation of distribution companies.",
       "eventsParsed": 0
     },
     {
@@ -170,10 +170,10 @@
       "author": "Streets of Toronto",
       "siteUrl": "https://streetsoftoronto.com/",
       "focus": "Toronto neighborhood news, dining guides, weekend events & local lifestyle picks.",
-      "latestTitle": "The 5 best Toronto city stories of 2026",
-      "latestUrl": "https://streetsoftoronto.com/city/the-5-best-toronto-city-stories-of-2026/",
-      "latestDate": "2027-01-01T13:27:50.000Z",
-      "latestSnippet": "From our top city stories of the year, we know that Torontonians are kind of obsessed with the weather this year and have emergency preparedness on the brain. But we still like to ",
+      "latestTitle": "The cure for the winter blues could be inside this gorgeous hidden spa",
+      "latestUrl": "https://streetsoftoronto.com/city/want-to-hide-from-this-endless-winter-we-have-the-perfect-spot/",
+      "latestDate": "2027-01-02T16:22:10.000Z",
+      "latestSnippet": "The moment I stepped into Aire Ancient Baths, Toronto melted away. And with it all that slush, the damp cold, and the grey skies that seem to never leave. The traffic, the city noi",
       "eventsParsed": 0
     }
   ],
@@ -183,8 +183,8 @@
       "id": "ra-2589757",
       "slug": "ra-astral-hive-presents-kruelty-2589757",
       "title": "Astral Hive presents KRUELTY",
-      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 462 people tracking this night on RA.",
-      "curatedNote": "462+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring KRUELTY, Maul (2), V (Toronto), 7AZ (1) at 821 Runnymede Rd (Downtown). 464 people tracking this night on RA.",
+      "curatedNote": "464+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "821 Runnymede Rd",
       "address": "821 Runnymede Rd",
@@ -207,13 +207,13 @@
       "flyerUrl": "https://images.ra.co/e964d4361ec3604cb16ac0b0378e51bdebfa175f.jpg",
       "tags": [
         "RA Live",
-        "462+ on RA",
+        "464+ on RA",
         "KRUELTY"
       ],
       "hype": {
         "score": 92,
         "tier": "critical",
-        "rsvpCount": 462,
+        "rsvpCount": 464,
         "velocityLabel": "+39/hr",
         "sourceMentions": 3,
         "capacityPct": 88,
@@ -318,7 +318,7 @@
       }
     },
     {
-      "id": "stackt-holiday-hills-stackt-rediscove-0101",
+      "id": "stackt-holiday-hills-stackt-rediscove-0102",
       "slug": "stackt-holiday-hills-stackt-rediscover-the-",
       "title": "HOLIDAY HILLS @ STACKT: Rediscover the Magic",
       "summary": "November 13, 2026 – January 3, 2027 at STACKT Market — North America's largest shipping container market at Bathurst & Front.",
@@ -330,7 +330,7 @@
       "subNeighborhood": "King West",
       "lat": 43.6409,
       "lng": -79.4021,
-      "startIso": "2027-01-01T13:00:00-05:00",
+      "startIso": "2027-01-02T13:00:00-05:00",
       "priceLabel": "Free",
       "ageOrFormat": "All Ages · Market",
       "lineup": [
@@ -381,11 +381,11 @@
       }
     },
     {
-      "id": "hf-skate-by-the-lake-11",
+      "id": "hf-skate-by-the-lake-12",
       "slug": "hf-skate-by-the-lake",
       "title": "Skate by the Lake",
       "summary": "Waterfront arts, skating & cultural programming at Harbourfront Centre (Recreation · Skating).",
-      "curatedNote": "Friday, January 1, 2027 · 235 Queens Quay W · Harbourfront Centre.",
+      "curatedNote": "Saturday, January 2, 2027 · 235 Queens Quay W · FREE*.",
       "category": "outdoors",
       "venueName": "Harbourfront Centre",
       "address": "235 Queens Quay W, Toronto",
@@ -393,8 +393,8 @@
       "subNeighborhood": "Harbourfront",
       "lat": 43.6387,
       "lng": -79.3822,
-      "startIso": "2027-01-01T13:00:00-05:00",
-      "priceLabel": "See Tickets",
+      "startIso": "2027-01-02T13:00:00-05:00",
+      "priceLabel": "Free Entry",
       "ageOrFormat": "All Ages · Waterfront",
       "lineup": [
         "Harbourfront Centre"
@@ -442,199 +442,6 @@
         "handle": "@harbourfrontcentre",
         "url": "https://www.instagram.com/harbourfrontcentre/",
         "label": "Harbourfront Centre (IG)"
-      }
-    },
-    {
-      "id": "revue-club-kid-presented-on-35mm-0101",
-      "slug": "revue-club-kid-presented-on-35mm",
-      "title": "CLUB KID – Presented on 35mm! — Revue Cinema",
-      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Fri Jan 01, 01:30 PM.",
-      "curatedNote": "Archival 35mm film print · 6 upcoming screenings · 400 Roncesvalles Ave.",
-      "category": "film",
-      "venueName": "Revue Cinema",
-      "address": "400 Roncesvalles Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Roncesvalles",
-      "lat": 43.6507,
-      "lng": -79.4508,
-      "startIso": "2027-01-01T13:30:00-05:00",
-      "priceLabel": "$14–$18 CAD",
-      "ageOrFormat": "35mm Print",
-      "lineup": [
-        "Revue Cinema"
-      ],
-      "source": "Revue Cinema",
-      "parentUrl": "https://revuecinema.ca/films/club-kid-presented-on-35mm/",
-      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2026/12/club_kid_tmdb-o1qmu0zb5xdx8ixjffu3akhoqjh.jpg",
-      "tags": [
-        "Revue Cinema",
-        "35mm Print",
-        "Roncesvalles"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 265,
-        "velocityLabel": "+23/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Revue Cinema",
-          "url": "https://revuecinema.ca/films/club-kid-presented-on-35mm/",
-          "kind": "primary"
-        },
-        {
-          "name": "Revue Cinema (IG)",
-          "handle": "@revuecinema",
-          "url": "https://www.instagram.com/revuecinema/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@revuecinema",
-        "url": "https://www.instagram.com/revuecinema/",
-        "label": "Revue Cinema (IG)"
-      }
-    },
-    {
-      "id": "revue-toon-holiday-alice-in-wonderla-0101",
-      "slug": "revue-toon-holiday-alice-in-wonderland-195",
-      "title": "Toon Holiday: ALICE IN WONDERLAND (1951) – Presented in 35mm! — Revue Cinema",
-      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Fri Jan 01, 04:30 PM.",
-      "curatedNote": "Archival 35mm film print · 1 upcoming screening · 400 Roncesvalles Ave.",
-      "category": "film",
-      "venueName": "Revue Cinema",
-      "address": "400 Roncesvalles Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Roncesvalles",
-      "lat": 43.6507,
-      "lng": -79.4508,
-      "startIso": "2027-01-01T16:30:00-05:00",
-      "priceLabel": "$14–$18 CAD",
-      "ageOrFormat": "35mm Print",
-      "lineup": [
-        "Revue Cinema"
-      ],
-      "source": "Revue Cinema",
-      "parentUrl": "https://revuecinema.ca/films/the-perfect-date-alice-in-wonderland-1951/",
-      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2025/03/alice_in_wonderland_tmdb-20cvfwfafqnbe9fc3vehjuprxmn-768x1153.jpg",
-      "tags": [
-        "Revue Cinema",
-        "35mm Print",
-        "Roncesvalles"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 265,
-        "velocityLabel": "+23/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Revue Cinema",
-          "url": "https://revuecinema.ca/films/the-perfect-date-alice-in-wonderland-1951/",
-          "kind": "primary"
-        },
-        {
-          "name": "Revue Cinema (IG)",
-          "handle": "@revuecinema",
-          "url": "https://www.instagram.com/revuecinema/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@revuecinema",
-        "url": "https://www.instagram.com/revuecinema/",
-        "label": "Revue Cinema (IG)"
-      }
-    },
-    {
-      "id": "secondcity-100-real-human",
-      "slug": "secondcity-100-real-human",
-      "title": "100% Real Human — Second City",
-      "summary": "100% Real Human, the latest Second City Toronto original revue, asks: What does it mean to be human? With a fresh collection of hilarious sketches, original songs, wild new characters, and jaw-dropping unpredictable improv scenes, this show explores the hyster",
-      "curatedNote": "Sketch Comedy · Running nightly at 1 York St, Harbourfront.",
-      "category": "comedy",
-      "venueName": "The Second City Toronto",
-      "address": "1 York St, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Harbourfront",
-      "lat": 43.6435,
-      "lng": -79.3806,
-      "startIso": "2027-01-01T20:00:00-05:00",
-      "priceLabel": "$32–$58 CAD",
-      "ageOrFormat": "All Ages / 18+ Rec.",
-      "lineup": [
-        "100% Real Human",
-        "Second City Mainstage"
-      ],
-      "source": "The Second City",
-      "parentUrl": "https://www.secondcity.com/shows/toronto/100-real-human-tor",
-      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2026/12/SC-100RealHuman-FinalWeeks-WEB-Show_Page-Header-1440x823-1.png",
-      "tags": [
-        "Second City",
-        "Sketch Comedy",
-        "Harbourfront"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 320,
-        "velocityLabel": "+27/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Second City",
-          "url": "https://www.secondcity.com/shows/toronto/100-real-human-tor",
-          "kind": "primary"
-        },
-        {
-          "name": "Second City Toronto (IG)",
-          "handle": "@secondcityto",
-          "url": "https://www.instagram.com/secondcityto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@secondcityto",
-        "url": "https://www.instagram.com/secondcityto/",
-        "label": "Second City Toronto (IG)"
       }
     },
     {
@@ -763,6 +570,71 @@
         "handle": "@harbourfrontcentre",
         "url": "https://www.instagram.com/harbourfrontcentre/",
         "label": "Harbourfront Centre (IG)"
+      }
+    },
+    {
+      "id": "secondcity-100-real-human",
+      "slug": "secondcity-100-real-human",
+      "title": "100% Real Human — Second City",
+      "summary": "100% Real Human, the latest Second City Toronto original revue, asks: What does it mean to be human? With a fresh collection of hilarious sketches, original songs, wild new characters, and jaw-dropping unpredictable improv scenes, this show explores the hyster",
+      "curatedNote": "Sketch Comedy · Running nightly at 1 York St, Harbourfront.",
+      "category": "comedy",
+      "venueName": "The Second City Toronto",
+      "address": "1 York St, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Harbourfront",
+      "lat": 43.6435,
+      "lng": -79.3806,
+      "startIso": "2027-01-02T20:00:00-05:00",
+      "priceLabel": "$32–$58 CAD",
+      "ageOrFormat": "All Ages / 18+ Rec.",
+      "lineup": [
+        "100% Real Human",
+        "Second City Mainstage"
+      ],
+      "source": "The Second City",
+      "parentUrl": "https://www.secondcity.com/shows/toronto/100-real-human-tor",
+      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2026/12/SC-100RealHuman-FinalWeeks-WEB-Show_Page-Header-1440x823-1.png",
+      "tags": [
+        "Second City",
+        "Sketch Comedy",
+        "Harbourfront"
+      ],
+      "hype": {
+        "score": 89,
+        "tier": "high",
+        "rsvpCount": 320,
+        "velocityLabel": "+27/hr",
+        "sourceMentions": 2,
+        "capacityPct": 85,
+        "sparkline": [
+          45,
+          52,
+          60,
+          67,
+          74,
+          82,
+          89
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Second City",
+          "url": "https://www.secondcity.com/shows/toronto/100-real-human-tor",
+          "kind": "primary"
+        },
+        {
+          "name": "Second City Toronto (IG)",
+          "handle": "@secondcityto",
+          "url": "https://www.instagram.com/secondcityto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@secondcityto",
+        "url": "https://www.instagram.com/secondcityto/",
+        "label": "Second City Toronto (IG)"
       }
     },
     {
@@ -2005,8 +1877,8 @@
       "id": "ra-2522964",
       "slug": "ra-takeover-6ix-presents-future666-all-night-long-2522964",
       "title": "TAKEOVER 6IX presents FUTURE666 [ALL NIGHT LONG]",
-      "summary": "Resident Advisor Toronto listing featuring future.666 at 131 Mccormack St (Stockyards). 318 people tracking this night on RA.",
-      "curatedNote": "318+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor Toronto listing featuring future.666 at 131 Mccormack St (Stockyards). 319 people tracking this night on RA.",
+      "curatedNote": "319+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "131 Mccormack St",
       "address": "131 McCormack St, Toronto",
@@ -2026,13 +1898,13 @@
       "flyerUrl": "https://images.ra.co/7c585b504b3ca3126a0c7e7555a87ab9075f6077.jpg",
       "tags": [
         "RA Live",
-        "318+ on RA",
+        "319+ on RA",
         "future.666"
       ],
       "hype": {
         "score": 88,
         "tier": "high",
-        "rsvpCount": 318,
+        "rsvpCount": 319,
         "velocityLabel": "+27/hr",
         "sourceMentions": 3,
         "capacityPct": 84,
@@ -2079,7 +1951,7 @@
       "subNeighborhood": "Harbourfront",
       "lat": 43.6435,
       "lng": -79.3806,
-      "startIso": "2027-01-02T19:30:00-05:00",
+      "startIso": "2027-01-03T19:30:00-05:00",
       "priceLabel": "$32–$58 CAD",
       "ageOrFormat": "All Ages / 18+ Rec.",
       "lineup": [
@@ -2209,7 +2081,7 @@
       "subNeighborhood": "Harbourfront",
       "lat": 43.6388,
       "lng": -79.3818,
-      "startIso": "2027-01-01T11:00:00-05:00",
+      "startIso": "2027-01-02T11:00:00-05:00",
       "priceLabel": "Free Admission",
       "ageOrFormat": "Contemporary Art",
       "lineup": [
@@ -2274,7 +2146,7 @@
       "subNeighborhood": "Fort York",
       "lat": 43.63779,
       "lng": -79.40631,
-      "startIso": "2027-01-01T12:00:00-05:00",
+      "startIso": "2027-01-02T12:00:00-05:00",
       "priceLabel": "Free Public Access",
       "ageOrFormat": "All Ages · Outdoors",
       "lineup": [
@@ -2323,136 +2195,6 @@
         "handle": "@thebentway",
         "url": "https://www.instagram.com/thebentway/",
         "label": "The Bentway (IG)"
-      }
-    },
-    {
-      "id": "moca-ex-60393",
-      "slug": "moca-ex-bharti-kher",
-      "title": "Bharti Kher (Exhibition) — MOCA",
-      "summary": "Bharti Kher is acclaimed for her masterful approach to assemblage, composing ready-made materials and castings into spellbinding creations. Her process involves breaking apart and reconstituting objects to “know them better,” embracing the impossibility of ret",
-      "curatedNote": "On view now at MOCA Toronto · Free Admission Fridays 5–9 PM.",
-      "category": "art_gallery",
-      "venueName": "MOCA Toronto",
-      "address": "158 Sterling Rd, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Junction Triangle",
-      "lat": 43.6548,
-      "lng": -79.4452,
-      "startIso": "2027-01-02T11:00:00-05:00",
-      "priceLabel": "$14 CAD (Free Fri Eve)",
-      "ageOrFormat": "Exhibition",
-      "lineup": [
-        "Bharti Kher",
-        "MOCA Toronto"
-      ],
-      "source": "MOCA Toronto",
-      "parentUrl": "https://moca.ca/exhibitions/bharti-kher/",
-      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/08/IMG_3007.jpg",
-      "tags": [
-        "MOCA Toronto",
-        "Exhibition",
-        "Junction Triangle"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 225,
-        "velocityLabel": "+19/hr",
-        "sourceMentions": 2,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "MOCA Toronto",
-          "url": "https://moca.ca/exhibitions/bharti-kher/",
-          "kind": "primary"
-        },
-        {
-          "name": "MOCA Toronto (IG)",
-          "handle": "@moca_toronto",
-          "url": "https://www.instagram.com/moca_toronto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@moca_toronto",
-        "url": "https://www.instagram.com/moca_toronto/",
-        "label": "MOCA Toronto (IG)"
-      }
-    },
-    {
-      "id": "powerplant-181",
-      "slug": "powerplant-zadie-xa-with-benito-mayor-vallejo",
-      "title": "Zadie Xa with Benito Mayor Vallejo: Moonlit Confessions Across Deep Sea Echoes: Your Ancestors Are Whales, and Earth Remembers Everything — The Power Plant",
-      "summary": "Zadie Xa and Benito Mayor Vallejo, detail of Moonlit Confessions Across Deep Sea Echoes: Your Ancestors Are Whales, and Earth Remembers Everything, 2025. Courtesy the artists and Thaddaeus Ropac. Photo: Eva Herzog.",
-      "curatedNote": "On view through 2027-03-21 · Free admission year-round at 231 Queens Quay W.",
-      "category": "art_gallery",
-      "venueName": "The Power Plant Contemporary Art Gallery",
-      "address": "231 Queens Quay W, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Harbourfront",
-      "lat": 43.6388,
-      "lng": -79.3818,
-      "startIso": "2027-01-02T11:00:00-05:00",
-      "priceLabel": "Free Admission",
-      "ageOrFormat": "Contemporary Art",
-      "lineup": [
-        "Zadie Xa with Benito Mayor Vallejo",
-        "The Power Plant"
-      ],
-      "source": "The Power Plant",
-      "parentUrl": "https://www.thepowerplant.org/whats-on/exhibitions/moonlit-confessions-across-deep-sea-echoes-your-ancestors-are-whales-and-earth-remembers-everything",
-      "flyerUrl": "https://strapi-uploads-the-power-plant-live.s3.ca-central-1.amazonaws.com/ZX_5f925da703.png",
-      "tags": [
-        "The Power Plant",
-        "Free Gallery",
-        "Harbourfront"
-      ],
-      "hype": {
-        "score": 84,
-        "tier": "high",
-        "rsvpCount": 215,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 81,
-        "sparkline": [
-          40,
-          47,
-          55,
-          62,
-          69,
-          77,
-          84
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "The Power Plant",
-          "url": "https://www.thepowerplant.org/whats-on/exhibitions/moonlit-confessions-across-deep-sea-echoes-your-ancestors-are-whales-and-earth-remembers-everything",
-          "kind": "primary"
-        },
-        {
-          "name": "The Power Plant (IG)",
-          "handle": "@thepowerplantto",
-          "url": "https://www.instagram.com/thepowerplantto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@thepowerplantto",
-        "url": "https://www.instagram.com/thepowerplantto/",
-        "label": "The Power Plant (IG)"
       }
     },
     {
@@ -2648,10 +2390,10 @@
       }
     },
     {
-      "id": "moca-ex-60392",
-      "slug": "moca-ex-delcy-morelos",
-      "title": "Delcy Morelos (Exhibition) — MOCA",
-      "summary": "This fall, MOCA will unveil a major site-specific commission by Bogotá-based artist Delcy Morelos. Rooted in her relationship to the land in her native Colombia, Morelos’s practice reflects both the earth’s nourishing, regenerative strength, and the violence o",
+      "id": "moca-ex-60393",
+      "slug": "moca-ex-bharti-kher",
+      "title": "Bharti Kher (Exhibition) — MOCA",
+      "summary": "Bharti Kher is acclaimed for her masterful approach to assemblage, composing ready-made materials and castings into spellbinding creations. Her process involves breaking apart and reconstituting objects to “know them better,” embracing the impossibility of ret",
       "curatedNote": "On view now at MOCA Toronto · Free Admission Fridays 5–9 PM.",
       "category": "art_gallery",
       "venueName": "MOCA Toronto",
@@ -2664,12 +2406,12 @@
       "priceLabel": "$14 CAD (Free Fri Eve)",
       "ageOrFormat": "Exhibition",
       "lineup": [
-        "Delcy Morelos",
+        "Bharti Kher",
         "MOCA Toronto"
       ],
       "source": "MOCA Toronto",
-      "parentUrl": "https://moca.ca/exhibitions/delcy-morelos/",
-      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/08/IMG_2723.jpg",
+      "parentUrl": "https://moca.ca/exhibitions/bharti-kher/",
+      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/08/IMG_3007.jpg",
       "tags": [
         "MOCA Toronto",
         "Exhibition",
@@ -2696,7 +2438,7 @@
       "sources": [
         {
           "name": "MOCA Toronto",
-          "url": "https://moca.ca/exhibitions/delcy-morelos/",
+          "url": "https://moca.ca/exhibitions/bharti-kher/",
           "kind": "primary"
         },
         {
@@ -2713,10 +2455,10 @@
       }
     },
     {
-      "id": "powerplant-183",
-      "slug": "powerplant-haig-aivazian-stephanie-comilang-a",
-      "title": "Haig Aivazian, Stephanie Comilang, Alia Farid, Hope Pearl Strickland, and Yuyan Wang: Owner of a Lonely Heart — The Power Plant",
-      "summary": "Yuyan Wang, still from Green Grey Black Brown, 2024. Courtesy the artist.",
+      "id": "powerplant-181",
+      "slug": "powerplant-zadie-xa-with-benito-mayor-vallejo",
+      "title": "Zadie Xa with Benito Mayor Vallejo: Moonlit Confessions Across Deep Sea Echoes: Your Ancestors Are Whales, and Earth Remembers Everything — The Power Plant",
+      "summary": "Zadie Xa and Benito Mayor Vallejo, detail of Moonlit Confessions Across Deep Sea Echoes: Your Ancestors Are Whales, and Earth Remembers Everything, 2025. Courtesy the artists and Thaddaeus Ropac. Photo: Eva Herzog.",
       "curatedNote": "On view through 2027-03-21 · Free admission year-round at 231 Queens Quay W.",
       "category": "art_gallery",
       "venueName": "The Power Plant Contemporary Art Gallery",
@@ -2729,12 +2471,12 @@
       "priceLabel": "Free Admission",
       "ageOrFormat": "Contemporary Art",
       "lineup": [
-        "Haig Aivazian, Stephanie Comilang, Alia Farid, Hope Pearl Strickland, and Yuyan Wang",
+        "Zadie Xa with Benito Mayor Vallejo",
         "The Power Plant"
       ],
       "source": "The Power Plant",
-      "parentUrl": "https://www.thepowerplant.org/whats-on/exhibitions/owner-of-a-lonely-heart",
-      "flyerUrl": "https://strapi-uploads-the-power-plant-live.s3.ca-central-1.amazonaws.com/Yuyan_Wang_acecb32217.jpg",
+      "parentUrl": "https://www.thepowerplant.org/whats-on/exhibitions/moonlit-confessions-across-deep-sea-echoes-your-ancestors-are-whales-and-earth-remembers-everything",
+      "flyerUrl": "https://strapi-uploads-the-power-plant-live.s3.ca-central-1.amazonaws.com/ZX_5f925da703.png",
       "tags": [
         "The Power Plant",
         "Free Gallery",
@@ -2761,7 +2503,7 @@
       "sources": [
         {
           "name": "The Power Plant",
-          "url": "https://www.thepowerplant.org/whats-on/exhibitions/owner-of-a-lonely-heart",
+          "url": "https://www.thepowerplant.org/whats-on/exhibitions/moonlit-confessions-across-deep-sea-echoes-your-ancestors-are-whales-and-earth-remembers-everything",
           "kind": "primary"
         },
         {
@@ -2842,10 +2584,10 @@
       }
     },
     {
-      "id": "moca-ex-58727",
-      "slug": "moca-ex-sara-cwynar",
-      "title": "Sara Cwynar (Exhibition) — MOCA",
-      "summary": "Vancouver-born multimedia artist Sara Cwynar (b. 1985), MOCA’s Digital Futures Resident, transforms Floor 2 into a hybrid theatre, photo studio, and showroom. Working across photography, film, performance, and a collage-like treatment of space, she disassemble",
+      "id": "moca-ex-60392",
+      "slug": "moca-ex-delcy-morelos",
+      "title": "Delcy Morelos (Exhibition) — MOCA",
+      "summary": "This fall, MOCA will unveil a major site-specific commission by Bogotá-based artist Delcy Morelos. Rooted in her relationship to the land in her native Colombia, Morelos’s practice reflects both the earth’s nourishing, regenerative strength, and the violence o",
       "curatedNote": "On view now at MOCA Toronto · Free Admission Fridays 5–9 PM.",
       "category": "art_gallery",
       "venueName": "MOCA Toronto",
@@ -2858,12 +2600,12 @@
       "priceLabel": "$14 CAD (Free Fri Eve)",
       "ageOrFormat": "Exhibition",
       "lineup": [
-        "Sara Cwynar",
+        "Delcy Morelos",
         "MOCA Toronto"
       ],
       "source": "MOCA Toronto",
-      "parentUrl": "https://moca.ca/exhibitions/sara-cwynar/",
-      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/02/Sara_Cwynar_IMG_8691.jpg",
+      "parentUrl": "https://moca.ca/exhibitions/delcy-morelos/",
+      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/08/IMG_2723.jpg",
       "tags": [
         "MOCA Toronto",
         "Exhibition",
@@ -2890,7 +2632,7 @@
       "sources": [
         {
           "name": "MOCA Toronto",
-          "url": "https://moca.ca/exhibitions/sara-cwynar/",
+          "url": "https://moca.ca/exhibitions/delcy-morelos/",
           "kind": "primary"
         },
         {
@@ -2907,10 +2649,10 @@
       }
     },
     {
-      "id": "powerplant-184",
-      "slug": "powerplant-smokestack-commission-program-sami",
-      "title": "Smokestack Commission Program: Sami Tsang — The Power Plant",
-      "summary": "Sami Tsang, detail of What We Carry Forward, 2026. Ink, porcelain, and silver. Commissioned by The Power Plant Contemporary Art Gallery.",
+      "id": "powerplant-183",
+      "slug": "powerplant-haig-aivazian-stephanie-comilang-a",
+      "title": "Haig Aivazian, Stephanie Comilang, Alia Farid, Hope Pearl Strickland, and Yuyan Wang: Owner of a Lonely Heart — The Power Plant",
+      "summary": "Yuyan Wang, still from Green Grey Black Brown, 2024. Courtesy the artist.",
       "curatedNote": "On view through 2027-03-21 · Free admission year-round at 231 Queens Quay W.",
       "category": "art_gallery",
       "venueName": "The Power Plant Contemporary Art Gallery",
@@ -2923,12 +2665,12 @@
       "priceLabel": "Free Admission",
       "ageOrFormat": "Contemporary Art",
       "lineup": [
-        "Sami Tsang",
+        "Haig Aivazian, Stephanie Comilang, Alia Farid, Hope Pearl Strickland, and Yuyan Wang",
         "The Power Plant"
       ],
       "source": "The Power Plant",
-      "parentUrl": "https://www.thepowerplant.org/whats-on/exhibitions/smokestack-commission-program-sami-tsang",
-      "flyerUrl": "https://strapi-uploads-the-power-plant-live.s3.ca-central-1.amazonaws.com/Sami_Tsang_What_We_Carry_Forward_6bae56e150.jpg",
+      "parentUrl": "https://www.thepowerplant.org/whats-on/exhibitions/owner-of-a-lonely-heart",
+      "flyerUrl": "https://strapi-uploads-the-power-plant-live.s3.ca-central-1.amazonaws.com/Yuyan_Wang_acecb32217.jpg",
       "tags": [
         "The Power Plant",
         "Free Gallery",
@@ -2955,7 +2697,7 @@
       "sources": [
         {
           "name": "The Power Plant",
-          "url": "https://www.thepowerplant.org/whats-on/exhibitions/smokestack-commission-program-sami-tsang",
+          "url": "https://www.thepowerplant.org/whats-on/exhibitions/owner-of-a-lonely-heart",
           "kind": "primary"
         },
         {
@@ -3036,6 +2778,136 @@
       }
     },
     {
+      "id": "moca-ex-58727",
+      "slug": "moca-ex-sara-cwynar",
+      "title": "Sara Cwynar (Exhibition) — MOCA",
+      "summary": "Vancouver-born multimedia artist Sara Cwynar (b. 1985), MOCA’s Digital Futures Resident, transforms Floor 2 into a hybrid theatre, photo studio, and showroom. Working across photography, film, performance, and a collage-like treatment of space, she disassemble",
+      "curatedNote": "On view now at MOCA Toronto · Free Admission Fridays 5–9 PM.",
+      "category": "art_gallery",
+      "venueName": "MOCA Toronto",
+      "address": "158 Sterling Rd, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Junction Triangle",
+      "lat": 43.6548,
+      "lng": -79.4452,
+      "startIso": "2027-01-05T11:00:00-05:00",
+      "priceLabel": "$14 CAD (Free Fri Eve)",
+      "ageOrFormat": "Exhibition",
+      "lineup": [
+        "Sara Cwynar",
+        "MOCA Toronto"
+      ],
+      "source": "MOCA Toronto",
+      "parentUrl": "https://moca.ca/exhibitions/sara-cwynar/",
+      "flyerUrl": "https://moca.ca/wp-content/uploads/2026/02/Sara_Cwynar_IMG_8691.jpg",
+      "tags": [
+        "MOCA Toronto",
+        "Exhibition",
+        "Junction Triangle"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 225,
+        "velocityLabel": "+19/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "MOCA Toronto",
+          "url": "https://moca.ca/exhibitions/sara-cwynar/",
+          "kind": "primary"
+        },
+        {
+          "name": "MOCA Toronto (IG)",
+          "handle": "@moca_toronto",
+          "url": "https://www.instagram.com/moca_toronto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@moca_toronto",
+        "url": "https://www.instagram.com/moca_toronto/",
+        "label": "MOCA Toronto (IG)"
+      }
+    },
+    {
+      "id": "powerplant-184",
+      "slug": "powerplant-smokestack-commission-program-sami",
+      "title": "Smokestack Commission Program: Sami Tsang — The Power Plant",
+      "summary": "Sami Tsang, detail of What We Carry Forward, 2026. Ink, porcelain, and silver. Commissioned by The Power Plant Contemporary Art Gallery.",
+      "curatedNote": "On view through 2027-03-21 · Free admission year-round at 231 Queens Quay W.",
+      "category": "art_gallery",
+      "venueName": "The Power Plant Contemporary Art Gallery",
+      "address": "231 Queens Quay W, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Harbourfront",
+      "lat": 43.6388,
+      "lng": -79.3818,
+      "startIso": "2027-01-05T11:00:00-05:00",
+      "priceLabel": "Free Admission",
+      "ageOrFormat": "Contemporary Art",
+      "lineup": [
+        "Sami Tsang",
+        "The Power Plant"
+      ],
+      "source": "The Power Plant",
+      "parentUrl": "https://www.thepowerplant.org/whats-on/exhibitions/smokestack-commission-program-sami-tsang",
+      "flyerUrl": "https://strapi-uploads-the-power-plant-live.s3.ca-central-1.amazonaws.com/Sami_Tsang_What_We_Carry_Forward_6bae56e150.jpg",
+      "tags": [
+        "The Power Plant",
+        "Free Gallery",
+        "Harbourfront"
+      ],
+      "hype": {
+        "score": 84,
+        "tier": "high",
+        "rsvpCount": 215,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 81,
+        "sparkline": [
+          40,
+          47,
+          55,
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Power Plant",
+          "url": "https://www.thepowerplant.org/whats-on/exhibitions/smokestack-commission-program-sami-tsang",
+          "kind": "primary"
+        },
+        {
+          "name": "The Power Plant (IG)",
+          "handle": "@thepowerplantto",
+          "url": "https://www.instagram.com/thepowerplantto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@thepowerplantto",
+        "url": "https://www.instagram.com/thepowerplantto/",
+        "label": "The Power Plant (IG)"
+      }
+    },
+    {
       "id": "powerplant-185",
       "slug": "powerplant-fleck-clerestory-commission-progra",
       "title": "Fleck Clerestory Commission Program: Ella Gonzales — The Power Plant",
@@ -3048,7 +2920,7 @@
       "subNeighborhood": "Harbourfront",
       "lat": 43.6388,
       "lng": -79.3818,
-      "startIso": "2027-01-05T11:00:00-05:00",
+      "startIso": "2027-01-06T11:00:00-05:00",
       "priceLabel": "Free Admission",
       "ageOrFormat": "Contemporary Art",
       "lineup": [
@@ -3307,7 +3179,7 @@
       "lng": -79.38244,
       "startIso": "2027-01-14T13:00:00.000Z",
       "endIso": "2027-01-14T15:00:00.000Z",
-      "priceLabel": "Free (Approval) (5 left)",
+      "priceLabel": "Free (Approval) (4 left)",
       "ageOrFormat": "Founders · Approval",
       "lineup": [
         "Reggie Waterman",
@@ -3621,602 +3493,11 @@
       }
     },
     {
-      "id": "19hz-20270101-architextures-new-year-s-d",
-      "slug": "19hz-architextures-new-year-s-day-mar-0101",
-      "title": "Architextures New Year's Day Marathon After Party 2027",
-      "summary": "house, disco, tech house night at Wiggle Room (Dundas West). Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Sound: house, disco, tech house",
-      "category": "warehouse",
-      "venueName": "Wiggle Room",
-      "address": "772 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.6515,
-      "lng": -79.4063,
-      "startIso": "2027-01-01T12:00:00-05:00",
-      "priceLabel": "$25-45",
-      "ageOrFormat": "19+",
-      "lineup": [],
-      "source": "19hz.info",
-      "parentUrl": "https://wiggleroomtoronto.com/event/architextures-new-years-day-marathon-after-party-2027/",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "house",
-        "19+"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 245,
-        "velocityLabel": "+21/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://wiggleroomtoronto.com/event/architextures-new-years-day-marathon-after-party-2027/",
-          "kind": "primary"
-        },
-        {
-          "name": "Wiggle Room (IG)",
-          "handle": "@wiggleroomtoronto",
-          "url": "https://www.instagram.com/wiggleroomtoronto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@wiggleroomtoronto",
-        "url": "https://www.instagram.com/wiggleroomtoronto/",
-        "label": "Wiggle Room (IG)"
-      }
-    },
-    {
-      "id": "akimbo-roda-medhat-horses",
-      "slug": "akimbo-roda-medhat-horses",
-      "title": "Roda Medhat: Horses",
-      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Until Jan 16, 2027. Listed via Akimbo Toronto.",
-      "curatedNote": "Until Jan 16, 2027 · Toronto Gallery · Tracked via Akimbo Toronto.",
-      "category": "art_gallery",
-      "venueName": "Toronto Gallery",
-      "address": "Toronto Gallery, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.64941,
-      "lng": -79.38083,
-      "startIso": "2027-01-01T12:00:00-05:00",
-      "priceLabel": "Free Gallery Entry",
-      "ageOrFormat": "Gallery Exhibition",
-      "lineup": [
-        "Toronto Gallery"
-      ],
-      "source": "Akimbo",
-      "parentUrl": "https://akimbo.ca/postings/roda-medhat-horses",
-      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7908/conversions/dec8_rodamedhat1b-preview.jpg",
-      "tags": [
-        "Akimbo Art",
-        "Exhibition",
-        "Downtown"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 165,
-        "velocityLabel": "+14/hr",
-        "sourceMentions": 3,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Akimbo",
-          "url": "https://akimbo.ca/postings/roda-medhat-horses",
-          "kind": "primary"
-        },
-        {
-          "name": "Akimbo Toronto",
-          "url": "https://akimbo.ca/postings?city=Toronto&types%5B0%5D=exhibitions",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Akimbo Art (IG)",
-          "handle": "@akimboart",
-          "url": "https://www.instagram.com/akimboart/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@akimboart",
-        "url": "https://www.instagram.com/akimboart/",
-        "label": "Akimbo Art (IG)"
-      }
-    },
-    {
-      "id": "akimbo-opening-reception-in-fantasy-dre",
-      "slug": "akimbo-opening-reception-in-fantasy-dreams-",
-      "title": "Opening Reception: In Fantasy—Dreams Woven in Colour",
-      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Listed via Akimbo Toronto.",
-      "curatedNote": "On view now · Toronto Gallery · Tracked via Akimbo Toronto.",
-      "category": "art_gallery",
-      "venueName": "Toronto Gallery",
-      "address": "Toronto Gallery, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.64933,
-      "lng": -79.37928,
-      "startIso": "2027-01-01T12:00:00-05:00",
-      "priceLabel": "Free Gallery Entry",
-      "ageOrFormat": "Gallery Exhibition",
-      "lineup": [
-        "Toronto Gallery"
-      ],
-      "source": "Akimbo",
-      "parentUrl": "https://akimbo.ca/postings/opening-reception-in-fantasy-dreams-woven-in-colour",
-      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7881/conversions/nov26_luminatogallery1-preview.jpg",
-      "tags": [
-        "Akimbo Art",
-        "Exhibition",
-        "Downtown"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 165,
-        "velocityLabel": "+14/hr",
-        "sourceMentions": 3,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Akimbo",
-          "url": "https://akimbo.ca/postings/opening-reception-in-fantasy-dreams-woven-in-colour",
-          "kind": "primary"
-        },
-        {
-          "name": "Akimbo Toronto",
-          "url": "https://akimbo.ca/postings?city=Toronto&types%5B0%5D=exhibitions",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Akimbo Art (IG)",
-          "handle": "@akimboart",
-          "url": "https://www.instagram.com/akimboart/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@akimboart",
-        "url": "https://www.instagram.com/akimboart/",
-        "label": "Akimbo Art (IG)"
-      }
-    },
-    {
-      "id": "cbar2-studio-fridays-0101",
-      "slug": "cbar-studio-fridays",
-      "title": "STUDIO FRIDAYS",
-      "summary": "The work week is over! And the fun is about to begin - with Studio Fridays!Join us in Comedy Bar's s...",
-      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2027-01-01T18:00:00-05:00",
-      "priceLabel": "$13 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "STUDIO FRIDAYS",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/studio-fridays?ev=2027-01-01T18%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/STUDIO%20FRIDAYS%202.png?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/studio-fridays?ev=2027-01-01T18%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-mathew-jonson-live-vincent",
-      "slug": "19hz-mathew-jonson-live-vincent-lemie-0101",
-      "title": "Mathew Jonson (live), Vincent Lemieux, Zoi, Cosmic JD, Pursuit Grooves, Wabi nitsuji, taskone",
-      "summary": "techno, house, UK garage, experimental night at Standard Time (Geary Ave). Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Sound: techno, house, UK garage, experimental",
-      "category": "warehouse",
-      "venueName": "Standard Time",
-      "address": "165 Geary Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Geary Ave",
-      "lat": 43.6708,
-      "lng": -79.4337,
-      "startIso": "2027-01-01T19:00:00-05:00",
-      "priceLabel": "$21+",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Mathew Jonson (live)",
-        "Vincent Lemieux",
-        "Zoi",
-        "Cosmic JD",
-        "Pursuit Grooves"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://dice.fm/event/r3yp9q-new-years-day-at-standard-time-mathew-jonson-live-vincent-lemieux-zoi-cosmic-jd-pursuit-grooves-and-wabi-residents-nitsuji-taskone-1st-jan-standard-time-toronto-tickets",
-      "flyerUrl": "https://dice-media.imgix.net/attachments/2026-12-11/06f96c57-9c43-4da2-b50e-399e67e23ad5.jpg?rect=0%2C288%2C1440%2C864&w=1300&h=630&auto=compress",
-      "tags": [
-        "19hz Live",
-        "techno",
-        "19+"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 245,
-        "velocityLabel": "+21/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://dice.fm/event/r3yp9q-new-years-day-at-standard-time-mathew-jonson-live-vincent-lemieux-zoi-cosmic-jd-pursuit-grooves-and-wabi-residents-nitsuji-taskone-1st-jan-standard-time-toronto-tickets",
-          "kind": "primary"
-        },
-        {
-          "name": "Standard Time (IG)",
-          "handle": "@standardtime.to",
-          "url": "https://www.instagram.com/standardtime.to/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@standardtime.to",
-        "url": "https://www.instagram.com/standardtime.to/",
-        "label": "Standard Time (IG)"
-      }
-    },
-    {
-      "id": "revue-toon-holiday-after-dark-the-si-0101",
-      "slug": "revue-toon-holiday-after-dark-the-simpsons",
-      "title": "Toon Holiday After Dark: THE SIMPSONS MOVIE – 20th Anniversary Screening! — Revue Cinema",
-      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Fri Jan 01, 07:00 PM.",
-      "curatedNote": "Independent repertory cinema · 1 upcoming screening · 400 Roncesvalles Ave.",
-      "category": "film",
-      "venueName": "Revue Cinema",
-      "address": "400 Roncesvalles Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Roncesvalles",
-      "lat": 43.6507,
-      "lng": -79.4508,
-      "startIso": "2027-01-01T19:00:00-05:00",
-      "priceLabel": "$14–$18 CAD",
-      "ageOrFormat": "Repertory Film",
-      "lineup": [
-        "Revue Cinema"
-      ],
-      "source": "Revue Cinema",
-      "parentUrl": "https://revuecinema.ca/films/toon-holiday-after-dark-the-simpsons-movie-20th-anniversary-screening/",
-      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2026/10/the_simpsons_movie_tmdb-s3b8tzwwmkyc2koj5zk77qb6pzy-768x1152.jpg",
-      "tags": [
-        "Revue Cinema",
-        "Repertory",
-        "Roncesvalles"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Revue Cinema",
-          "url": "https://revuecinema.ca/films/toon-holiday-after-dark-the-simpsons-movie-20th-anniversary-screening/",
-          "kind": "primary"
-        },
-        {
-          "name": "Revue Cinema (IG)",
-          "handle": "@revuecinema",
-          "url": "https://www.instagram.com/revuecinema/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@revuecinema",
-        "url": "https://www.instagram.com/revuecinema/",
-        "label": "Revue Cinema (IG)"
-      }
-    },
-    {
-      "id": "cbar1-shrimp-daddy-0101",
-      "slug": "cbar-shrimp-daddy",
-      "title": "SHRIMP DADDY",
-      "summary": "Get ready for a one night memorable event with Canada's funniest headliners and featuring special gu...",
-      "curatedNote": "Comedy Bar Bloor · $20 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Bloor",
-      "address": "945 Bloor St W, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Bloorcourt",
-      "lat": 43.6615,
-      "lng": -79.4278,
-      "startIso": "2027-01-01T20:30:00-05:00",
-      "priceLabel": "$20 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "SHRIMP DADDY",
-        "Comedy Bar Bloor"
-      ],
-      "source": "Comedy Bar Bloor",
-      "parentUrl": "https://comedybar.ca/shows/shrimp-daddy?ev=2027-01-01T20%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/shrimp%20daddy%20December%204%202026.jpg?h=400",
-      "tags": [
-        "Comedy Bar Bloor",
-        "Stand-Up & Improv",
-        "Bloorcourt"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Bloor",
-          "url": "https://comedybar.ca/shows/shrimp-daddy?ev=2027-01-01T20%3A30%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
-      "id": "cbar2-cameron-esposito-0101",
-      "slug": "cbar-cameron-esposito",
-      "title": "Cameron Esposito",
-      "summary": "As seen recurring on ABC, NBC, Amazon, and TBS, Cameron Esposito (she/they) is a Los ...",
-      "curatedNote": "Comedy Bar Danforth · $30.75 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2027-01-01T21:00:00-05:00",
-      "priceLabel": "$30.75 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "Cameron Esposito",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/cameron-esposito?ev=2027-01-01T21%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Screenshot-2026-10-16-at-6.54.33-PM.webp",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/cameron-esposito?ev=2027-01-01T21%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
-      "id": "revue-george-michael-the-faith-tour-0101",
-      "slug": "revue-george-michael-the-faith-tour",
-      "title": "GEORGE MICHAEL: THE FAITH TOUR — Revue Cinema",
-      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Fri Jan 01, 09:30 PM.",
-      "curatedNote": "Independent repertory cinema · 1 upcoming screening · 400 Roncesvalles Ave.",
-      "category": "film",
-      "venueName": "Revue Cinema",
-      "address": "400 Roncesvalles Ave, Toronto",
-      "neighborhood": "parkdale_roncy",
-      "subNeighborhood": "Roncesvalles",
-      "lat": 43.6507,
-      "lng": -79.4508,
-      "startIso": "2027-01-01T21:30:00-05:00",
-      "priceLabel": "$14–$18 CAD",
-      "ageOrFormat": "Repertory Film",
-      "lineup": [
-        "Revue Cinema"
-      ],
-      "source": "Revue Cinema",
-      "parentUrl": "https://revuecinema.ca/films/george-michael-the-faith-tour/",
-      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2026/11/george_michael_the_faith_tour_tmdb-lxqhnaj4ffkcx5ycujn1noxkhr.jpg",
-      "tags": [
-        "Revue Cinema",
-        "Repertory",
-        "Roncesvalles"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Revue Cinema",
-          "url": "https://revuecinema.ca/films/george-michael-the-faith-tour/",
-          "kind": "primary"
-        },
-        {
-          "name": "Revue Cinema (IG)",
-          "handle": "@revuecinema",
-          "url": "https://www.instagram.com/revuecinema/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@revuecinema",
-        "url": "https://www.instagram.com/revuecinema/",
-        "label": "Revue Cinema (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-gorgon-city",
-      "slug": "19hz-gorgon-city-0101",
-      "title": "Gorgon City",
-      "summary": "house night at Rebel (Port Lands). Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Sound: house",
+      "id": "19hz-20270108-wooli",
+      "slug": "19hz-wooli-0108",
+      "title": "Wooli",
+      "summary": "future bass, dubstep, trap, pop EDM night at Rebel (Port Lands) presented by Ink Entertainment. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Ink Entertainment · future bass, dubstep, trap, pop EDM.",
       "category": "warehouse",
       "venueName": "Rebel",
       "address": "11 Polson St, Toronto",
@@ -4224,26 +3505,26 @@
       "subNeighborhood": "Port Lands",
       "lat": 43.6409,
       "lng": -79.3547,
-      "startIso": "2027-01-01T22:00:00-05:00",
-      "priceLabel": "$58-71",
+      "startIso": "2027-01-08T22:00:00-05:00",
+      "priceLabel": "$52-90",
       "ageOrFormat": "19+",
       "lineup": [
-        "Gorgon City"
+        "Wooli"
       ],
       "source": "19hz.info",
-      "parentUrl": "https://www.ticketweb.ca/event/id/15085653",
+      "parentUrl": "https://www.ticketweb.ca/event/wooli-rebel-tickets/15055783",
       "flyerUrl": "",
       "tags": [
         "19hz Live",
-        "house",
+        "future bass",
         "19+"
       ],
       "hype": {
-        "score": 81,
+        "score": 83,
         "tier": "high",
         "rsvpCount": 245,
         "velocityLabel": "+21/hr",
-        "sourceMentions": 2,
+        "sourceMentions": 3,
         "capacityPct": 78,
         "sparkline": [
           37,
@@ -4259,7 +3540,7 @@
       "sources": [
         {
           "name": "19hz.info",
-          "url": "https://www.ticketweb.ca/event/id/15085653",
+          "url": "https://www.ticketweb.ca/event/wooli-rebel-tickets/15055783",
           "kind": "primary"
         },
         {
@@ -4340,18 +3621,18 @@
       }
     },
     {
-      "id": "akimbo-propeller-artist-market-2026",
-      "slug": "akimbo-propeller-artist-market-2026",
-      "title": "Propeller Artist Market 2026",
-      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Dec 12, 2026 – Dec 13, 2026. Listed via Akimbo Toronto.",
-      "curatedNote": "Dec 12, 2026 – Dec 13, 2026 · Toronto Gallery · Tracked via Akimbo Toronto.",
+      "id": "akimbo-roda-medhat-horses",
+      "slug": "akimbo-roda-medhat-horses",
+      "title": "Roda Medhat: Horses",
+      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Until Jan 16, 2027. Listed via Akimbo Toronto.",
+      "curatedNote": "Until Jan 16, 2027 · Toronto Gallery · Tracked via Akimbo Toronto.",
       "category": "art_gallery",
       "venueName": "Toronto Gallery",
       "address": "Toronto Gallery, Toronto",
       "neighborhood": "downtown",
       "subNeighborhood": "Downtown",
-      "lat": 43.65704,
-      "lng": -79.37933,
+      "lat": 43.64941,
+      "lng": -79.38083,
       "startIso": "2027-01-02T12:00:00-05:00",
       "priceLabel": "Free Gallery Entry",
       "ageOrFormat": "Gallery Exhibition",
@@ -4359,8 +3640,8 @@
         "Toronto Gallery"
       ],
       "source": "Akimbo",
-      "parentUrl": "https://akimbo.ca/postings/propeller-artist-market-2026",
-      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7910/conversions/dec8_propeller1-preview.jpg",
+      "parentUrl": "https://akimbo.ca/postings/roda-medhat-horses",
+      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7908/conversions/dec8_rodamedhat1b-preview.jpg",
       "tags": [
         "Akimbo Art",
         "Exhibition",
@@ -4387,7 +3668,7 @@
       "sources": [
         {
           "name": "Akimbo",
-          "url": "https://akimbo.ca/postings/propeller-artist-market-2026",
+          "url": "https://akimbo.ca/postings/roda-medhat-horses",
           "kind": "primary"
         },
         {
@@ -4409,18 +3690,18 @@
       }
     },
     {
-      "id": "akimbo-get-noticed-2026",
-      "slug": "akimbo-get-noticed-2026",
-      "title": "Get Noticed 2026",
-      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Dec 2, 2026 – Dec 19, 2026. Listed via Akimbo Toronto.",
-      "curatedNote": "Dec 2, 2026 – Dec 19, 2026 · Toronto Gallery · Tracked via Akimbo Toronto.",
+      "id": "akimbo-opening-reception-in-fantasy-dre",
+      "slug": "akimbo-opening-reception-in-fantasy-dreams-",
+      "title": "Opening Reception: In Fantasy—Dreams Woven in Colour",
+      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Listed via Akimbo Toronto.",
+      "curatedNote": "On view now · Toronto Gallery · Tracked via Akimbo Toronto.",
       "category": "art_gallery",
       "venueName": "Toronto Gallery",
       "address": "Toronto Gallery, Toronto",
       "neighborhood": "downtown",
       "subNeighborhood": "Downtown",
-      "lat": 43.65489,
-      "lng": -79.37927,
+      "lat": 43.64933,
+      "lng": -79.37928,
       "startIso": "2027-01-02T12:00:00-05:00",
       "priceLabel": "Free Gallery Entry",
       "ageOrFormat": "Gallery Exhibition",
@@ -4428,8 +3709,8 @@
         "Toronto Gallery"
       ],
       "source": "Akimbo",
-      "parentUrl": "https://akimbo.ca/postings/get-noticed-2026",
-      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7876/conversions/nov25_redhead1-preview.jpg",
+      "parentUrl": "https://akimbo.ca/postings/opening-reception-in-fantasy-dreams-woven-in-colour",
+      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7881/conversions/nov26_luminatogallery1-preview.jpg",
       "tags": [
         "Akimbo Art",
         "Exhibition",
@@ -4456,7 +3737,7 @@
       "sources": [
         {
           "name": "Akimbo",
-          "url": "https://akimbo.ca/postings/get-noticed-2026",
+          "url": "https://akimbo.ca/postings/opening-reception-in-fantasy-dreams-woven-in-colour",
           "kind": "primary"
         },
         {
@@ -4606,71 +3887,6 @@
       }
     },
     {
-      "id": "cbar2-studio-saturdays-0102",
-      "slug": "cbar-studio-saturdays",
-      "title": "STUDIO SATURDAYS",
-      "summary": "Saturday night's alright - FOR IMPROV!Well, more than alright - it's great! Cuz Studio Saturdays fea...",
-      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2027-01-02T18:00:00-05:00",
-      "priceLabel": "$13 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "STUDIO SATURDAYS",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/studio-saturdays?ev=2027-01-02T18%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/studio%20saturdays%20new.png?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/studio-saturdays?ev=2027-01-02T18%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
       "id": "cbar1-the-lineup-0102",
       "slug": "cbar-the-lineup",
       "title": "The Lineup",
@@ -4720,6 +3936,71 @@
         {
           "name": "Comedy Bar Bloor",
           "url": "https://comedybar.ca/shows/the-lineup?ev=2027-01-02T19%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "cbar2-cameron-esposito-0102",
+      "slug": "cbar-cameron-esposito",
+      "title": "Cameron Esposito",
+      "summary": "As seen recurring on ABC, NBC, Amazon, and TBS, Cameron Esposito (she/they) is a Los ...",
+      "curatedNote": "Comedy Bar Danforth · $30.75 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2027-01-02T19:00:00-05:00",
+      "priceLabel": "$30.75 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Cameron Esposito",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/cameron-esposito?ev=2027-01-02T19%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Screenshot-2026-10-16-at-6.54.33-PM.webp",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/cameron-esposito?ev=2027-01-02T19%3A00%3A00",
           "kind": "primary"
         },
         {
@@ -5253,6 +4534,71 @@
       }
     },
     {
+      "id": "cbar2-saturday-night-showcase-0102",
+      "slug": "cbar-saturday-night-showcase",
+      "title": "Saturday Night Showcase",
+      "summary": "Comedy Bar Danforth proudly presents Saturday Night Showcase: a guaranteed evening of laughs featuri...",
+      "curatedNote": "Comedy Bar Danforth · $23 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2027-01-02T21:30:00-05:00",
+      "priceLabel": "$23 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Saturday Night Showcase",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/saturday-night-showcase?ev=2027-01-02T21%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/NEW%20SATURDAY%20NIGHT%20SHOWCASE%20GRID.png",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 240,
+        "velocityLabel": "+20/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/saturday-night-showcase?ev=2027-01-02T21%3A30%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
       "id": "19hz-20270102-pendulum-leonce-disthene-e",
       "slug": "19hz-pendulum-leonce-disthene-exochor-0102",
       "title": "Pendulum: Leonce, Disthene, Exochoreo b2b Program Sam",
@@ -5404,7 +4750,7 @@
       ],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/tribal-bounce-david-herrero-spain/",
-      "flyerUrl": "",
+      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2.jpg",
       "tags": [
         "19hz Live",
         "house",
@@ -5450,6 +4796,144 @@
         "handle": "@wiggleroomtoronto",
         "url": "https://www.instagram.com/wiggleroomtoronto/",
         "label": "Wiggle Room (IG)"
+      }
+    },
+    {
+      "id": "akimbo-propeller-artist-market-2026",
+      "slug": "akimbo-propeller-artist-market-2026",
+      "title": "Propeller Artist Market 2026",
+      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Dec 12, 2026 – Dec 13, 2026. Listed via Akimbo Toronto.",
+      "curatedNote": "Dec 12, 2026 – Dec 13, 2026 · Toronto Gallery · Tracked via Akimbo Toronto.",
+      "category": "art_gallery",
+      "venueName": "Toronto Gallery",
+      "address": "Toronto Gallery, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.65704,
+      "lng": -79.37933,
+      "startIso": "2027-01-03T12:00:00-05:00",
+      "priceLabel": "Free Gallery Entry",
+      "ageOrFormat": "Gallery Exhibition",
+      "lineup": [
+        "Toronto Gallery"
+      ],
+      "source": "Akimbo",
+      "parentUrl": "https://akimbo.ca/postings/propeller-artist-market-2026",
+      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7910/conversions/dec8_propeller1-preview.jpg",
+      "tags": [
+        "Akimbo Art",
+        "Exhibition",
+        "Downtown"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 165,
+        "velocityLabel": "+14/hr",
+        "sourceMentions": 3,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Akimbo",
+          "url": "https://akimbo.ca/postings/propeller-artist-market-2026",
+          "kind": "primary"
+        },
+        {
+          "name": "Akimbo Toronto",
+          "url": "https://akimbo.ca/postings?city=Toronto&types%5B0%5D=exhibitions",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Akimbo Art (IG)",
+          "handle": "@akimboart",
+          "url": "https://www.instagram.com/akimboart/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@akimboart",
+        "url": "https://www.instagram.com/akimboart/",
+        "label": "Akimbo Art (IG)"
+      }
+    },
+    {
+      "id": "akimbo-get-noticed-2026",
+      "slug": "akimbo-get-noticed-2026",
+      "title": "Get Noticed 2026",
+      "summary": "Contemporary art exhibition at Toronto Gallery (Downtown). Dec 2, 2026 – Dec 19, 2026. Listed via Akimbo Toronto.",
+      "curatedNote": "Dec 2, 2026 – Dec 19, 2026 · Toronto Gallery · Tracked via Akimbo Toronto.",
+      "category": "art_gallery",
+      "venueName": "Toronto Gallery",
+      "address": "Toronto Gallery, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.65489,
+      "lng": -79.37927,
+      "startIso": "2027-01-03T12:00:00-05:00",
+      "priceLabel": "Free Gallery Entry",
+      "ageOrFormat": "Gallery Exhibition",
+      "lineup": [
+        "Toronto Gallery"
+      ],
+      "source": "Akimbo",
+      "parentUrl": "https://akimbo.ca/postings/get-noticed-2026",
+      "flyerUrl": "https://akimbo-media.tor1.cdn.digitaloceanspaces.com/7876/conversions/nov25_redhead1-preview.jpg",
+      "tags": [
+        "Akimbo Art",
+        "Exhibition",
+        "Downtown"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 165,
+        "velocityLabel": "+14/hr",
+        "sourceMentions": 3,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Akimbo",
+          "url": "https://akimbo.ca/postings/get-noticed-2026",
+          "kind": "primary"
+        },
+        {
+          "name": "Akimbo Toronto",
+          "url": "https://akimbo.ca/postings?city=Toronto&types%5B0%5D=exhibitions",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Akimbo Art (IG)",
+          "handle": "@akimboart",
+          "url": "https://www.instagram.com/akimboart/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@akimboart",
+        "url": "https://www.instagram.com/akimboart/",
+        "label": "Akimbo Art (IG)"
       }
     },
     {
@@ -5514,71 +4998,6 @@
         "handle": "@revuecinema",
         "url": "https://www.instagram.com/revuecinema/",
         "label": "Revue Cinema (IG)"
-      }
-    },
-    {
-      "id": "cbar2-holly-jolly-improv-party-0103",
-      "slug": "cbar-holly-jolly-improv-party",
-      "title": "HOLLY JOLLY IMPROV PARTY",
-      "summary": "Holly Jolly Improv Party brings together all-star improvisers for a fast, festive, and totally famil...",
-      "curatedNote": "Comedy Bar Danforth · $15 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2027-01-03T17:00:00-05:00",
-      "priceLabel": "$15 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "HOLLY JOLLY IMPROV PARTY",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/holly-jolly-improv-party?ev=2027-01-03T17%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Holly%20Jolly%20Improv%20Party%20-%201080x1350.jpg?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 240,
-        "velocityLabel": "+20/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/holly-jolly-improv-party?ev=2027-01-03T17%3A00%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -5711,38 +5130,38 @@
       }
     },
     {
-      "id": "secondcity-toronto-comedy-all-stars",
-      "slug": "secondcity-toronto-comedy-all-stars",
-      "title": "Toronto Comedy All Stars — Second City",
-      "summary": "Catch the hottest standups from Toronto’s world class comedy scene at the iconic Second City Toronto! Featuring comedians seen on Just For Laughs, CBC, Crave, Hulu & more! Over the past decade this show has sold out at prestigious venues like the National Arts",
-      "curatedNote": "Guest Performance · Running nightly at 1 York St, Harbourfront.",
+      "id": "cbar2-studio-sundays-0103",
+      "slug": "cbar-studio-sundays",
+      "title": "STUDIO SUNDAYS",
+      "summary": "Sunday scaries got you down? Time for an uplift! Studio Sundays is CB PRO's weekly student show...",
+      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
       "category": "comedy",
-      "venueName": "The Second City Toronto",
-      "address": "1 York St, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Harbourfront",
-      "lat": 43.6435,
-      "lng": -79.3806,
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
       "startIso": "2027-01-03T19:30:00-05:00",
-      "priceLabel": "$32–$58 CAD",
-      "ageOrFormat": "All Ages / 18+ Rec.",
+      "priceLabel": "$13 CAD",
+      "ageOrFormat": "19+ · Comedy",
       "lineup": [
-        "Toronto Comedy All Stars",
-        "Second City Mainstage"
+        "STUDIO SUNDAYS",
+        "Comedy Bar Danforth"
       ],
-      "source": "The Second City",
-      "parentUrl": "https://www.secondcity.com/shows/toronto/toronto-comedy-all-stars-tor",
-      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2025/11/1440x823-TCAS-Second-City-.png",
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/studio-sundays?ev=2027-01-03T19%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Studio%20Sundays%202025.png?h=400",
       "tags": [
-        "Second City",
-        "Guest Performance",
-        "Harbourfront"
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
       ],
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 230,
-        "velocityLabel": "+20/hr",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
         "sparkline": [
@@ -5758,21 +5177,21 @@
       "realEvent": true,
       "sources": [
         {
-          "name": "The Second City",
-          "url": "https://www.secondcity.com/shows/toronto/toronto-comedy-all-stars-tor",
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/studio-sundays?ev=2027-01-03T19%3A30%3A00",
           "kind": "primary"
         },
         {
-          "name": "Second City Toronto (IG)",
-          "handle": "@secondcityto",
-          "url": "https://www.instagram.com/secondcityto/",
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
           "kind": "instagram"
         }
       ],
       "instagramPost": {
-        "handle": "@secondcityto",
-        "url": "https://www.instagram.com/secondcityto/",
-        "label": "Second City Toronto (IG)"
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -5924,7 +5343,7 @@
       ],
       "source": "19hz.info",
       "parentUrl": "https://wiggleroomtoronto.com/event/sunday-service-cozmic-cat-manzone-strong/",
-      "flyerUrl": "",
+      "flyerUrl": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/cozmic-cat-wiggle-room-toronto-event.jpg",
       "tags": [
         "19hz Live",
         "house",
@@ -6163,10 +5582,10 @@
       }
     },
     {
-      "id": "secondcity-knock-knock",
-      "slug": "secondcity-knock-knock",
-      "title": "Knock Knock — Second City",
-      "summary": "Toronto, get ready to laugh until your face hurts. KNOCK KNOCK is the city’s newest monthly stand-up showcase, bringing you the funniest comedians from across Canada and beyond. Hosted by Marlon Palmer",
+      "id": "secondcity-toronto-comedy-all-stars",
+      "slug": "secondcity-toronto-comedy-all-stars",
+      "title": "Toronto Comedy All Stars — Second City",
+      "summary": "Catch the hottest standups from Toronto’s world class comedy scene at the iconic Second City Toronto! Featuring comedians seen on Just For Laughs, CBC, Crave, Hulu & more! Over the past decade this show has sold out at prestigious venues like the National Arts",
       "curatedNote": "Guest Performance · Running nightly at 1 York St, Harbourfront.",
       "category": "comedy",
       "venueName": "The Second City Toronto",
@@ -6179,12 +5598,12 @@
       "priceLabel": "$32–$58 CAD",
       "ageOrFormat": "All Ages / 18+ Rec.",
       "lineup": [
-        "Knock Knock",
+        "Toronto Comedy All Stars",
         "Second City Mainstage"
       ],
       "source": "The Second City",
-      "parentUrl": "https://www.secondcity.com/shows/toronto/knock-knock-tor",
-      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2026/02/knock-knock-1440-x-823.png",
+      "parentUrl": "https://www.secondcity.com/shows/toronto/toronto-comedy-all-stars-tor",
+      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2025/11/1440x823-TCAS-Second-City-.png",
       "tags": [
         "Second City",
         "Guest Performance",
@@ -6211,7 +5630,7 @@
       "sources": [
         {
           "name": "The Second City",
-          "url": "https://www.secondcity.com/shows/toronto/knock-knock-tor",
+          "url": "https://www.secondcity.com/shows/toronto/toronto-comedy-all-stars-tor",
           "kind": "primary"
         },
         {
@@ -6294,11 +5713,75 @@
       }
     },
     {
-      "id": "secondcity-swipes-right-love-bomb",
-      "slug": "secondcity-swipes-right-love-bomb",
-      "title": "Swipes Right: Love Bomb — Second City",
-      "summary": "Dating is weird, relationships are ridiculous, and being single is a full-time job with questionable benefits. Spend the night with The Second City! Swipes Right: Love Bomb is a hilarious mix of sketch, improv, and musical comedy that takes on all the glorious",
-      "curatedNote": "Sketch Comedy · Running nightly at 1 York St, Harbourfront.",
+      "id": "revue-hollywood-suite-s-movie-madnes-0105",
+      "slug": "revue-hollywood-suite-s-movie-madness-funn",
+      "title": "Hollywood Suite’s Movie Madness: FUNNY FACE – 70th Anniversary Screening! — Revue Cinema",
+      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Tue Jan 05, 06:45 PM.",
+      "curatedNote": "Independent repertory cinema · 1 upcoming screening · 400 Roncesvalles Ave.",
+      "category": "film",
+      "venueName": "Revue Cinema",
+      "address": "400 Roncesvalles Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Roncesvalles",
+      "lat": 43.6507,
+      "lng": -79.4508,
+      "startIso": "2027-01-05T18:45:00-05:00",
+      "priceLabel": "$14–$18 CAD",
+      "ageOrFormat": "Repertory Film",
+      "lineup": [
+        "Revue Cinema"
+      ],
+      "source": "Revue Cinema",
+      "parentUrl": "https://revuecinema.ca/films/hollywood-suites-movie-madness-funny-face-70th-anniversary-screening/",
+      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2026/12/funny_face_tmdb-tztjalpiz6nyfrwpplobfobjb7z-768x1152.jpg",
+      "tags": [
+        "Revue Cinema",
+        "Repertory",
+        "Roncesvalles"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Revue Cinema",
+          "url": "https://revuecinema.ca/films/hollywood-suites-movie-madness-funny-face-70th-anniversary-screening/",
+          "kind": "primary"
+        },
+        {
+          "name": "Revue Cinema (IG)",
+          "handle": "@revuecinema",
+          "url": "https://www.instagram.com/revuecinema/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@revuecinema",
+        "url": "https://www.instagram.com/revuecinema/",
+        "label": "Revue Cinema (IG)"
+      }
+    },
+    {
+      "id": "secondcity-knock-knock",
+      "slug": "secondcity-knock-knock",
+      "title": "Knock Knock — Second City",
+      "summary": "Toronto, get ready to laugh until your face hurts. KNOCK KNOCK is the city’s newest monthly stand-up showcase, bringing you the funniest comedians from across Canada and beyond. Hosted by Marlon Palmer",
+      "curatedNote": "Guest Performance · Running nightly at 1 York St, Harbourfront.",
       "category": "comedy",
       "venueName": "The Second City Toronto",
       "address": "1 York St, Toronto",
@@ -6310,15 +5793,15 @@
       "priceLabel": "$32–$58 CAD",
       "ageOrFormat": "All Ages / 18+ Rec.",
       "lineup": [
-        "Swipes Right: Love Bomb",
+        "Knock Knock",
         "Second City Mainstage"
       ],
       "source": "The Second City",
-      "parentUrl": "https://www.secondcity.com/shows/toronto/swipes-right-love-bomb-tor",
-      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2026/12/mxxiqed5frmc-SC-TOR-SwipesRight-2026-WEB-Show_Page-Header-1440x823-1.png",
+      "parentUrl": "https://www.secondcity.com/shows/toronto/knock-knock-tor",
+      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2026/02/knock-knock-1440-x-823.png",
       "tags": [
         "Second City",
-        "Sketch Comedy",
+        "Guest Performance",
         "Harbourfront"
       ],
       "hype": {
@@ -6342,7 +5825,7 @@
       "sources": [
         {
           "name": "The Second City",
-          "url": "https://www.secondcity.com/shows/toronto/swipes-right-love-bomb-tor",
+          "url": "https://www.secondcity.com/shows/toronto/knock-knock-tor",
           "kind": "primary"
         },
         {
@@ -6489,71 +5972,6 @@
       }
     },
     {
-      "id": "cbar2-comedy-bar-s-hot-mic-0105",
-      "slug": "cbar-comedy-bar-s-hot-mic",
-      "title": "COMEDY BAR’S HOT MIC",
-      "summary": "Get ready for the hottest night of the week at Comedy Bar’s Hot Mic - where exciting, emerging talen...",
-      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2027-01-05T20:30:00-05:00",
-      "priceLabel": "$13 CAD",
-      "ageOrFormat": "19+ · Comedy",
-      "lineup": [
-        "COMEDY BAR’S HOT MIC",
-        "Comedy Bar Danforth"
-      ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/comedy-bars-hot-mic?ev=2027-01-05T20%3A30%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Comedy%20Bar&#39;s%20Hot%20Mic.png?h=400",
-      "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/comedy-bars-hot-mic?ev=2027-01-05T20%3A30%3A00",
-          "kind": "primary"
-        },
-        {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
-      }
-    },
-    {
       "id": "cbar1-open-mic-the-bucket-show-0105",
       "slug": "cbar-open-mic-the-bucket-show",
       "title": "Open Mic: The Bucket Show",
@@ -6616,6 +6034,200 @@
         "handle": "@comedybarto",
         "url": "https://www.instagram.com/comedybarto/",
         "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "cbar2-sketch-to-the-death-0106",
+      "slug": "cbar-sketch-to-the-death",
+      "title": "Sketch To The Death!",
+      "summary": "The Sketch to the Death! comedy tournament is back and bigger than ever! This year 70 sketch t...",
+      "curatedNote": "Comedy Bar Danforth · $10 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2027-01-06T19:00:00-05:00",
+      "priceLabel": "$10 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Sketch To The Death!",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/sketch-to-the-death?ev=2027-01-06T19%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/STTD%202027%20C-Bar%20poster.jpg?h=400",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/sketch-to-the-death?ev=2027-01-06T19%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "secondcity-swipes-right-love-bomb",
+      "slug": "secondcity-swipes-right-love-bomb",
+      "title": "Swipes Right: Love Bomb — Second City",
+      "summary": "Dating is weird, relationships are ridiculous, and being single is a full-time job with questionable benefits. Spend the night with The Second City! Swipes Right: Love Bomb is a hilarious mix of sketch, improv, and musical comedy that takes on all the glorious",
+      "curatedNote": "Sketch Comedy · Running nightly at 1 York St, Harbourfront.",
+      "category": "comedy",
+      "venueName": "The Second City Toronto",
+      "address": "1 York St, Toronto",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Harbourfront",
+      "lat": 43.6435,
+      "lng": -79.3806,
+      "startIso": "2027-01-06T19:30:00-05:00",
+      "priceLabel": "$32–$58 CAD",
+      "ageOrFormat": "All Ages / 18+ Rec.",
+      "lineup": [
+        "Swipes Right: Love Bomb",
+        "Second City Mainstage"
+      ],
+      "source": "The Second City",
+      "parentUrl": "https://www.secondcity.com/shows/toronto/swipes-right-love-bomb-tor",
+      "flyerUrl": "https://platform.secondcity.com/wp-content/uploads/2026/12/mxxiqed5frmc-SC-TOR-SwipesRight-2026-WEB-Show_Page-Header-1440x823-1.png",
+      "tags": [
+        "Second City",
+        "Sketch Comedy",
+        "Harbourfront"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 230,
+        "velocityLabel": "+20/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "The Second City",
+          "url": "https://www.secondcity.com/shows/toronto/swipes-right-love-bomb-tor",
+          "kind": "primary"
+        },
+        {
+          "name": "Second City Toronto (IG)",
+          "handle": "@secondcityto",
+          "url": "https://www.instagram.com/secondcityto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@secondcityto",
+        "url": "https://www.instagram.com/secondcityto/",
+        "label": "Second City Toronto (IG)"
+      }
+    },
+    {
+      "id": "paradise-bound-0106",
+      "slug": "paradise-bound",
+      "title": "Bound — Paradise Theatre",
+      "summary": "For money. For murder. For each other.",
+      "curatedNote": "Restored 1937 Art Deco cinema & bar · 1006 Bloor St W, Bloorcourt.",
+      "category": "film",
+      "venueName": "Paradise Theatre",
+      "address": "1006 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6612,
+      "lng": -79.4302,
+      "startIso": "2027-01-06T19:30:00-05:00",
+      "priceLabel": "$16–$22 CAD",
+      "ageOrFormat": "Art Deco Cinema",
+      "lineup": [
+        "Paradise Theatre"
+      ],
+      "source": "Paradise Theatre",
+      "parentUrl": "https://paradiseonbloor.com/movies/bound-2/",
+      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/350/2026/12/10192254/pMvTpyls1l3OEGKBvgRwKMT8a6O.jpg",
+      "tags": [
+        "Paradise Theatre",
+        "Cinema",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 215,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Paradise Theatre",
+          "url": "https://paradiseonbloor.com/movies/bound-2/",
+          "kind": "primary"
+        },
+        {
+          "name": "Paradise Theatre (IG)",
+          "handle": "@paradiseonbloor",
+          "url": "https://www.instagram.com/paradiseonbloor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@paradiseonbloor",
+        "url": "https://www.instagram.com/paradiseonbloor/",
+        "label": "Paradise Theatre (IG)"
       }
     },
     {
@@ -6749,38 +6361,37 @@
       }
     },
     {
-      "id": "cbar2-fahim-anwar-0107",
-      "slug": "cbar-fahim-anwar",
-      "title": "Fahim Anwar",
-      "summary": "Fahim Anwar is a Los Angeles-based standup comedian, actor and writer. Fahim is touring on the heels...",
-      "curatedNote": "Comedy Bar Danforth · $32.75 CAD · Toronto's premier indie comedy clubhouse.",
-      "category": "comedy",
-      "venueName": "Comedy Bar Danforth",
-      "address": "2800 Danforth Ave, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Danforth East",
-      "lat": 43.6889,
-      "lng": -79.2957,
-      "startIso": "2027-01-07T19:00:00-05:00",
-      "priceLabel": "$32.75 CAD",
-      "ageOrFormat": "19+ · Comedy",
+      "id": "revue-revue-event-lost-highway-30th--0106",
+      "slug": "revue-revue-event-lost-highway-30th-annive",
+      "title": "Revue Event: LOST HIGHWAY – 30th Anniversary Screening! — Revue Cinema",
+      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Wed Jan 06, 09:30 PM.",
+      "curatedNote": "Independent repertory cinema · 1 upcoming screening · 400 Roncesvalles Ave.",
+      "category": "film",
+      "venueName": "Revue Cinema",
+      "address": "400 Roncesvalles Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Roncesvalles",
+      "lat": 43.6507,
+      "lng": -79.4508,
+      "startIso": "2027-01-06T21:30:00-05:00",
+      "priceLabel": "$14–$18 CAD",
+      "ageOrFormat": "Repertory Film",
       "lineup": [
-        "Fahim Anwar",
-        "Comedy Bar Danforth"
+        "Revue Cinema"
       ],
-      "source": "Comedy Bar Danforth",
-      "parentUrl": "https://comedybar.ca/shows/fahim-anwar?ev=2027-01-07T19%3A00%3A00",
-      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Fahim%20Anwar%202027.png?h=400",
+      "source": "Revue Cinema",
+      "parentUrl": "https://revuecinema.ca/films/david-lynch-tribute-night-lost-highway-1997-4k-restoration/",
+      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2025/02/lost_highway_tmdb-fdttij6h0sx9azijueynh5zbfm7-768x1152.jpg",
       "tags": [
-        "Comedy Bar Danforth",
-        "Stand-Up & Improv",
-        "Danforth East"
+        "Revue Cinema",
+        "Repertory",
+        "Roncesvalles"
       ],
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 185,
-        "velocityLabel": "+16/hr",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
         "sparkline": [
@@ -6796,21 +6407,85 @@
       "realEvent": true,
       "sources": [
         {
-          "name": "Comedy Bar Danforth",
-          "url": "https://comedybar.ca/shows/fahim-anwar?ev=2027-01-07T19%3A00%3A00",
+          "name": "Revue Cinema",
+          "url": "https://revuecinema.ca/films/david-lynch-tribute-night-lost-highway-1997-4k-restoration/",
           "kind": "primary"
         },
         {
-          "name": "Comedy Bar (IG)",
-          "handle": "@comedybarto",
-          "url": "https://www.instagram.com/comedybarto/",
+          "name": "Revue Cinema (IG)",
+          "handle": "@revuecinema",
+          "url": "https://www.instagram.com/revuecinema/",
           "kind": "instagram"
         }
       ],
       "instagramPost": {
-        "handle": "@comedybarto",
-        "url": "https://www.instagram.com/comedybarto/",
-        "label": "Comedy Bar (IG)"
+        "handle": "@revuecinema",
+        "url": "https://www.instagram.com/revuecinema/",
+        "label": "Revue Cinema (IG)"
+      }
+    },
+    {
+      "id": "revue-designing-the-movies-withnail--0107",
+      "slug": "revue-designing-the-movies-withnail-i-40th",
+      "title": "Designing The Movies: WITHNAIL & I – 40th Anniversary Screening! — Revue Cinema",
+      "summary": "Repertory screening at historic Revue Cinema (est. 1912) on Roncesvalles Ave. Next showtime: Thu Jan 07, 06:30 PM.",
+      "curatedNote": "Independent repertory cinema · 1 upcoming screening · 400 Roncesvalles Ave.",
+      "category": "film",
+      "venueName": "Revue Cinema",
+      "address": "400 Roncesvalles Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Roncesvalles",
+      "lat": 43.6507,
+      "lng": -79.4508,
+      "startIso": "2027-01-07T18:30:00-05:00",
+      "priceLabel": "$14–$18 CAD",
+      "ageOrFormat": "Repertory Film",
+      "lineup": [
+        "Revue Cinema"
+      ],
+      "source": "Revue Cinema",
+      "parentUrl": "https://revuecinema.ca/films/designing-the-movies-withnail-i-1987/",
+      "flyerUrl": "https://revuecinema.ca/wp-content/uploads/2024/11/withnail_&_i_tmdb-faaf0qyjjjuazo7viwyuao2xnlf.jpg",
+      "tags": [
+        "Revue Cinema",
+        "Repertory",
+        "Roncesvalles"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 195,
+        "velocityLabel": "+17/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Revue Cinema",
+          "url": "https://revuecinema.ca/films/designing-the-movies-withnail-i-1987/",
+          "kind": "primary"
+        },
+        {
+          "name": "Revue Cinema (IG)",
+          "handle": "@revuecinema",
+          "url": "https://www.instagram.com/revuecinema/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@revuecinema",
+        "url": "https://www.instagram.com/revuecinema/",
+        "label": "Revue Cinema (IG)"
       }
     },
     {
@@ -6876,6 +6551,201 @@
         "handle": "@horseshoetavern",
         "url": "https://www.instagram.com/horseshoetavern/",
         "label": "Horseshoe Tavern (IG)"
+      }
+    },
+    {
+      "id": "cbar2-studio-thursdays-0107",
+      "slug": "cbar-studio-thursdays",
+      "title": "STUDIO THURSDAYS",
+      "summary": "The weekend's almost here! What better way to celebrate than with Studio Thursdays? - CB PRO's ...",
+      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2027-01-07T20:30:00-05:00",
+      "priceLabel": "$13 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "STUDIO THURSDAYS",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/studio-thursdays?ev=2027-01-07T20%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/Studio%20Thursdays%202025.png?h=400",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/studio-thursdays?ev=2027-01-07T20%3A30%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "cbar1-laugh-sabbath-0107",
+      "slug": "cbar-laugh-sabbath",
+      "title": "Laugh Sabbath",
+      "summary": "Laugh Sabbath's world famous series of shows happen every Thursday at 9:30!Laugh Sabbath is Toronto'...",
+      "curatedNote": "Comedy Bar Bloor · $18 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Bloor",
+      "address": "945 Bloor St W, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6615,
+      "lng": -79.4278,
+      "startIso": "2027-01-07T21:30:00-05:00",
+      "priceLabel": "$18 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "Laugh Sabbath",
+        "Comedy Bar Bloor"
+      ],
+      "source": "Comedy Bar Bloor",
+      "parentUrl": "https://comedybar.ca/shows/laugh-sabbath?ev=2027-01-07T21%3A30%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/laugh-sabbath_logo-colour.png?h=400",
+      "tags": [
+        "Comedy Bar Bloor",
+        "Stand-Up & Improv",
+        "Bloorcourt"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Bloor",
+          "url": "https://comedybar.ca/shows/laugh-sabbath?ev=2027-01-07T21%3A30%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
+      }
+    },
+    {
+      "id": "cbar2-studio-fridays-0108",
+      "slug": "cbar-studio-fridays",
+      "title": "STUDIO FRIDAYS",
+      "summary": "The work week is over! And the fun is about to begin - with Studio Fridays!Join us in Comedy Bar's s...",
+      "curatedNote": "Comedy Bar Danforth · $13 CAD · Toronto's premier indie comedy clubhouse.",
+      "category": "comedy",
+      "venueName": "Comedy Bar Danforth",
+      "address": "2800 Danforth Ave, Toronto",
+      "neighborhood": "east_end",
+      "subNeighborhood": "Danforth East",
+      "lat": 43.6889,
+      "lng": -79.2957,
+      "startIso": "2027-01-08T18:00:00-05:00",
+      "priceLabel": "$13 CAD",
+      "ageOrFormat": "19+ · Comedy",
+      "lineup": [
+        "STUDIO FRIDAYS",
+        "Comedy Bar Danforth"
+      ],
+      "source": "Comedy Bar Danforth",
+      "parentUrl": "https://comedybar.ca/shows/studio-fridays?ev=2027-01-08T18%3A00%3A00",
+      "flyerUrl": "https://comedybar.ca/uploads/files/event-images/STUDIO%20FRIDAYS%202.png?h=400",
+      "tags": [
+        "Comedy Bar Danforth",
+        "Stand-Up & Improv",
+        "Danforth East"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 185,
+        "velocityLabel": "+16/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Comedy Bar Danforth",
+          "url": "https://comedybar.ca/shows/studio-fridays?ev=2027-01-08T18%3A00%3A00",
+          "kind": "primary"
+        },
+        {
+          "name": "Comedy Bar (IG)",
+          "handle": "@comedybarto",
+          "url": "https://www.instagram.com/comedybarto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@comedybarto",
+        "url": "https://www.instagram.com/comedybarto/",
+        "label": "Comedy Bar (IG)"
       }
     },
     {
@@ -7009,30 +6879,30 @@
       }
     },
     {
-      "id": "19hz-20270108-wooli",
-      "slug": "19hz-wooli-0108",
-      "title": "Wooli",
-      "summary": "future bass, dubstep, trap, pop EDM night at Rebel (Port Lands) presented by Ink Entertainment. Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Presented by Ink Entertainment · future bass, dubstep, trap, pop EDM.",
+      "id": "19hz-20270108-invisible-city-x-wah-wah-w",
+      "slug": "19hz-invisible-city-x-wah-wah-wino-0108",
+      "title": "Invisible City X Wah Wah Wino",
+      "summary": "breaks, electro, house, Techno night at Bambi's (Dundas West). Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Sound: breaks, electro, house, Techno",
       "category": "warehouse",
-      "venueName": "Rebel",
-      "address": "11 Polson St, Toronto",
-      "neighborhood": "east_end",
-      "subNeighborhood": "Port Lands",
-      "lat": 43.6409,
-      "lng": -79.3547,
+      "venueName": "Bambi's",
+      "address": "1265 Dundas St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Dundas West",
+      "lat": 43.6497,
+      "lng": -79.4244,
       "startIso": "2027-01-08T22:00:00-05:00",
-      "priceLabel": "$52-90",
+      "priceLabel": "$11.35",
       "ageOrFormat": "19+",
       "lineup": [
-        "Wooli"
+        "Invisible City X Wah Wah Wino"
       ],
       "source": "19hz.info",
-      "parentUrl": "https://www.ticketweb.ca/event/wooli-rebel-tickets/15055783",
+      "parentUrl": "https://ra.co/events/2611099",
       "flyerUrl": "",
       "tags": [
         "19hz Live",
-        "future bass",
+        "breaks",
         "19+"
       ],
       "hype": {
@@ -7056,7 +6926,212 @@
       "sources": [
         {
           "name": "19hz.info",
-          "url": "https://www.ticketweb.ca/event/wooli-rebel-tickets/15055783",
+          "url": "https://ra.co/events/2611099",
+          "kind": "primary"
+        },
+        {
+          "name": "Bambi's (IG)",
+          "handle": "@bambistoronto",
+          "url": "https://www.instagram.com/bambistoronto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@bambistoronto",
+        "url": "https://www.instagram.com/bambistoronto/",
+        "label": "Bambi's (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270108-guaranteed-entry-reboot-mi",
+      "slug": "19hz-guaranteed-entry-reboot-miz-megs-0108",
+      "title": "Guaranteed Entry: Reboot - Miz Megs, Mandiz, Victor De Giorgio, Tiago, Kimvanity, Natalie Rivera, Cris R, Joxx",
+      "summary": "house, tech house night at Coda (The Annex) presented by Coda. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Coda · house, tech house.",
+      "category": "warehouse",
+      "venueName": "Coda",
+      "address": "794 Bathurst St, Toronto",
+      "neighborhood": "kensington_annex",
+      "subNeighborhood": "The Annex",
+      "lat": 43.666,
+      "lng": -79.4112,
+      "startIso": "2027-01-08T22:00:00-05:00",
+      "priceLabel": "free w/rsvp b4 11:30pm / $20",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Guaranteed Entry: Reboot - Miz Megs",
+        "Mandiz",
+        "Victor De Giorgio",
+        "Tiago",
+        "Kimvanity"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://www.ticketweb.ca/event/guestlist-reboot-no-cover-coda-tickets/15139023?theme=CODA",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "house",
+        "19+"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 245,
+        "velocityLabel": "+21/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://www.ticketweb.ca/event/guestlist-reboot-no-cover-coda-tickets/15139023?theme=CODA",
+          "kind": "primary"
+        },
+        {
+          "name": "CODA Toronto (IG)",
+          "handle": "@codatoronto",
+          "url": "https://www.instagram.com/codatoronto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@codatoronto",
+        "url": "https://www.instagram.com/codatoronto/",
+        "label": "CODA Toronto (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270108-spacedisco-records-winter-",
+      "slug": "19hz-spacedisco-records-winter-wiggle-0108",
+      "title": "Spacedisco Records Winter Wiggle w/ Hatiras, Vincent Caira, Virgil Thomas",
+      "summary": "disco night at Wiggle Room (Dundas West) presented by Spacedisco Records. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Spacedisco Records · disco.",
+      "category": "warehouse",
+      "venueName": "Wiggle Room",
+      "address": "772 Dundas St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Dundas West",
+      "lat": 43.6515,
+      "lng": -79.4063,
+      "startIso": "2027-01-08T22:00:00-05:00",
+      "priceLabel": "$16-24",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Spacedisco Records Winter Wiggle",
+        "Hatiras",
+        "Vincent Caira",
+        "Virgil Thomas"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://www.tickettailor.com/events/spacediscorecords/2585950",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "disco",
+        "19+"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 245,
+        "velocityLabel": "+21/hr",
+        "sourceMentions": 3,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://www.tickettailor.com/events/spacediscorecords/2585950",
+          "kind": "primary"
+        },
+        {
+          "name": "Event Link",
+          "url": "https://wiggleroomtoronto.com/event/spacedisco-winter-wiggle/",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Wiggle Room (IG)",
+          "handle": "@wiggleroomtoronto",
+          "url": "https://www.instagram.com/wiggleroomtoronto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@wiggleroomtoronto",
+        "url": "https://www.instagram.com/wiggleroomtoronto/",
+        "label": "Wiggle Room (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270108-beat-therapy-w-nick-holder",
+      "slug": "19hz-beat-therapy-w-nick-holder-0108",
+      "title": "Beat Therapy w/ Nick Holder",
+      "summary": "house night at Bsmt 254 (Bloorcourt) presented by Brock Services. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Brock Services · house.",
+      "category": "warehouse",
+      "venueName": "Bsmt 254",
+      "address": "254 Lansdowne Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Bloorcourt",
+      "lat": 43.6611,
+      "lng": -79.431,
+      "startIso": "2027-01-08T23:00:00-05:00",
+      "priceLabel": "$11.35-17.05",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Beat Therapy",
+        "Nick Holder"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2603076",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "house",
+        "19+"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 245,
+        "velocityLabel": "+21/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2603076",
           "kind": "primary"
         },
         {
@@ -7265,6 +7340,72 @@
         "handle": "@horseshoetavern",
         "url": "https://www.instagram.com/horseshoetavern/",
         "label": "Horseshoe Tavern (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270109-pleasure-bureau-kontravoid",
+      "slug": "19hz-pleasure-bureau-kontravoid-viper-0109",
+      "title": "Pleasure Bureau: Kontravoid, Viper Blond, Andrew Matthews",
+      "summary": "techno, industrial, minimal night at Bambi's (Dundas West) presented by Tatiana Blue. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Tatiana Blue · techno, industrial, minimal.",
+      "category": "warehouse",
+      "venueName": "Bambi's",
+      "address": "1265 Dundas St W, Toronto",
+      "neighborhood": "queen_west",
+      "subNeighborhood": "Dundas West",
+      "lat": 43.6497,
+      "lng": -79.4244,
+      "startIso": "2027-01-09T22:00:00-05:00",
+      "priceLabel": "$15",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Pleasure Bureau: Kontravoid",
+        "Viper Blond",
+        "Andrew Matthews"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2597312",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "techno",
+        "21+"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 245,
+        "velocityLabel": "+21/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2597312",
+          "kind": "primary"
+        },
+        {
+          "name": "Bambi's (IG)",
+          "handle": "@bambistoronto",
+          "url": "https://www.instagram.com/bambistoronto/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@bambistoronto",
+        "url": "https://www.instagram.com/bambistoronto/",
+        "label": "Bambi's (IG)"
       }
     },
     {
@@ -7670,6 +7811,61 @@
       }
     },
     {
+      "id": "luma-evt-chBotxrlzss1HJz",
+      "slug": "luma-blueprint-a-founder-sprint",
+      "title": "blueprint: a founder sprint",
+      "summary": "Live Luma Toronto gathering at Liberty Village (Liberty Village).",
+      "curatedNote": "Hosted by Lucas Zhao, Arnnav Kudale, Jay Ha on Luma Toronto.",
+      "category": "networking",
+      "venueName": "Liberty Village",
+      "address": "Toronto, ON",
+      "neighborhood": "king_west",
+      "subNeighborhood": "Liberty Village",
+      "lat": 43.64023,
+      "lng": -79.42339,
+      "startIso": "2027-01-02T15:00:00.000Z",
+      "endIso": "2027-01-03T01:00:00.000Z",
+      "priceLabel": "Free (Approval) (3 left)",
+      "ageOrFormat": "RSVP Only",
+      "lineup": [
+        "Lucas Zhao",
+        "Arnnav Kudale",
+        "Jay Ha"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/xgpi5lne",
+      "flyerUrl": "https://images.lumacdn.com/api-uploads/rs/68e4d4dd-983b-4ce5-b75a-b5512e049f45.png",
+      "tags": [
+        "Luma Live",
+        "Liberty Village"
+      ],
+      "hype": {
+        "score": 78,
+        "tier": "high",
+        "rsvpCount": 132,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 2,
+        "capacityPct": 75,
+        "sparkline": [
+          34,
+          41,
+          49,
+          56,
+          63,
+          71,
+          78
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/xgpi5lne",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "ra-2600892",
       "slug": "ra-pendulum-leonce-nyc-disthene-exochoreo-b2b-program-sam-2600892",
       "title": "PENDULUM: Leonce (NYC), Disthene, Exochoreo b2b Program Sam",
@@ -7703,7 +7899,7 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 81,
+        "rsvpCount": 95,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
@@ -8205,531 +8401,6 @@
       }
     },
     {
-      "id": "19hz-20270101-coy-haste-oreku",
-      "slug": "19hz-coy-haste-oreku-0101",
-      "title": "Coy Haste Oreku",
-      "summary": "disco, electro, techno, leftfield night at Supermarket (Kensington Market) presented by Stereo Ferment. Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Presented by Stereo Ferment · disco, electro, techno, leftfield.",
-      "category": "warehouse",
-      "venueName": "Supermarket",
-      "address": "268 Augusta Ave, Toronto",
-      "neighborhood": "kensington_annex",
-      "subNeighborhood": "Kensington Market",
-      "lat": 43.6561,
-      "lng": -79.4023,
-      "startIso": "2027-01-01T14:00:00-05:00",
-      "priceLabel": "$17.05-22.75",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Coy Haste Oreku"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://ra.co/events/2600119",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "disco",
-        "19+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 130,
-        "velocityLabel": "+11/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2600119",
-          "kind": "primary"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@toronto_rave_community",
-        "url": "https://www.instagram.com/toronto_rave_community/",
-        "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-format-unannounced-ii",
-      "slug": "19hz-format-unannounced-ii-0101",
-      "title": "Format: Unannounced II",
-      "summary": "techno night at TBA Downtown (Downtown). Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Sound: techno",
-      "category": "warehouse",
-      "venueName": "TBA Downtown",
-      "address": "Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.6565,
-      "lng": -79.38178,
-      "startIso": "2027-01-01T16:00:00-05:00",
-      "priceLabel": "$16.25-37.90",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Format: Unannounced II"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://ra.co/events/2588773",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "techno",
-        "19+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 130,
-        "velocityLabel": "+11/hr",
-        "sourceMentions": 3,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2588773",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "http://www.instagram.com/format.toronto",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@toronto_rave_community",
-        "url": "https://www.instagram.com/toronto_rave_community/",
-        "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-first-dance-of-2027-voel-b",
-      "slug": "19hz-first-dance-of-2027-voel-b2b-mis-0101",
-      "title": "First Dance Of 2027: Voel B2B Mistry, Maddmon, Florino, Delphi, Matt Lucker, Quantum, DJ Dvs",
-      "summary": "tech house, techno, hard techno night at Trinity Drug Store (Downtown) presented by Fom. Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Presented by Fom · tech house, techno, hard techno.",
-      "category": "warehouse",
-      "venueName": "Trinity Drug Store",
-      "address": "Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.65522,
-      "lng": -79.38062,
-      "startIso": "2027-01-01T21:00:00-05:00",
-      "priceLabel": "19+",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Maddmon",
-        "Florino",
-        "Delphi",
-        "Matt Lucker",
-        "Quantum"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://ra.co/events/2614637",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "tech house",
-        "19+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 130,
-        "velocityLabel": "+11/hr",
-        "sourceMentions": 3,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2614637",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "https://www.instagram.com/mixxsoundnetwork/",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@toronto_rave_community",
-        "url": "https://www.instagram.com/toronto_rave_community/",
-        "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-404-junkie-kid-kyra-mastro",
-      "slug": "19hz-404-junkie-kid-kyra-mastro-npcgr-0101",
-      "title": "404: Junkie Kid, Kyra, Mastro, NPCgroove, R4TS, KILL 9 1",
-      "summary": "hard house, hard dance night at 821 Runnymede Rd (Downtown) presented by System, Behelit. Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Presented by System, Behelit · hard house, hard dance.",
-      "category": "warehouse",
-      "venueName": "821 Runnymede Rd",
-      "address": "Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.64947,
-      "lng": -79.38408,
-      "startIso": "2027-01-01T22:00:00-05:00",
-      "priceLabel": "$45-105",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "404: Junkie Kid",
-        "Kyra",
-        "Mastro",
-        "NPCgroove",
-        "R4TS"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://ra.co/events/2605749",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "hard house",
-        "19+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 130,
-        "velocityLabel": "+11/hr",
-        "sourceMentions": 3,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2605749",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "https://systemtoronto.com",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@toronto_rave_community",
-        "url": "https://www.instagram.com/toronto_rave_community/",
-        "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-nunchux-quim-santana-zavt",
-      "slug": "19hz-nunchux-quim-santana-zavt-0101",
-      "title": "Nunchux, Quim, Santana, Zavt",
-      "summary": "house night at Dprtmnt (Downtown). Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Sound: house",
-      "category": "warehouse",
-      "venueName": "Dprtmnt",
-      "address": "Toronto, ON",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.65633,
-      "lng": -79.38519,
-      "startIso": "2027-01-01T22:30:00-05:00",
-      "priceLabel": "free w/rsvp b4 midnight",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Nunchux",
-        "Quim",
-        "Santana",
-        "Zavt"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://buy.tablelist.com/i/74845bb66863d525?at=61c5de745e73f315",
-      "flyerUrl": "https://tablelistpro-assets.imgix.net/www-2/tablelist-pro/07af5b20-f5f5-11ef-82b0-7fca1985af1d.jpg?w=1200&h=627&fit=fill&fill=blur&fm=webp&q=20&dpr=0.5",
-      "tags": [
-        "19hz Live",
-        "house",
-        "19+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 130,
-        "velocityLabel": "+11/hr",
-        "sourceMentions": 3,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://buy.tablelist.com/i/74845bb66863d525?at=61c5de745e73f315",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "https://www.instagram.com/p/Dhi2ckVBBrA/",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@toronto_rave_community",
-        "url": "https://www.instagram.com/toronto_rave_community/",
-        "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-greg-gow-christina-cruise-",
-      "slug": "19hz-greg-gow-christina-cruise-random-0101",
-      "title": "Greg Gow, Christina Cruise, Randomdoug",
-      "summary": "house, tech house night at Vertigo (Downtown) presented by Vertigo Toronto. Tracked live via 19hz.info Toronto.",
-      "curatedNote": "Presented by Vertigo Toronto · house, tech house.",
-      "category": "warehouse",
-      "venueName": "Vertigo",
-      "address": "66 Gerrard St E, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.6534,
-      "lng": -79.3792,
-      "startIso": "2027-01-01T23:59:00-05:00",
-      "priceLabel": "See Listing",
-      "ageOrFormat": "19+",
-      "lineup": [
-        "Greg Gow",
-        "Christina Cruise",
-        "Randomdoug"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://ra.co/events/2618983",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "house",
-        "19+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 130,
-        "velocityLabel": "+11/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2618983",
-          "kind": "primary"
-        },
-        {
-          "name": "Toronto Electronic (IG)",
-          "handle": "@toronto_rave_community",
-          "url": "https://www.instagram.com/toronto_rave_community/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@toronto_rave_community",
-        "url": "https://www.instagram.com/toronto_rave_community/",
-        "label": "Toronto Electronic (IG)"
-      }
-    },
-    {
-      "id": "luma-evt-h2JTL3zKgmts66U",
-      "slug": "luma-the-mindful-miles-131-back-in-the-path",
-      "title": "the mindful miles #131: back In The PATH!",
-      "summary": "Live Luma Toronto gathering at % Arabica Toronto Eaton Centre (Downtown).",
-      "curatedNote": "Hosted by Adam Chen on Luma Toronto.",
-      "category": "party_social",
-      "venueName": "% Arabica Toronto Eaton Centre",
-      "address": "220 Yonge St Unit 1158b, Toronto",
-      "neighborhood": "downtown",
-      "subNeighborhood": "Downtown",
-      "lat": 43.65372,
-      "lng": -79.38034,
-      "startIso": "2027-01-02T13:00:00.000Z",
-      "endIso": "2027-01-02T15:30:00.000Z",
-      "priceLabel": "Free (Approval)",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Adam Chen"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/r6j28toy",
-      "flyerUrl": "https://images.lumacdn.com/uploads/83/b770beef-c155-41ee-9409-ac4a8f7f1133.jpg",
-      "tags": [
-        "Luma Live",
-        "Downtown"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 85,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/r6j28toy",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
-      "id": "luma-evt-chBotxrlzss1HJz",
-      "slug": "luma-blueprint-a-founder-sprint",
-      "title": "blueprint: a founder sprint",
-      "summary": "Live Luma Toronto gathering at Liberty Village (Liberty Village).",
-      "curatedNote": "Hosted by Lucas Zhao, Arnnav Kudale, Jay Ha on Luma Toronto.",
-      "category": "networking",
-      "venueName": "Liberty Village",
-      "address": "Toronto, ON",
-      "neighborhood": "king_west",
-      "subNeighborhood": "Liberty Village",
-      "lat": 43.64023,
-      "lng": -79.42339,
-      "startIso": "2027-01-02T15:00:00.000Z",
-      "endIso": "2027-01-03T01:00:00.000Z",
-      "priceLabel": "Free (Approval) (16 left)",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Lucas Zhao",
-        "Arnnav Kudale",
-        "Jay Ha"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/xgpi5lne",
-      "flyerUrl": "https://images.lumacdn.com/api-uploads/rs/68e4d4dd-983b-4ce5-b75a-b5512e049f45.png",
-      "tags": [
-        "Luma Live",
-        "Liberty Village"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 119,
-        "velocityLabel": "+10/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/xgpi5lne",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
       "id": "19hz-20270102-the-new-years-fuction-deat",
       "slug": "19hz-the-new-years-fuction-deathstick-0102",
       "title": "The New Years Fuction: Deathsticks, MFFNZ, ENVISION b2b Lou Shiesty, Chopsaw b2b ZEMO, B33F, Yardeh, 6sense, illocos, Duke3s, allbvss",
@@ -9031,6 +8702,273 @@
       ]
     },
     {
+      "id": "19hz-20270107-bodyclock-moody-cn-man-mis",
+      "slug": "19hz-bodyclock-moody-cn-man-miss-klei-0107",
+      "title": "Bodyclock - Moody.Cn.Man & Miss Kleio",
+      "summary": "techno night at The Piston (Downtown). Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Sound: techno",
+      "category": "warehouse",
+      "venueName": "The Piston",
+      "address": "Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.65665,
+      "lng": -79.38422,
+      "startIso": "2027-01-07T21:00:00-05:00",
+      "priceLabel": "$10",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Bodyclock - Moody.Cn.Man",
+        "Miss Kleio"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2617799",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "techno",
+        "19+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 3,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2617799",
+          "kind": "primary"
+        },
+        {
+          "name": "Event Link",
+          "url": "https://www.instagram.com/bodyclock.to/",
+          "kind": "aggregator"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270107-chippy-yash-ohko",
+      "slug": "19hz-chippy-yash-ohko-0107",
+      "title": "Chippy, Yash, Ohko",
+      "summary": "house, tech house night at Infinity Room (Downtown) presented by Toronto House Community, Thc. Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Presented by Toronto House Community, Thc · house, tech house.",
+      "category": "warehouse",
+      "venueName": "Infinity Room",
+      "address": "Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.65282,
+      "lng": -79.38304,
+      "startIso": "2027-01-07T22:00:00-05:00",
+      "priceLabel": "free w/rsvp / free",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Chippy",
+        "Yash",
+        "Ohko"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://www.eventbrite.com/e/thc-presents-thursdays-free-w-rsvp-infinity-room-w-cult-tickets-2006892902696",
+      "flyerUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199866622%2F651352230213%2F1%2Foriginal.20261215-222500?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=063cd34e5b34fa5e961cd40e2dd679fd",
+      "tags": [
+        "19hz Live",
+        "house",
+        "21+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://www.eventbrite.com/e/thc-presents-thursdays-free-w-rsvp-infinity-room-w-cult-tickets-2006892902696",
+          "kind": "primary"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270108-beats-for-bills-dj-kitty-k",
+      "slug": "19hz-beats-for-bills-dj-kitty-kaylub--0108",
+      "title": "Beats For Bills: DJ Kitty, Kaylub, R4TS, MVCHE",
+      "summary": "techno, hard bounce, hard techno, hard dance, ghettotech night at Geary Avenue Warehouse Project (Geary Ave). Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Sound: techno, hard bounce, hard techno, hard dance, ghettotech",
+      "category": "warehouse",
+      "venueName": "Geary Avenue Warehouse Project",
+      "address": "209 Geary Ave, Toronto",
+      "neighborhood": "parkdale_roncy",
+      "subNeighborhood": "Geary Ave",
+      "lat": 43.6701,
+      "lng": -79.4368,
+      "startIso": "2027-01-08T22:00:00-05:00",
+      "priceLabel": "$12+",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Beats For Bills: DJ Kitty",
+        "Kaylub",
+        "R4TS",
+        "MVCHE"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://aftr.bio/beatsforbills",
+      "flyerUrl": "https://zhgehrxdpmepiyhevveb.supabase.co/storage/v1/object/public/event-banners/881d1bb9-d88f-4b43-9cfd-5c03e14d0025/af4c9c5f-9aa4-4660-a32e-82befafa0302.jpg",
+      "tags": [
+        "19hz Live",
+        "techno",
+        "19+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://aftr.bio/beatsforbills",
+          "kind": "primary"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270108-bassjackers",
+      "slug": "19hz-bassjackers-0108",
+      "title": "Bassjackers",
+      "summary": "big room, EDM, bass house night at Future (Downtown). Tracked live via 19hz.info Toronto.",
+      "curatedNote": "Sound: big room, EDM, bass house",
+      "category": "warehouse",
+      "venueName": "Future",
+      "address": "Toronto, ON",
+      "neighborhood": "downtown",
+      "subNeighborhood": "Downtown",
+      "lat": 43.64959,
+      "lng": -79.37951,
+      "startIso": "2027-01-08T22:00:00-05:00",
+      "priceLabel": "$34",
+      "ageOrFormat": "19+",
+      "lineup": [
+        "Bassjackers"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2610105",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "big room",
+        "19+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 130,
+        "velocityLabel": "+11/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2610105",
+          "kind": "primary"
+        },
+        {
+          "name": "Toronto Electronic (IG)",
+          "handle": "@toronto_rave_community",
+          "url": "https://www.instagram.com/toronto_rave_community/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@toronto_rave_community",
+        "url": "https://www.instagram.com/toronto_rave_community/",
+        "label": "Toronto Electronic (IG)"
+      }
+    },
+    {
       "id": "luma-evt-dFaiF55AgiOV8WU",
       "slug": "luma-the-trampoline-hall-lecture-series",
       "title": "The Trampoline Hall Lecture Series",
@@ -9256,6 +9194,59 @@
       ]
     },
     {
+      "id": "luma-evt-1khbaywXCtBS5bB",
+      "slug": "luma-asian-butler-cafe-feat-toronto-host-club",
+      "title": "Asian Butler Cafe! feat. Toronto Host Club",
+      "summary": "Live Luma Toronto gathering at The Well (King West).",
+      "curatedNote": "Hosted by Asian Thought Club on Luma Toronto.",
+      "category": "party_social",
+      "venueName": "The Well",
+      "address": "486 Front St W, Toronto",
+      "neighborhood": "king_west",
+      "subNeighborhood": "King West",
+      "lat": 43.64305,
+      "lng": -79.39474,
+      "startIso": "2027-01-16T19:00:00.000Z",
+      "endIso": "2027-01-16T22:00:00.000Z",
+      "priceLabel": "$17–$40 CAD",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Asian Thought Club"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/oyppk54q",
+      "flyerUrl": "https://images.lumacdn.com/uploads/4e/adf505ef-d9a6-4c85-8fa7-4920ed3fe0e8.png",
+      "tags": [
+        "Luma Live",
+        "King West"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/oyppk54q",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "luma-evt-n9MiJpmIhPHl0HR",
       "slug": "luma-ramadan-night-market",
       "title": "Ramadan Night Market",
@@ -9447,6 +9438,70 @@
         "handle": "@techtoronto",
         "url": "https://www.instagram.com/techtoronto/",
         "label": "Toronto AI & Tech (IG)"
+      }
+    },
+    {
+      "id": "luma-evt-pNID4q59RwhgXHX",
+      "slug": "luma-fuckup-nights-toronto-january-21",
+      "title": "Fuckup Nights Toronto: January 21",
+      "summary": "Live Luma Toronto gathering at clubhouse @ STACKT market (King West).",
+      "curatedNote": "Hosted by Fuckup Nights Toronto Team on Luma Toronto.",
+      "category": "party_social",
+      "venueName": "clubhouse @ STACKT market",
+      "address": "28 Bathurst St, Toronto",
+      "neighborhood": "king_west",
+      "subNeighborhood": "King West",
+      "lat": 43.64058,
+      "lng": -79.40366,
+      "startIso": "2027-01-21T23:30:00.000Z",
+      "endIso": "2027-01-22T03:30:00.000Z",
+      "priceLabel": "$23–$57 CAD",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Fuckup Nights Toronto Team"
+      ],
+      "source": "Luma Toronto",
+      "parentUrl": "https://lu.ma/FUNTOJAN21",
+      "flyerUrl": "https://images.lumacdn.com/uploads/1a/5c688123-2f9b-4110-8b2d-23181f94144f.jpg",
+      "tags": [
+        "Luma Live",
+        "King West"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma Toronto",
+          "url": "https://lu.ma/FUNTOJAN21",
+          "kind": "primary"
+        },
+        {
+          "name": "STACKT Market (IG)",
+          "handle": "@stacktmarket",
+          "url": "https://www.instagram.com/stacktmarket/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@stacktmarket",
+        "url": "https://www.instagram.com/stacktmarket/",
+        "label": "STACKT Market (IG)"
       }
     },
     {
@@ -9788,7 +9843,7 @@
       "id": "ra-2604648",
       "slug": "ra-shango-w-ladymonix-kiki-lefreak-psi-janina-marie-digiram-2604648",
       "title": "SHANGO W/ LADYMONIX, Kiki LeFreak, PSI, & Janina Marie + DigiRamm",
-      "summary": "Resident Advisor Toronto listing featuring LADYMONIX, Kiki LeFreak, Psi (1), Janina Marie at The Jama (Little Italy). 60 people tracking this night on RA.",
+      "summary": "Resident Advisor Toronto listing featuring LADYMONIX, Kiki LeFreak, Psi (1), Janina Marie at The Jama (Little Italy). 62 people tracking this night on RA.",
       "category": "party_social",
       "venueName": "The Jama",
       "address": "961 College St, Toronto, ON M6H 1A6, Canada",
@@ -9818,7 +9873,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 60,
+        "rsvpCount": 62,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -9851,60 +9906,6 @@
         "url": "https://www.instagram.com/resident_advisor/",
         "label": "Resident Advisor (IG)"
       }
-    },
-    {
-      "id": "luma-evt-Z4fBLd5GQmczjqn",
-      "slug": "luma-side-project-social",
-      "title": "Side Project Social",
-      "summary": "Live Luma Toronto gathering at 1RG (Dundas West).",
-      "curatedNote": "Hosted by Team 1RG, Henry Wilkinson on Luma Toronto.",
-      "category": "party_social",
-      "venueName": "1RG",
-      "address": "2567 Dundas St W, Toronto",
-      "neighborhood": "queen_west",
-      "subNeighborhood": "Dundas West",
-      "lat": 43.66251,
-      "lng": -79.45621,
-      "startIso": "2027-01-07T23:00:00.000Z",
-      "endIso": "2027-01-08T02:00:00.000Z",
-      "priceLabel": "Free w/ RSVP",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Team 1RG",
-        "Henry Wilkinson"
-      ],
-      "source": "Luma Toronto",
-      "parentUrl": "https://lu.ma/1rg-6m0d",
-      "flyerUrl": "https://images.lumacdn.com/uploads/w7/4c6712d1-ffae-4abb-879a-8028c104d82a.png",
-      "tags": [
-        "Luma Live",
-        "Dundas West"
-      ],
-      "hype": {
-        "score": 63,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 60,
-        "sparkline": [
-          20,
-          27,
-          34,
-          42,
-          49,
-          56,
-          63
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma Toronto",
-          "url": "https://lu.ma/1rg-6m0d",
-          "kind": "primary"
-        }
-      ]
     },
     {
       "id": "luma-evt-CtTdDwdEgBdoBEe",
@@ -9975,7 +9976,7 @@
       "lng": -79.39941,
       "startIso": "2027-01-27T23:30:00.000Z",
       "endIso": "2027-01-28T01:30:00.000Z",
-      "priceLabel": "Free w/ RSVP",
+      "priceLabel": "Free w/ RSVP (23 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "CHiP Craft",
